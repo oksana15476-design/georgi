@@ -22,7 +22,7 @@ const extraUsage=(minutes:number,included:number)=>{const extra=Math.max(0,minut
 const callRow=(calls:number)=>[calls+' calls a month',(calls*avgCall).toLocaleString('en-GB')+' minutes of calls',callMonth(rcMonthN,rcIncl,calls),callMonth(rcProMonthN,rcProIncl,calls)];
 
 export const posts:Post[]=[
- {slug:'ai-use-cases-by-department',cat:'Strategy',date:'2026-11-28',dateLabel:'28 November 2026',minutes:7,
+ {slug:'ai-use-cases-by-department',cat:'Strategy',date:'2026-11-29',dateLabel:'29 November 2026',minutes:7,
   title:'AI use cases by department: tasks for 8 teams',
   description:'AI use cases by department: tasks for sales, support, marketing, operations, HR, finance, procurement and leadership, and who checks the output.',
   excerpt:'Two tasks for each of eight departments: the type of work, what it starts from and who checks it, with UK survey figures on where AI is used or planned.',
