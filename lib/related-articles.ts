@@ -1,4 +1,5 @@
-// «Статьи по теме» / «Related guides» on service, industry and department pages of both sites (work plan 2.2).
+// «Статьи по теме» / «Related guides» on service, industry and department pages of both sites (work plan 2.2),
+// and on the training page of praxenai.ge.
 // An article is a candidate when its own `links` point at the page: new articles join the block automatically.
 // The fallback lists below only fill pages that fewer than two articles link to yet; they name articles of the
 // same site whose topic covers the page. Each site uses only its own blog (.ge and .com never link to each other).
@@ -42,6 +43,7 @@ const geFallback:Record<string,string[]>={
  'industries/services':['crm-ai-amocrm-bitrix24','whatsapp-telegram-ai-chatbot'],
  'industries/wholesale':['crm-ai-amocrm-bitrix24'],
  chatbot:['georgian-language-ai','crm-ai-amocrm-bitrix24'],
+ training:['ai-tools-for-business','georgian-language-ai','ai-assistant-for-employees','ai-employee'],
 };
 
 type Cand={slug:string;date:string;pos:number;i:number;post:Omit<RelatedArticle,'slug'>&{links:[string,string][]}};
