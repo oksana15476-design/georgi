@@ -1569,3 +1569,113 @@ SEO-редактор, 26.11.2026. Строка «чт 26.11 → пт 27.11 NEW `
 - пометка примера — «Example calculation», не «The figures here are an example…», «An illustrative example:», «These are illustrative figures» (формулы других статей);
 - раздел 1 — формула и срок, без «Every … starts with …» и без «Below we…»;
 - нет «shadow mode», «parallel run», «free 30-minute audit»; нет ставок £18, £22, £25, £30 за час.
+
+## Бриф 02.12 UPDATE ai-for-recruitment-agencies (SEO-редактор, 01.12.2026)
+
+Строка «пн 30.11 → вт 01.12 UPDATE `/blog/ai-for-recruitment-agencies`», выход **ср 02.12.2026** (блог отстаёт на день: `ai-roi` стоит с `date:'2026-12-01'`). Выдача проверена, первоисточники открыты 01.12.2026. **Вердикт: go, UPDATE; новый раздел «AI recruitment software: what to look for» с чек-листом проверки ПО; title, H1 и description не меняем** (доступа к Search Console нет, данных о показах нет; CLAUDE.md, правило 2). Декабрьская таблица сдвигается на день — примечание в конце `docs/blog-com/CALENDAR-2026-12.md`.
+
+**Главный запрос раздела и спрос** (`docs/seo-data/uk-ideas-2026-11-02.csv`: DataForSEO, Google Ads UK, среднее за 12 месяцев, замер 02.11.2026):
+- **ai recruitment software 170** (MEDIUM, CPC $18.71) и **ai hiring software 170** — одинаковые цифры и CPC, Google Ads считает их одной группой: не суммируем;
+- **ai recruiting tools 140**; хвост: ai recruiting platforms 70, recruiting ai tools 50, recruitment ai software 40, ai tools for recruitment 30, best ai recruiting tools 30, best ai recruiting software 30, ai applicant tracking system 20, ai candidate screening 20;
+- «ai for recruitment» 1 000 (одна группа с «ai recruitment», «recruiter ai») держит коммерческая страница `/industries/recruitment` (`docs/INTL-SITE-MAP.md`). В статье этот запрос не усиливаем: не ставим в H2, description и анкоры;
+- на .ge статей и строк календаря о рекрутинге нет (`lib/ge-blog.ts`, `docs/blog-ge/CALENDAR-2026-11.md`): тема остаётся за .com.
+
+**Выдача** (WebSearch 01.12.2026; инструмент отдаёт в основном выдачу США, точный топ UK — DataForSEO SERP, платно, не запускали):
+- «ai recruitment software»: Indeed hire (uk и au, «AI recruitment software tools»), Workable («How to choose the right AI recruiting software»), TechTarget ×2 («3 types of AI recruiting tools», «Top AI recruiting tools… 2026»), ClickUp, Capterra ×2, Pipedrive, SourceForge, LinkedIn Business, softwaretestinghelp. Формат: списки вендоров «best … 2026» и гайды по выбору; критерии — интеграция с ATS, проверка на предвзятость, аналитика, объём, демо.
+- «ai recruiting tools»: Workable, LinkedIn Business, Lever, HubSpot blog, Indeed (au), TechTarget ×2, Upwork, Paychex, ClickUp, Built In, Recruiterflow, SourceForge, softwaretestinghelp, Capterra. **Общих адресов с «ai recruitment software» — 7 из 10** (Indeed au, TechTarget ×2, ClickUp, LinkedIn, SourceForge, softwaretestinghelp) → один интент, один URL-владелец, оба запроса в одном разделе.
+- «ai recruitment software UK agencies»: Bullhorn UK (buyer’s guide и «Top recruitment AI tools»), The Access Group, SourceForge UK, Indeed UK. Всё — страницы вендоров.
+- «ai for recruitment agencies» (главный запрос статьи): IBM ×3, Upwork, Bullhorn ×6, The Access Group. С выдачей по ПО общих адресов почти нет → у статьи и у запросов о ПО разные интенты. Раздел — компромисс календаря: он отвечает на «что проверить перед покупкой», а топ по «ai recruitment software» держат списки вендоров. Реалистичная цель — хвосты «what to look for / how to choose AI recruitment software», не топ-3 по главному.
+- **Пробел, который берём.** В топе — списки продуктов и маркетинговые цифры вендоров (HubSpot «nearly 90%» сокращения найма, Bullhorn «24% more placements», «78% adoption» из отчёта Access Group) — **не берём**. Никто из топа не строит выбор на британских официальных документах: вопросах ICO перед покупкой ИИ для рекрутинга и гайде DSIT «Responsible AI in Recruitment». Наш угол — чек-лист вопросов поставщику по этим двум документам, без названий вендоров.
+
+**Вопрос читателя:** «Мы агентство и смотрим ИИ-софт для скрининга и общения с кандидатами. Что спросить у поставщика до покупки?» MOFU. Читатель — владелец или операционный директор британского рекрутингового агентства.
+
+**Коммерческая страница:** `/industries/recruitment` (пилот на одном этапе: скрининг, запись, follow-up; критерии скоринга утверждает клиент, проверка на предвзятость до запуска). Статья раскрывает, по каким признакам выбирать ПО, и ведёт на страницу; текст страницы не копируем: не повторяем «48 → 12», «Scoring criteria are written and approved by you», «Bias checks on the shortlist before go-live», «Same day reply to every applicant» дословно.
+
+### Каннибализация и ссылки
+
+- [HIGH] Location: `/industries/recruitment` (H1 «AI for recruitment agencies: shortlist in minutes.», answer, FAQ «Is AI screening fair?»). Issue: коммерческий запрос «ai for recruitment» 1 000 за страницей; новый раздел может стянуть интент «нанять подрядчика». Fix: раздел о выборе ПО, без предложения услуг; Praxen появляется только в последнем разделе «What it costs» и в CTA. Ссылка на страницу — первой в `links`.
+- [HIGH] Location: `gdpr-and-ai` — таблица «Nine checks and where each answer is recorded» (vendor role, DPA, lawful basis, DPIA), раздел «When a DPIA is needed and what it records», «Lawful basis and the privacy notice». Issue: вопросы ICO 1–3 (DPIA, lawful basis, контролёр/процессор и письменные инструкции) — тезисы этой статьи. Fix: одним пунктом чек-листа, по-рекрутинговому (DPIA до покупки, в договоре — роль поставщика и целевые показатели точности и предвзятости), формат DPIA и выбор lawful basis — ссылкой на «GDPR and AI», без пересказа.
+- [HIGH] Location: эта же статья, раздел «The rules you need to follow» (UK GDPR 22A–22D, ICO Recruitment rewired: говорить кандидатам, человек на каждом этапе, проверка на предвзятость; Equality Act 2010). Issue: чек-лист легко повторит правила. Fix: правила остаются там; новый раздел превращает их в вопросы поставщику и доказательства, которые просить. Раздел ставим **после** «The rules you need to follow» и перед «What it costs», первая фраза связывает: правила выше становятся вопросами к поставщику. Последнюю фразу правил («Check your own process with a data protection adviser…; our guide to GDPR and AI…») убрать: ссылка на «GDPR and AI» переезжает в пункт чек-листа о защите данных.
+- [MEDIUM] Location: `hr-workflow-automation` (после оффера: онбординг, right to work, отпуск, уходящие; «Many HR AI tools sit inside one HR system…»; раздел «Records» с графиком хранения ICO). Issue: «ИИ внутри HR-системы или связка» и график хранения — её тезисы. Fix: до оффера не выходим; хранение данных кандидатов — одна фраза в пункте чек-листа (сколько ПО хранит CV и не собирает ли свою базу), без графика хранения и без right to work (в статье он остаётся только критерием скрининга).
+- [MEDIUM] Location: `custom-ai-vs-off-the-shelf` («Buy, connect or build», 12-месячное сравнение). Issue: «купить ПО или сделать своё» — её тезис. Fix: одна фраза в `after` раздела со ссылкой (`links`), без сравнения и цифр.
+- [MEDIUM] Location: `ai-crm` («Built-in AI in four CRMs», «Signs your CRM needs an AI layer of its own»). Issue: «встроенный ИИ CRM или свой слой» — её тезис. Fix: не пересказываем; про ATS/CRM — только требование, что ПО пишет оценки и заметки в карточку кандидата, где работают консультанты.
+- [MEDIUM] Location: `/departments/hr` (FAQ «Is it legal to screen CVs with AI?»). Issue: тот же вопрос для внутреннего HR. Fix: в FAQ статьи такой вопрос не добавляем.
+- [MEDIUM] Location: эта статья, `answer`. Issue: цена пилота и «Prices exclude VAT» в кратком ответе (правило 11.11, пункт 10 чек-листа главреда). Fix: убрать цену; второе предложение — факт по ПО из источника ICO (ниже).
+- [MEDIUM] Location: эта статья, раздел «Where the hours go»: «In most agencies the time does not go on finding candidates. It goes on…». Issue: антитеза (humanizer, правило стиля 1) и обобщение без источника. Fix: прямое утверждение, какая рутина идёт вокруг каждой вакансии (чтение неподходящих откликов, согласование времени, ответы «any news?»), без «in most agencies».
+- [MEDIUM] Location: эта статья, FAQ «How do you check for bias?» («Before launch we run the scoring on your past roles…»). Issue: пункт чек-листа о проверке на своих вакансиях может повторить ответ. Fix: в чек-листе — что просить у поставщика (результаты по группам, тест на ваших прошлых вакансиях и повтор по графику), другими словами; FAQ не трогаем.
+
+**Тезисы, которые не пересказываем** (максимум одна фраза со ссылкой или названием статьи):
+- DPIA (формат, таблица рисков), lawful basis, DPA и роль поставщика, передачи за пределы UK → `gdpr-and-ai`;
+- купить, подключить или разработать → `custom-ai-vs-off-the-shelf`;
+- встроенный ИИ CRM по тарифам → `ai-crm` (не упоминаем);
+- онбординг, right to work, график хранения записей → `hr-workflow-automation` (не упоминаем);
+- Articles 22A–22D и Recruitment rewired → раздел «The rules you need to follow» этой же статьи;
+- общие оговорки (оплата ИИ провайдерам, данные на аккаунтах клиента, бесплатный аудит) и рефрен «people decide, AI drafts» — в новом разделе не пишем.
+
+### Мета (что меняем, что нет)
+
+- `title` (= H1), `description`, `slug`, `date`, `dateLabel`, `cat` — **не меняем** (правило 2; данных Search Console нет). Запрос «AI recruitment software» получает H2 и первые слова раздела.
+- `updated:'2026-12-02'`.
+- `minutes`: пересчитать после правки (ожидаемо 8).
+- `excerpt` (не мета, по желанию): можно дописать выбор ПО, например «Screening, scheduling and candidate follow-up, and what to ask before you buy AI recruitment software.» Цену из excerpt убрать вместе с ней.
+- **`answer`** (2–3 предложения, без цены): первое — что агентство отдаёт ИИ (скоринг CV по брифу с причинами, ответ каждому кандидату в тот же день, запись на собеседования, новости кандидатам и клиентам) и что шорт-лист и решения за консультантами; второе — факт из источника 3: перед покупкой ИИ-инструмента для рекрутинга ICO советует сделать DPIA, лучше на этапе закупки, и получить от поставщика доказательства, что предвзятость снижена. Не повторять формулировки answer страницы `/industries/recruitment` и `/departments/hr`.
+
+### Структура после правки (7 разделов + «Sources», 850–1 000 слов)
+
+1. **Where the hours go** — переписать первый абзац без антитезы (см. выше), остальное как есть.
+2. **Screening: scores with reasons, decisions by people** — без изменений.
+3. **Scheduling without the back-and-forth** — без изменений.
+4. **Follow-up that keeps candidates warm** — без изменений.
+5. **The rules you need to follow** — без изменений, кроме удаления последней фразы (ссылка на «GDPR and AI» переезжает в раздел 6).
+6. **AI recruitment software: what to look for** — новый, 300–380 слов.
+   `p`, абзац 1: «AI recruitment software» — первые слова. Что это общими категориями: гайд DSIT называет четыре этапа, где применяют ИИ, — sourcing, screening, interview, selection (источник 4); в агентстве такой ИИ встроен в ATS или recruitment CRM либо подключается к ним отдельным инструментом. Правила раздела 5 становятся вопросами к поставщику. Ни одного названия вендора (Bullhorn остаётся только в FAQ, как сейчас).
+   `p`, абзац 2: почему спрашивать: ICO проверил разработчиков и поставщиков ИИ-инструментов для рекрутинга и дал почти 300 рекомендаций, все приняты полностью или частично; среди находок — инструменты, которые позволяли отсеивать кандидатов по защищённым признакам, и инструменты, которые собирали больше данных, чем нужно, и хранили их бессрочно, собирая базы кандидатов без их ведома (источник 3, опубликовано 6 November 2024). DSIT: поставщик должен подтвердить заявления о точности, справедливости и возможностях документами — оценками воздействия и рисков, model cards, своим DPIA (источник 4).
+   `list` — чек-лист, accent bullets с жирной вводной до «:» (заголовок не начинается с How/Step и не содержит start/launch — нумерации не будет). Пунктов столько, сколько есть; ориентир 7:
+   - Reasons for every score: оценка показывает, какое требование брифа выполнено или нет, чтобы консультант мог проверить и отменить; без причины сотрудники не понимают рекомендацию (пример DSIT с инструментом поиска кандидатов). Раздел 2 не пересказывать: одна строка.
+   - Bias evidence by group: результаты bias audit или тестов точности по полу, этнической принадлежности, возрасту и инвалидности, на британских данных и с учётом закона о равенстве (вопросы DSIT); фильтров по защищённым признакам и их заменителям в ПО быть не должно (находка ICO).
+   - A test on your own roles: проверка на ваших прошлых вакансиях до запуска и повтор по графику после, потому что качество модели в вашей среде может отличаться от демо и падать со временем (DSIT, pilot и live operation). Без цифр из примеров DSIT.
+   - Candidate data kept to the minimum: какие данные собирает, сколько хранит, можно ли удалять по вашему графику, не пополняет ли поставщик свою базу кандидатов вашими CV (вопрос ICO 6).
+   - What candidates are told: текст для кандидатов, что используется ИИ, как и зачем, как оспорить решение и как выйти на человека (вопрос ICO 5; DSIT «Ensuring transparency»). Правило 22A–22D не повторять — оно в разделе 5.
+   - A route around the tool: способ вывести кандидата из автоматической оценки или ИИ-собеседования в ручной разбор, когда инструмент ставит его в невыгодное положение; это нужно для разумных приспособлений по section 20 Equality Act 2010 (DSIT; пример DSIT: кандидаты, сообщившие об инвалидности, идут в ручной разбор). ⚖ Формулировку про закон — только как у DSIT, без расширений.
+   - Contract and data protection: DPIA до покупки, лучше на этапе закупки; в договоре — кто контролёр и кто процессор, письменные инструкции поставщику и целевые показатели точности и предвзятости (вопросы ICO 1 и 3). Формат DPIA и lawful basis — одна фраза с названием «GDPR and AI» (ссылка в `links`).
+   - Fit with your CRM: оценки, заметки и статусы пишутся в карточку кандидата в ATS или CRM, где работают консультанты, через API. Без списков интеграций и job boards (источника нет).
+   `after`: одна фраза — если готовое ПО не совпадает с вашим процессом (скоринг по вашим брифам, запись в вашу CRM), как выбрать между покупкой, подключением и своей сборкой, разобрано в статье о custom AI и готовых инструментах (`links`). Без цифр.
+7. **What it costs** — последний раздел с ценой. Таблицу сверить с `packages` / `price()` в `lib/intl.ts` (с 23.11 пилот standard/complex, сопровождение basic/active); цены только из переменных. В `p` оставить одну фразу об оплате ИИ-провайдеров (здесь без неё читатель ошибётся в бюджете), формулировку не копировать из других статей. **CTA** — в `after` (сейчас последняя фраза стоит в `p` над таблицей): конкретный шаг по теме — пилот на одном этапе, скрининг, проверенный на ваших прошлых вакансиях, со страницы `/industries/recruitment`. Не «contact us», не «free 30-minute audit», не «Book an audit…: our page shows…».
+8. **Sources** — последний блок, `{h:'Sources',list:[…]}`, 4 строки (2 прежние перепроверить и обновить дату, 2 новые для раздела 6). Порог «2–3 источника» — для новых статей; у UPDATE прежние строки подтверждают раздел 5 и остаются.
+
+**FAQ** — 4 вопроса остаются, новых не добавляем (лимит 3–4). Вопрос о законности скрининга не ставим (он на `/departments/hr`).
+
+### `links` (3 внутренние)
+
+1. `['industries/recruitment','AI for recruitment agencies: a screening pilot']` — коммерческая страница и CTA, первой (от позиции зависит блок «Related guides» на странице, `lib/related-articles.ts`).
+2. `['blog/gdpr-and-ai','GDPR and AI: DPIA, lawful basis and privacy notice']` — как сейчас; владелец DPIA и lawful basis.
+3. `['blog/custom-ai-vs-off-the-shelf','Custom AI vs off-the-shelf tools: buy, connect or build']` — новая; анкор отличается от «Built-in AI or a custom build: how to decide» и «Custom AI or off-the-shelf tools» в других статьях.
+
+Убираем `services/ai-agents` (на неё ссылаются ещё 4 статьи) и `blog/ai-for-accounting-firms` (не по теме; у неё останется 1 входящая из `links`, добор — PROMO 13.12 и UPDATE 08.12). Если координатор хочет сохранить `services/ai-agents`, это 4-я ссылка, не вместо коммерческой.
+
+**Входящая ссылка (по желанию, в день выхода):** в `links` статьи `hr-workflow-automation` 4-й `['blog/ai-for-recruitment-agencies','AI recruitment software: what to ask before buying']` — у неё этап после оффера, рекрутинг до оффера логично рядом; правка опубликованной статьи идёт через копирайтера и главреда. Сейчас ни одна статья не ссылается сюда через `links`; страница получает входящие только с `/industries/recruitment` и `/departments/hr` (блоки «Related guides»).
+
+### Первоисточники (открыты 01.12.2026)
+
+1. (есть) `UK GDPR, Articles 22A–22D: https://www.legislation.gov.uk/eur/2016/679/article/22A` — перепроверить, дату — день открытия.
+2. (есть) `ICO, Recruitment rewired: https://ico.org.uk/about-the-ico/what-we-do/recruitment-rewired/` — перепроверить, дату — день открытия.
+3. (новый) `ICO, questions before buying AI for recruitment: https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/11/thinking-of-using-ai-to-assist-recruitment-our-key-data-protection-considerations/ (checked 2 December 2026)` — новость ICO от 6 November 2024: шесть вопросов перед закупкой (DPIA «prior to using an AI tool, ideally at the procurement stage»; lawful basis; controller/processor, «explicit and comprehensive written instructions», «performance measures such as statistical accuracy and bias targets»; «seek clear assurances from the AI provider that they have mitigated bias and ask to see any relevant documentation»; прозрачность и «how they can challenge any automated decisions»; минимум данных); находки аудита («allowing recruiters to filter out candidates with certain protected characteristics», «retained it indefinitely to build large databases of potential candidates without their knowledge»); «almost 300 clear recommendations… all of which have been accepted or partially accepted». Вводная 46 знаков, с запятой, без точек. Адрес длинный: проверить строку на 390 px; если уходит вбок — короче официального адреса этой страницы нет, оставить и показать главреду скриншот.
+4. (новый) `DSIT, Responsible AI in Recruitment: https://www.gov.uk/government/publications/responsible-ai-in-recruitment-guide (checked 2 December 2026)` — Published 25 March 2024, при участии ICO, EHRC, REC, APSCo UK, CIPD. Этапы: sourcing, screening, interview, selection; поставщик подтверждает заявления документами («impact assessments, risk assessments, model cards and/or a DPIA»); вопрос о точности «across different groups/protected characteristics with specific reference to understanding the UK context»; bias audit повторять после запуска; пилот на своих данных до развёртывания; мониторинг и model drift; reasonable adjustments по section 20 Equality Act 2010, при невозможности — инструмент убирают из процесса для этого кандидата; signposting ИИ для кандидатов. Гайд сам говорит, что это не юридическая консультация, — так и подаём.
+
+Строк с этими двумя адресами в «Sources» других статей .com и .ge нет (поиск по `lib/intl-blog.ts` и `lib/ge-blog.ts`, 01.12.2026). Списки вендоров из выдачи, отчёты вендоров и юрфирм (Lewis Silkin, Pinsent Masons и др.) не источники.
+
+⚖ В день выпуска копирайтер заново открывает источники 1–4 и ставит дату фактического открытия. Новых правовых утверждений сверх раздела 5 и формулировок ICO/DSIT не добавляем; ссылка на section 20 Equality Act 2010 — только в рамке DSIT.
+
+### Каркасы, которых избегаем (02.12)
+
+Действуют блоки 16.11, 18.11, 24.11, 25.11, 27.11, 28.11, 30.11 и 01.12. Добавлено 02.12:
+- раздел 6 — не «топ-N инструментов» и не таблица «Tool / Best for / Price»; ни одного названия продукта;
+- пункты чек-листа не начинаются одинаково («Ask…», «Check…» в каждом); вводные — существительные;
+- нет цифр из примеров DSIT (97%, 90%, 20%, 40%) и маркетинговых цифр вендоров из выдачи;
+- последний раздел — карточки цен с CTA в `after`; это отличается от `ai-roi` (таблица минут + суммы в `after`).
+
+### Риски
+
+1. Раздел по «ai recruitment software» стоит в статье с другим главным интентом («ai for recruitment agencies»); топ по ПО держат списки вендоров. Через 6–8 недель смотреть показы по запросам о ПО в Search Console (когда вернётся доступ): если показы есть, а позиция низкая — решать «развести»: отдельная статья-чек-лист, а раздел здесь заменяется ссылкой на неё. Адрес этой статьи не меняется, 308 не нужен.
+2. Выдача снята WebSearch (в основном США); UK-топ — DataForSEO SERP, платно, только с согласия владельца.
+3. Строка `lead-generation-chatbot` (ноябрь, «ср 02.12 перенос на декабрь») в декабрьскую таблицу не попала и не опубликована — решение за координатором (вернуть строкой декабря или снять).
