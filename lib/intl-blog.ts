@@ -20,28 +20,6 @@ const avgCall=3,rcIncl=incl('rc-start'),rcProIncl=incl('rc-pro'),rcMonthN=price(
 const callMonth=(fee:number,included:number,calls:number)=>{const extra=Math.max(0,calls*avgCall-included);return extra?fmt(fee+extra*uLo/100)+'–'+fmt(fee+extra*uHi/100):fmt(fee);};
 const extraUsage=(minutes:number,included:number)=>{const extra=Math.max(0,minutes-included);return fmt(extra*uLo/100)+'–'+fmt(extra*uHi/100);};
 const callRow=(calls:number)=>[calls+' calls a month',(calls*avgCall).toLocaleString('en-GB')+' minutes of calls',callMonth(rcMonthN,rcIncl,calls),callMonth(rcProMonthN,rcProIncl,calls)];
-// Example calculation for ai-roi. Cost of a staff hour: ONS ASHE 2026 (provisional, released 22 October 2026), median hourly
-// earnings excluding overtime for full-time employees £20.81; HMRC rates for 2026–27: employer Class 1 NI 15% above the
-// £5,000 secondary threshold, Employment Allowance £10,500 (checked 30 November 2026). 37.5 paid hours a week (1,950 a year)
-// and a 3% employer pension are our assumptions. Annual pay is rounded to pounds and the hour to pence (£40,580 → £24.17),
-// so every sum shown in the text can be redone by hand.
-const roiPay=20.81,roiYearH=1950,roiNiRate=.15,roiNiFrom=5000,roiPension=.03,roiEA=10500;
-const roiGross=Math.round(roiPay*roiYearH),roiNi=(roiGross-roiNiFrom)*roiNiRate,roiPens=roiGross*roiPension;
-const roiHour=Math.round((roiGross+roiNi+roiPens)/roiYearH*100)/100,roiHourEA=Math.round((roiGross+roiPens)/roiYearH*100)/100;
-const gbp2=(n:number)=>'£'+n.toFixed(2),pct=(n:number)=>Math.round(n*100)+'%';
-// 120 visit reports a month at 20 minutes; an AI draft takes 5 minutes to check; 1 draft in 10 is rewritten (5 + 20 minutes).
-const roiN=120,roiRw=roiN/10,roiOk=roiN-roiRw,roiMin=20,roiCheck=5,roiRwMin=roiCheck+roiMin;
-const roiHToday=roiN*roiMin/60,roiHAi=(roiOk*roiCheck+roiRw*roiRwMin)/60,roiNetH=roiHToday-roiHAi;
-// Assumptions: AI usage £30 a month, 12 hours of the process owner's time in the pilot, about a month of setup and testing
-// (the pilot on /solutions takes 2–4 weeks), so 11 live months in year one, 6 overtime hours that stop.
-const roiUsage=30,roiOwnerH=12,roiLive=11,roiOtH=6;
-const roiMonth=roiNetH*roiHour,roiBen1=roiMonth*roiLive,roiOwner=roiOwnerH*roiHour;
-const roiCost1=price('pilot')+roiLive*price('care')+roiLive*roiUsage+roiOwner,roiPct1=Math.round((roiBen1-roiCost1)/roiCost1*100);
-const roiOneOff=price('pilot')+roiOwner,roiNetMonth=roiMonth-price('care')-roiUsage,roiPayback=Math.round(roiOneOff/roiNetMonth);
-const roiBen2=12*roiMonth,roiCost2=12*(price('care')+roiUsage),roiPct2=Math.round((roiBen2-roiCost2)/roiCost2*100);
-const roiOt1=roiOtH*roiHour*roiLive,roiShare=Math.round(roiNetH/roiHToday*100);
-// Employment Allowance is one sum per employer: how many employees at the example pay it covers, and small numbers as words.
-const roiEAStaff=Math.round(roiEA/roiNi),roiWord=(n:number)=>['no','one','two','three','four','five','six'][n]??String(n);
 
 // Example calculation for ai-roi. Cost of a staff hour: ONS ASHE 2026 (provisional, released 22 October 2026), median hourly
 // earnings excluding overtime for full-time employees £20.81; HMRC rates for 2026–27: employer Class 1 NI 15% above the
