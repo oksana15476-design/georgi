@@ -1,6 +1,6 @@
 {
  "campaign": "organic_{month}",
- "about": "Real stories with sources for the plan to 31 December (docs/SMM-PLAN-2026-12.md, section 4.3): Samsung (3.12), Octopus Energy (17.12), Zillow (25.12); Mata v. Avianca goes only to Telegram and Threads (16.12). Feed only (Instagram and Facebook): the Threads short version is in threads-2026-12.json (text, no pictures) and the detailed Telegram version in telegram-2026-12.json at 18:00. Workshop style without \"style\". Sources on a slide and in the caption.",
+ "about": "Real stories with sources for the plan to 31 December (docs/SMM-PLAN-2026-12.md, section 4.3): Samsung (3.12), Octopus Energy (17.12), Zillow (25.12); Mata v. Avianca goes only to Telegram and Threads (16.12). Feed only (Instagram and Facebook): the Threads short version is in threads-2026-12.json (text, no pictures) and the detailed Telegram version in telegram-2026-12.json at 18:00. Workshop style without \"style\". Sources on a slide and in the caption. Week 14–20 December: c15-octopus (17.12). Sources checked 2 December 2026: City AM, 8 May 2023, on Greg Jackson’s column in The Times; kraken.tech/utility-grade-ai (Magic Ink, Human Assist figures). The Times column itself was not available (paywall).",
  "langs": [
   "ru"
  ],
@@ -67,6 +67,59 @@
     }
    ],
    "text": "Весной 2023 года полупроводниковое подразделение Samsung разрешило инженерам пользоваться ChatGPT. Вскоре The Economist Korea написал о трёх случаях, когда сотрудники отправили в чат служебные данные. Один просил найти ошибки в исходном коде, второй оптимизировать код, третий загрузил расшифровку записи совещания, чтобы сделать протокол.\n\nВ мае 2023 года одно из крупнейших подразделений Samsung, мобильной техники и бытовой электроники (по данным AFP), запретило генеративный ИИ на рабочих компьютерах, планшетах и телефонах и во внутренней сети. В служебной записке запрет назван временным, пока компания готовит безопасную среду для таких инструментов. С личных устройств сотрудников попросили не загружать служебные данные, за нарушение грозит взыскание вплоть до увольнения. Samsung подтвердил Bloomberg подлинность записки.\n\nЧто взять себе: правило о том, какие данные можно отправлять в ChatGPT, команде нужно раньше, чем кто-то вставит туда код или договор. Три таких правила мы публиковали в Telegram-канале 29 ноября.\n\nКак мы учим команды работать с ИИ на их задачах: {link}\n\nПодписывайтесь на Praxen AI: реальные истории ИИ в компаниях, с источниками.\n\nИсточники: The Economist Korea, 30 марта 2023 (в пересказе Engadget, 7 апреля 2023); Bloomberg, 2 мая 2023 (в пересказе TechCrunch и Fortune).\n\n#ИИвбизнесе #Samsung #ChatGPT #безопасностьданных"
+  },
+  {
+   "id": "c15-octopus",
+   "date": "2026-12-17",
+   "time": "11:00",
+   "pillar": "story",
+   "accent": "white",
+   "link": "https://praxenai.ge/ru/departments/support",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Реальная история · 2023",
+     "title": "Octopus Energy: письма клиентам *с черновиком от ИИ*",
+     "sub": "Британский поставщик электричества и газа. По словам главы компании и данным платформы Kraken"
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "kicker": "Что было",
+     "title": "Май 2023",
+     "items": [
+      "Глава Octopus Energy Грег Джексон пишет в The Times: ИИ отвечает на письма клиентов",
+      "По его словам, ИИ делает работу 250 человек",
+      "Удовлетворённость клиентов: 80% у писем ИИ, 65% у писем сотрудников",
+      "К сокращениям в компании это, по словам Джексона, вряд ли приведёт"
+     ]
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "kicker": "Что сейчас",
+     "title": "Платформа Kraken, созданная в Octopus",
+     "items": [
+      "60% исходящих писем у компаний на Kraken начинаются с черновика ИИ-инструмента Magic Ink",
+      "Через Magic Ink уходит больше 2 млн писем в месяц",
+      "Помощником Human Assist пользуются больше 8 000 сотрудников поддержки"
+     ]
+    },
+    {
+     "layout": "cover",
+     "bg": "white",
+     "kicker": "Что взять себе",
+     "title": "Начинать *с черновиков*",
+     "sub": "ИИ готовит ответ по вашей базе знаний, сотрудник читает и отправляет. По его правкам видно, где ИИ ещё ошибается"
+    },
+    {
+     "layout": "cta",
+     "title": "Подписывайтесь *на Praxen AI*",
+     "sub": "Реальные истории ИИ в компаниях, с источниками. Поддержка клиентов: praxenai.ge/ru/departments/support",
+     "button": "praxenai.ge/ru/departments/support"
+    }
+   ],
+   "text": "В мае 2023 года глава британской Octopus Energy Грег Джексон написал в колонке для The Times, что ИИ отвечает на письма клиентов компании и делает работу 250 человек. По его словам, удовлетворённость клиентов письмами ИИ составила 80%, письмами сотрудников 65%. К сокращениям в компании это, по словам Джексона, вряд ли приведёт.\n\nKraken — технологическая платформа, которую создали в Octopus. Сейчас на её сайте сказано, что 60% исходящих писем у компаний на Kraken начинаются с черновика ИИ-инструмента Magic Ink. Через него уходит больше 2 млн писем в месяц, а помощником Human Assist пользуются больше 8 000 сотрудников поддержки.\n\nЧто взять себе: начинать с черновиков. ИИ готовит ответ по вашей базе знаний, сотрудник читает и отправляет. По правкам сотрудника видно, где ИИ ещё ошибается.\n\nКак ИИ помогает операторам поддержки: {link}\n\nПодписывайтесь на Praxen AI: реальные истории ИИ в компаниях, с источниками.\n\nИсточники: City AM, 8 мая 2023, о колонке Грега Джексона в The Times; сайт kraken.tech, раздел Utility-Grade AI (проверено 2 декабря 2026).\n\n#ИИвбизнесе #OctopusEnergy #поддержкаклиентов #ИИассистент"
   }
  ]
 }
