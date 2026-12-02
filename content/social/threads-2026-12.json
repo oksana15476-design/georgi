@@ -1,5 +1,5 @@
 {
- "about": "Threads posts of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): 11:00 and 17:00 Tbilisi (weekends 12:00 and 17:00). Text-only, rules of docs/THREADS-PLAYBOOK.md: own opinion first, the question at the end; links in 2 posts of the month (4.12, 19.12). Cases go here as a short text version. Captions: content/social/out/threads-2026-12/<id>/captions.md, section threads, parts split by ---. 11–13.12: the workshop countdown is kept, so by the plan (section 3.3) our posts of 11 and 12.12 and one of 13.12 are \"off\" (written, ready to switch on if the countdown is dropped). 7.12 11:00 «Пара слов о себе» [Ф] is not written: no owner facts.",
+ "about": "Threads posts of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): 11:00 and 17:00 Tbilisi (weekends 12:00 and 17:00). Text-only, rules of docs/THREADS-PLAYBOOK.md: own opinion first, the question at the end; links in 2 posts of the month (4.12, 19.12). Cases go here as a short text version. Captions: content/social/out/threads-2026-12/<id>/captions.md, section threads, parts split by ---. 11–13.12: the workshop countdown is kept, so by the plan (section 3.3) our posts of 11 and 12.12 and one of 13.12 are \"off\" (written, ready to switch on if the countdown is dropped). 7.12 11:00 «Пара слов о себе» [Ф] is not written: no owner facts. Week 14–20 December: t59–t72; the link post of the week is t70 (19.12). If the owner turns on the post-workshop block (plan, section 3.5), t59 and t60 (14.12) get \"off\".",
  "posts": [
   {
    "id": "t35-december-rush",
@@ -148,6 +148,90 @@
    "date": "2026-12-13",
    "time": "17:00",
    "off": "Отсчёт к воркшопу оставлен: 13.12 в Threads выходит t17-thanks, один наш пост снимаем (план, раздел 3.3). Убрать off, если отсчёт снимут",
+   "slides": []
+  },
+  {
+   "id": "t59-what-we-do-wording",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t60-who-answers-chats",
+   "date": "2026-12-14",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t61-hotel-night-arrivals",
+   "date": "2026-12-15",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t62-gift-certificates",
+   "date": "2026-12-15",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t63-mata-avianca",
+   "date": "2026-12-16",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t64-check-chatgpt-facts",
+   "date": "2026-12-16",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t65-octopus",
+   "date": "2026-12-17",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t66-client-emails",
+   "date": "2026-12-17",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t67-holiday-messages",
+   "date": "2026-12-18",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t68-learn-or-check",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t69-handoff-metric",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "slides": []
+  },
+  {
+   "id": "t70-three-formats",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t71-no-discount-robot",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t72-ski-season",
+   "date": "2026-12-20",
+   "time": "17:00",
    "slides": []
   }
  ]
