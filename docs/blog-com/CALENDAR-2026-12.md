@@ -218,3 +218,116 @@
 3. Страница помощи Business Suite собирается скриптом; меню автоматизаций Meta меняет часто. Копирайтер сверяет её в браузере в день выпуска.
 4. Выдача снята WebSearch (в основном США); топ UK — DataForSEO SERP, платный, только с согласия владельца.
 5. Попутно: в `automated-instagram-dms` упомянут Handover Protocol. Для Instagram он в обзоре Meta остаётся (Instagram Messaging overview, 02.12), правка не нужна; для Messenger его в этой статье не пишем.
+
+## Бриф 04.12 UPDATE ai-voice-agents (SEO-редактор, 03.12.2026)
+
+Строка «чт 03.12 UPDATE (перенос из ноября) `/blog/ai-voice-agents`», после сдвига 01.12 выход **пт 04.12.2026**. Порядок сверен с `lib/intl-blog.ts` 03.12: `facebook-messenger-chatbot` вышла 03.12 (`date:'2026-12-03'`), перед ней `ai-for-recruitment-agencies` (`updated:'2026-12-02'`); у `ai-voice-agents` поля `updated` нет, правка не делалась. Строка таблицы «пт 04.12 NEW `accounts-receivable-automation`» по сдвигу 01.12 выходит сб 05.12, дальше по порядку. Брифа этой строки не было, пишу новый. **Вердикт: go, UPDATE.** Адрес, title, H1 и description не меняем: данных Search Console нет (доступа нет с 16.11).
+
+**Запросы и спрос** (DataForSEO, Google Ads UK, среднее за 12 месяцев; группы не суммируем):
+- главный, владелец с 09.10: **ai voice agent** — 390 (`docs/seo-data/volumes-en-UK-2026-10-07.csv`, замер 07.10.2026); в `docs/seo-data/uk-ideas-2026-11-02.csv` (замер 02.11.2026) та же фраза — 320. Это разные замеры, в тексте цифр нет;
+- новый раздел (uk-ideas 02.11): **ai voicemail** 40 · **ai voicemail greeting** 20 · «phone system with auto attendant» / «phone auto attendant system» / «business phone system with auto attendant» / «automated attendant phone system» 40 (одна группа);
+- не берём: «ai voice message» 30. Выдача (WebSearch 03.12): голосовые сообщения в мессенджерах, голосовые в LinkedIn от сервисов рассылок, озвучка текста. Интент не наш. «business phone system with auto attendant» — интент покупки телефонии: в топе каталоги и страницы RingCentral, Dialpad, 8x8. Мы её не продаём, поэтому «auto attendant» стоит в H2 и первом абзаце раздела, но ранжирования по этой фразе не ждём.
+
+**Выдача** (WebSearch 03.12.2026, в основном США; топ UK — платный DataForSEO SERP, не запускали):
+- «ai voicemail» — у запроса четыре смысла: расшифровка и сортировка голосовой почты, агент, который берёт трубку вместо почты, голосовые в исходящих продажах (voicemail drop), приложения (Beesly, Agent4). Плюс документация Vapi, ElevenLabs и Telnyx о распознавании автоответчика;
+- «ai voicemail greeting» — генераторы приветствий: текст озвучивает синтетический голос (ElevenLabs, Murf, Podcastle, Allo, CloudTalk);
+- «business phone system with auto attendant UK» — Expert Market, RingCentral ×5, Dialpad, Plexatalk, The VoIP Shop, Moneypenny;
+- «ai voice agent vs IVR» — блоги RingCentral, NICE ×2, Nextiva, JustCall, Yeastar ×3, Fin;
+- «ai voice agent UK» и «ai phone answering service UK» — вендоры и каталоги (Moneypenny, SourceForge, Fasthosts, CloudTalk).
+- **seo-cluster:** общих адресов в топ-10 между «ai voicemail», «auto attendant», «ai voice agent vs IVR» и «ai phone answering service» — 0 (JustCall, RingCentral, SourceForge и Moneypenny встречаются в нескольких выдачах, но страницы разные). Порог «7 из 10» не достигнут нигде. Спрос 20–40 на отдельную статью мал, другого адреса под эти запросы в блоге нет, а title статьи уже называет IVR и voicemail. Поэтому это разделы владельца, как решено в строке календаря. Если в Search Console (когда вернётся доступ) по «ai voicemail» будут показы без кликов, решать «развести».
+- **Пробел, который берём:** телефонные системы сами добавляют ИИ к меню. С 30.09.2026 для всех клиентов доступен Microsoft Teams Phone Agent: по документации он «extends auto attendants» разговором, может проверять звонящего (screen calls), отвечать на вопросы и записывать на приём. В Teams Cloud Voicemail появилась ИИ-сортировка голосовой почты. Из выдачи об этом никто не пишет (источники 1, 2).
+
+**Вопрос читателя:** «У нас голосовое меню (auto attendant) и голосовая почта. Что из этого заменит ИИ-агент, а что можно оставить и дополнить ИИ: расшифровку почты, приветствие, проверку звонящего?» MOFU. Читатель — владелец или офис-менеджер британской компании с одним-двумя номерами и облачной телефонией.
+
+**Коммерческая страница:** `/services/ai-receptionist` (title «AI receptionist UK: 24/7 call answering and pricing»). Статья объясняет, чем агент отличается от меню и почты и как встаёт рядом с ними. Сценарии, FAQ и «tested»-пункты страницы не копирует. Обещаем только то, что есть в пакетах (`packages` в `lib/intl.ts`): Start — один номер, ответы на частые вопросы, запись в календарь, перевод на человека, до `rcIncl` минут; CRM и квалификация лидов — только Pro.
+
+### Что не так сейчас (seo, аудит 03.12)
+
+- [HIGH] Location: `answer`. Issue: цена пилота в кратком ответе (`rcSetup`, `rcMonth`, `rcIncl`, `usage`) — нарушено правило 11.11. Первое предложение близко к `answer` страницы ресепшна и `ai-phone-answering-service` (тройка «answers questions, books appointments, takes messages»). Fix: новый `answer` без цены, 2–3 предложения. Определение агента своими словами, без этой тройки, и факт по теме: auto attendant понимает только кнопки и короткий набор заданных голосовых команд, голосовая почта записывает сообщение на потом (источник 1).
+- [HIGH] Location: раздел «What it costs» (абзац «You pay for three things», карточки цен, пример «400 calls… 1,200 minutes»). Issue: пересказ тезиса и расчёта `ai-receptionist-cost-uk` (три части цены, итоги по объёму звонков), каркас «пример → карточки цен», фраза о бесплатном аудите. Цена Pro дублирует страницу. Fix: раздел становится последним, «What each option costs» — сравнение трёх вариантов, цена Praxen один раз (см. раздел 7 ниже). Расчёт удалить. ⚠ После удаления `extraUsage(1200,rcIncl)` хелпер `extraUsage` (строка 19 `lib/intl-blog.ts`) нигде не используется: удалить его, иначе упадёт eslint.
+- [HIGH] Location: нет раздела под «ai voicemail» и «auto attendant», нет «Sources», нет `updated`. Fix: раздел 2, три первоисточника, `updated:'2026-12-04'`.
+- [MEDIUM] Location: «How to test it before going live», пункты «Collect the real call types», «Go live on part of the line», «Review and widen». Issue: тезис `ai-phone-answering-service` («How to compare them on your own calls»: выгрузить месяц звонков, пустить ИИ на часть линии) и запрещённый каркас ноября («выбрать одно → прошлые примеры → пробные недели»). Fix: оставить только голосовые проверки (см. раздел 6); пробный запуск на части линии — одна фраза со ссылкой на гайд по ответу на звонки.
+- [MEDIUM] Location: «Handover to people», пункт «Out of hours». Issue: дежурный, срочность и ночные правила — тезис `ai-phone-answering-service` («Setting up out-of-hours cover»). Fix: одна фраза и отсылка по названию к гайду.
+- [MEDIUM] Location: «Where it needs a person», пункт «Complaints and distress». Issue: дубль триггера в «Handover» этой же статьи и раздела «Where a person still makes the difference» `ai-phone-answering-service`. Fix: убрать пункт, триггер в «Handover» оставить.
+- [MEDIUM] Location: FAQ «Can we keep our current phone number?» и «Do callers know they are speaking to AI?». Issue: третья копия на сайте (FAQ страницы ресепшна и `ai-receptionist-cost-uk`; «Will callers be put off» в `ai-phone-answering-service`). Fix: заменить (см. FAQ ниже).
+- [MEDIUM] Location: «Calls an AI voice agent handles well», пункт «New enquiries» (квалификация, HubSpot, Pipedrive). Issue: это функции Pro; в статье без оговорки похоже на Start. Fix: дописать «on the Pro plan» одной вставкой. Пункт «Routing» перенести в раздел 2 (проверка звонящего).
+
+### Тезисы, которые не пересказываем (одна фраза или название статьи)
+
+- ответ в нерабочие часы, дежурный, срочность, 999, смесь «ИИ и люди», ключевые клиенты на прямой линии, сравнение с живой службой → `ai-phone-answering-service`;
+- три части цены, итоги при 100/300/600 звонках, окупаемость пропущенных звонков, рассрочка setup → `ai-receptionist-cost-uk`;
+- уведомление о конфиденциальности целиком, законное основание, DPIA → `gdpr-and-ai`. Здесь только то, что звонящий слышит в начале звонка;
+- праздничные приветствия и тексты «офис закрыт» → строка 15.12 `christmas-out-of-office` (`recheck`): здесь без примеров праздничных текстов, только упоминание vacation greeting;
+- общие оговорки (токены, данные на аккаунтах клиента, бесплатный аудит) и рефрен «people decide» — не пишем.
+
+### Мета
+
+- `updated:'2026-12-04'`; `date`, `dateLabel`, `slug`, `cat` без изменений; `minutes` 6 → 7, если блоки вырастут больше чем до 1 150 слов.
+- `title` (H1), `description` — **без изменений**. Description обещает «costs and how to test it»: оба раздела остаются, только короче.
+- `excerpt` (виден только в карточках блога, это не мета для поиска) можно обновить, пример (124): «Press-1 menus, voicemail with AI transcription or a voice agent: what callers hear, where each fits and what each one costs.»
+- «auto attendant» — в первом абзаце раздела 1 и в H2 раздела 2; «AI voicemail» — в первом предложении раздела 2; «AI voice agent» — в `answer` и в первом предложении раздела 1 (уже есть).
+
+### Структура (7 разделов + «Sources», блоки 1 000–1 250 слов)
+
+1. **What callers get from each option** — оставить и таблицу не трогать. В первое предложение `p` добавить, что облачные телефонные системы называют IVR-меню auto attendant: звонящий нажимает кнопку или говорит одну из заданных голосовых команд, меню ведёт по часам работы, нерабочим часам и праздникам (источник 1).
+2. **AI voicemail, call screening and auto attendants** (новый, 250–320 слов). `p`: у «AI voicemail» несколько смыслов, разбираем по одному. Список с жирной вводной, 4 пункта:
+   - **Transcribed voicemail.** Голосовая почта приходит с аудио и расшифровкой. В Teams ИИ-сортировка (triage) расставляет приоритеты по расшифровке. Условия: программа Frontier, язык арендатора английский, личная почта — лицензия Microsoft 365 Copilot и оплата по использованию, общая — только оплата по использованию (источник 2). Помогает с теми, кто оставил сообщение, а не с теми, кто повесил трубку (без цифр «сколько вешают трубку»).
+   - **A greeting written by AI.** Текст приветствия черновиком пишет ИИ, читает синтетический голос (text-to-speech) или записанный файл; есть отдельное приветствие на время отпуска (источники 1, 2). Праздничных примеров нет.
+   - **Call screening.** Агент спрашивает, кто звонит и зачем, до того как звонок дойдёт до сотрудника. Дальше он переводит звонок с кратким резюме или принимает сообщение. Сюда переносится пункт «Routing» из раздела 3. Списки «ключевые номера — сразу человеку» не повторять.
+   - **A voice agent behind the menu.** Меню остаётся для простых развилок. Агенту отдают один пункт меню, нерабочие часы или переполнение очереди: в Teams очередь умеет перенаправлять звонок, когда нет свободных сотрудников, ждущих больше лимита или ожидание слишком долгое (источник 1). Номер остаётся прежним.
+   `after`: одна-две фразы о Teams Phone Agent (общедоступен с 30.09.2026, «extends auto attendants», проверяет звонящих, отвечает на вопросы, записывает на приём, оценка стоимости — в Copilot Credit Estimator; источник 1). Без цены и без оценок качества. Итог для выбора одной фразой: если звонящему нужен ответ или запись во время звонка, почты с расшифровкой мало.
+3. **Calls an AI voice agent handles well** — оставить; «Routing» убрать (ушёл в раздел 2), к «New enquiries» — «on the Pro plan».
+4. **Where it needs a person** — оставить без пункта «Complaints and distress».
+5. **Handover to people** — пункт «Out of hours» сократить до фразы: urgent calls follow your on-call rule, the rest becomes a message. Как настроить ночное покрытие — по названию «our guide to AI phone answering».
+6. **Test calls before going live** (без «How», чтобы не было шагов; 3–4 пункта с жирной вводной): сценарные звонки с трудными случаями (перебивает, две просьбы в одном звонке, акценты, шум, просьба о скидке; 50+ звонков — как на странице, своими словами); проверка зачитывания имён, индексов, email; что легло в календарь и кому ушло сообщение; перевод на человека в рабочие и нерабочие часы. `after`: запуск на части линии и сравнение — одна фраза со ссылкой на гайд по ответу на звонки.
+7. **What each option costs** — последний содержательный раздел. Таблица из 3 колонок (не карточки цен: £ только в одной строке из трёх; копирайтер проверяет на 390):
+   - `['Option','What you pay for','Price']`;
+   - IVR menu or auto attendant | setting up the menu in the phone system you rent | your phone provider’s price list;
+   - Voicemail with AI transcription or triage | transcripts; in Teams, triage is billed by usage, and personal voicemail also needs a Microsoft 365 Copilot licence (источник 2) | Microsoft or your phone provider;
+   - AI voice agent from Praxen (Start) | one-off setup, monthly fee with up to `rcIncl` call minutes, extra minutes at provider cost | `rcSetup` + `rcMonth` a month, extra minutes `usage` (переменные `lib/intl-blog.ts`, не вписывать руками).
+   `after`: цены без VAT — одной фразой. Pro по названию без цены: «adds a CRM connection and lead qualification». Итоги при 100/300/600 звонках — по названию «our AI receptionist cost guide». CTA — последней фразой (см. ниже).
+8. **Sources** — `{h:'Sources',list:[…]}`.
+
+Форма последнего раздела — таблица и `after`. Не проза (03.12) и не карточки цен (02.12).
+
+### FAQ (3), без цен
+
+- «Can AI write and record our voicemail greeting?» ИИ пишет черновик текста. Телефонная система читает его синтетическим голосом или берёт загруженную запись; для отпуска есть отдельное приветствие (источники 1, 2). Приветствие говорит, когда перезвонят. Один короткий пример с пометкой «Example:», не праздничный (`ai voicemail greeting`).
+- «What should callers hear at the start of the call?» ICO: информацию о конфиденциальности дают в момент сбора данных, удобно — коротким уведомлением по ходу (just-in-time notice) со ссылкой на полную версию (источник 3). Приветствие: виртуальный ассистент, звонок записывается, где прочитать уведомление. Полный состав уведомления — по названию «our GDPR and AI guide». ⚖ Без толкования закона сверх слов ICO; формулировку показать владельцу.
+- «What happens if the agent misunderstands a caller?» — оставить, перефразировать так, чтобы не повторять дословно пункт раздела 4 о зачитывании данных.
+
+### `links`
+
+1. `['services/ai-receptionist','AI receptionist: setup, pricing and call types']` — коммерческая страница и CTA, без изменений.
+2. `['blog/ai-receptionist-cost-uk','AI receptionist cost: setup, plan and extra minutes']` (49) — новая, владелец расчёта цены. Анкор отличается от анкора в `ai-phone-answering-service`.
+3. `['blog/ai-phone-answering-service','After-hours answering: AI or a human service']` (44) — владелец ночного покрытия и сравнения с живой службой (анкор сменить, адрес тот же).
+4. `['industries/trades','AI for trades: calls answered on the job']` — оставить четвёртой: входящих на страницу трейдов из блога всего две, удалять не надо.
+
+Входящая на статью уже есть (`ai-phone-answering-service`, анкор «AI voice agent vs IVR menus and voicemail»; fallback для `/industries/estate-agents`). Новых входящих не добавляем.
+
+**CTA** (последняя фраза раздела 7): если на номере уже стоит меню или почта, агента ставят за одним пунктом или на те часы, когда теряется больше звонков; что входит в Start (один номер, ответы, запись, перевод на человека) — на странице AI receptionist. Без «audit», «contact us», «book a call», без обещаний CRM на Start.
+
+### Первоисточники (открыты 03.12.2026)
+
+1. `Microsoft Teams guide to auto attendants: https://learn.microsoft.com/en-us/microsoftteams/plan-auto-attendant-call-queue (checked 3 December 2026)` — «Planning – Overview of voice applications», last updated 2026-11-30. Подтверждает: auto attendant направляет звонок по меню; маршруты на рабочие часы, нерабочие и праздники; подсказки синтезом речи или записью; распознавание речи для заданных базовых команд плюс кнопки; оператор, поиск по имени; очередь при отсутствии сотрудников, превышении числа ждущих или времени ожидания перенаправляет звонок на голосовую почту или Teams Phone Agent; Teams Phone Agent «extend auto attendants with AI-driven, human-like conversations that screen calls, answer questions, manage appointments, and route callers without fixed menus»; «generally available to all customers» 30.09.2026; Copilot Credit Estimator поддерживает Teams Phone Agent (19.10.2026).
+2. `Microsoft Teams Cloud Voicemail set-up: https://learn.microsoft.com/en-us/microsoftteams/set-up-phone-system-voicemail (checked 3 December 2026)` — last updated 2026-11-18. Подтверждает: сообщение приходит с аудио и расшифровкой (если включена); политики — расшифровка, маскировка ненормативной лексики, перевод; настройки — синтез речи по умолчанию, vacation greetings; «Automatic voicemail triage with AI (available through the Microsoft Frontier Program)», LLM по расшифровке; личная — Microsoft 365 Copilot licence и usage-based billing, общая — только usage-based billing; только для арендаторов с английским языком.
+3. `ICO guidance on the right to be informed: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/ (checked 3 December 2026)` — подтверждает: «You must provide privacy information to individuals at the time you collect their personal data from them»; layering и just-in-time notices. На странице плашка: гайд пересматривается после Data (Use and Access) Act. Об этом законе в статье не пишем — тема UPDATE `gdpr-and-ai` 16.12.
+
+Этих трёх адресов нет в «Sources» статей .com и .ge (поиск по `lib/intl-blog.ts` и `lib/ge-blog.ts`, 03.12). Вводные короче 60 знаков, без точек, не кончаются цифрой. Длинные адреса проверить на 390 px. Вендоры из выдачи (RingCentral, NICE, Moneypenny, ElevenLabs и др.) источниками не считаются, их цифры («IVR contains 20–40% of calls») не берём.
+
+**Резерв** (лимит — 3 источника, четвёртый только с разрешения главреда): страница настройки Teams Phone Agent (`.../aa-cq-setup-teams-phone-agent`, 30.11.2026: приветствие по умолчанию «This call will be recorded. I'm a virtual assistant. How can I help you today?», все звонки записываются и расшифровываются для качества и удаляются после обработки, в Индии не поддерживается); лицензии (`.../aa-cq-reference-prerequisites-licensing`: auto attendant — лицензия Teams Phone и бесплатная Resource Account, Phone Agent — ещё Copilot credits и политика расходов); оплата по использованию (`.../aa-cq-plan-teams-phone-agent-ubb`, 25.11.2026: без оплаченной политики Phone Agent работает как обычный auto attendant). Отключение аналоговых линий (gov.uk «moving landlines to digital technologies»: «by January 2027») — не по теме статьи, не берём.
+
+### Каркасы, которых избегаем (04.12)
+
+- `answer` не повторяет тройку «answers questions, books appointments, takes messages» (страница ресепшна, `ai-phone-answering-service`);
+- нет раздела-цены с карточками и примером «N звонков × минуты» (это `ai-receptionist-cost-uk`); нет финала «How to start / go live on part of the line»;
+- в разделе 2 нет таблицы «Option / What the caller gets / What your team has in the morning» — это таблица ночного ответа `ai-phone-answering-service`;
+- Microsoft называем фактами документации, без «game-changer» и без сравнения «лучше/хуже»; Praxen не выдаём за партнёра Microsoft.
+
+### Риски
+
+1. Регулирование: правил Ofcom именно для входящих звонков, на которые отвечает ИИ, в поиске 03.12 не нашли. Утверждать, что их нет, не будем: Ofcom в тексте не упоминаем. PECR касается маркетинговых звонков и автоматических исходящих — это не тема статьи, исходящие звонки агента не обсуждаем. Правовой факт один — слова ICO из источника 3 (⚖ формулировку FAQ показать владельцу). EU AI Act (раскрытие ИИ) не упоминаем: не проверено, и рынок статьи — UK.
+2. Документация Microsoft меняется часто: Teams Phone Agent вышел 30.09, ИИ-сортировка почты в Frontier (ранний доступ). Копирайтер открывает источники 1–2 в день выпуска и ставит дату фактического открытия. Если формулировка «generally available» или условия сортировки изменились — пишем по факту на дату.
+3. Цифр спроса в тексте нет. Выдача снята WebSearch (США); топ UK — DataForSEO SERP, платный, только с согласия владельца.
+4. `extraUsage` после правки не используется — удалить, иначе eslint (`npx eslint components lib app`).
+5. Объём: новый раздел +300 слов, сокращения −250. Держать блоки не больше 1 300 слов, `blog-check.ts` — без FIX (особенно повторы фраз с `ai-phone-answering-service` и `ai-receptionist-cost-uk`).
