@@ -36,7 +36,7 @@ export type PageData={
  // The blog list: cards, newest first, and the newest date for JSON-LD.
  cards?:GeBlogCard[];
  newest?:string;
- // «Статьи по теме» on department, industry, chatbot and training pages.
+ // «Статьи по теме» on department, industry, chatbot and training pages and the departments hub.
  articles?:RelatedArticle[];
  chatbot?:typeof chatbotPage;
 };
@@ -75,6 +75,10 @@ export function pageData(lang:Lang,section:string,slug?:string):PageData{
  }
  if(section==='training'){
   d.articles=geRelated(geArticles,'training',lang);
+  return d;
+ }
+ if(section==='departments'&&!slug){
+  d.articles=geRelated(geArticles,'departments',lang);
   return d;
  }
  if(slug){
