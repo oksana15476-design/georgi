@@ -85,7 +85,7 @@ export function GeArticle({x,post}:{x:X;post:GePost}){
  );
 }
 
-// «Статьи по теме» on department, industry and training pages (lib/related-articles.ts, picked on the server in lib/page-data.ts):
+// «Статьи по теме» on department, industry and training pages and the departments hub (lib/related-articles.ts, picked on the server in lib/page-data.ts):
 // articles in this language that link to the page come first. `extra` is a plain link line under the cards
 // (the chatbot page on sales, support, hotels, clinics, restaurants and retail).
 export function RelatedArticles({x,extra}:{x:X;extra?:[string,string]}){

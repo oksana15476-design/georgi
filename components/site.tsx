@@ -130,7 +130,7 @@ export default function Site({lang='en',section='home',slug,data={}}:Props){
     {isHome&&<div className="desktop-only"><AuditReport x={x}/></div>}
     {isHome&&<Team x={x}/>}
     {isDetail&&<><Scenarios x={x} slug={slug!}/><Tested x={x} slug={slug!}/><Related x={x} slug={slug!}/>{section==='industries'&&<IndustryDepartments x={x} slug={slug!}/>}<PilotSteps x={x} slug={slug!}/><DetailAnswer x={x} slug={slug!}/><RelatedArticles x={x} extra={chatbotTopics.includes(slug!)?['chatbot',chatbotLabel(x)]:undefined}/></>}
-    {section==='training'&&<RelatedArticles x={x}/>}
+    {(section==='training'||section==='departments'&&!isDetail)&&<RelatedArticles x={x}/>}
     {!isPrivacy&&<>{faqItems.length>0&&<Faq x={x} items={faqItems} title={faqTitle} sub={isPartners?c('Про вознаграждение, выплаты и формат работы. Остальное обсудим на созвоне.','On rewards, payouts and how we work together. Everything else we cover on a call.','ანაზღაურებაზე, გადახდებსა და თანამშრომლობის ფორმატზე. დანარჩენს ზარზე განვიხილავთ.'):undefined}/>}
     <Contact x={x} options={options} context={context} setContext={setContext}/></>}
    </main>
