@@ -6,6 +6,8 @@ import {posts} from '../../lib/intl-blog';
 import {blogSlugs,departments as comDepts,industries as comInds,services,servicePath} from '../../lib/intl';
 import {geArticles} from '../../lib/ge-blog';
 import {departments as geDepts,industries as geInds} from '../../lib/content';
+import {pageHref} from '../../lib/base';
+import {pageUrl,siteUrl} from '../../lib/page-jsonld';
 
 type P={title:string;description:string;answer:string;blocks:{h:string;p?:string[];list?:string[];table?:string[][];after?:string[]}[];faq:[string,string][];links:[string,string][]};
 let fail=0;
@@ -13,21 +15,25 @@ const bad=(msg:string)=>{fail++;console.log('FIX  '+msg)};
 const warn=(msg:string)=>console.log('WARN '+msg);
 
 // praxenai.com: the page title is "<title> | Praxen AI" and should fit in 65 characters.
-const comOk=new Set(['solutions','training','cases','about','security','services','industries','departments','blog',...services.map(s=>servicePath(s.slug)),...comInds.map(i=>'industries/'+i.slug),...comDepts.map(d=>'departments/'+d.slug),...posts.map(p=>'blog/'+p.slug)]);
+// '' is the home page: / on praxenai.com; /ru, / and /ka on praxenai.ge.
+const comOk=new Set(['','solutions','training','cases','about','security','services','industries','departments','blog',...services.map(s=>servicePath(s.slug)),...comInds.map(i=>'industries/'+i.slug),...comDepts.map(d=>'departments/'+d.slug),...posts.map(p=>'blog/'+p.slug)]);
 for(const p of posts){
  if(!blogSlugs.includes(p.slug))bad(`com/${p.slug}: add the slug to blogSlugs in lib/intl.ts`);
  if((p.title+' | Praxen AI').length>65)bad(`com/${p.slug}: title is ${p.title.length} characters, keep it within 53`);
  if(p.description.length>160||p.description.length<120)warn(`com/${p.slug}: description is ${p.description.length} characters (aim for 140–160)`);
- for(const [h] of p.links)if(!comOk.has(h)||h==='blog/'+p.slug)bad(`com/${p.slug}: link ${h} does not exist`);
+ for(const [h] of p.links)if(!comOk.has(h)||h==='blog/'+p.slug)bad(`com/${p.slug}: link "${h}" does not exist`);
 }
 // praxenai.ge: ru, en and ka for every article; " — Praxen AI" is added only to titles up to 50 characters.
-const geOk=new Set(['solutions','training','cases','about','security','industries','departments','blog','chatbot',...geInds.map(i=>'industries/'+i.slug),...geDepts.map(d=>'departments/'+d.slug),...geArticles.map(a=>'blog/'+a.slug)]);
+const geOk=new Set(['','solutions','training','cases','about','security','industries','departments','blog','chatbot',...geInds.map(i=>'industries/'+i.slug),...geDepts.map(d=>'departments/'+d.slug),...geArticles.map(a=>'blog/'+a.slug)]);
 for(const a of geArticles)for(const l of ['ru','en','ka'] as const){
  const p=a.langs[l];if(!p){bad(`ge/${a.slug}: no ${l} version`);continue}
  if(p.title.length>70)bad(`ge/${a.slug}/${l}: title is ${p.title.length} characters, keep it within 70`);
  if(p.description.length>165)bad(`ge/${a.slug}/${l}: description is ${p.description.length} characters, keep it within 165`);
- for(const [h] of p.links)if(!geOk.has(h)||h==='blog/'+a.slug)bad(`ge/${a.slug}/${l}: link ${h} does not exist`);
+ for(const [h] of p.links)if(!geOk.has(h)||h==='blog/'+a.slug)bad(`ge/${a.slug}/${l}: link "${h}" does not exist`);
 }
+
+// A link to '' must render exactly as the home page's canonical address (/ru, /, /ka), without a trailing slash.
+for(const l of ['ru','en','ka'] as const){const want=pageUrl(l,'').slice(siteUrl.length);if(pageHref(l,'')!==want)bad(`home link for ${l} is ${pageHref(l,'')}, canonical is ${want}`)}
 
 // after: paragraphs below a list or table; in a block without either they belong in p.
 const afterAlone=(id:string,p:P)=>{for(const b of p.blocks)if(b.after?.length&&!b.list&&!b.table)warn(`${id}: block "${b.h}" has after without a list or table, move it to p`)};

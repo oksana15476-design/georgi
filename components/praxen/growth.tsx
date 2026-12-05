@@ -102,7 +102,7 @@ export function Partners({x}:{x:X}){
  return (<>
   <section className="inner-hero">
    <div className="wrap inner-pad">
-    <nav aria-label="Breadcrumb" className="crumbs"><a href={x.link('').replace(/\/$/,'')}>{s.home}</a><span aria-hidden="true">/</span><span aria-current="page">{c('Партнёрам','Partners','პარტნიორებს')}</span></nav>
+    <nav aria-label="Breadcrumb" className="crumbs"><a href={x.link('')}>{s.home}</a><span aria-hidden="true">/</span><span aria-current="page">{c('Партнёрам','Partners','პარტნიორებს')}</span></nav>
     <div className="inner-grid">
      <div className="min0 mw860">
       <h1 data-reveal="" className="inner-h1">{c('Зарабатывайте на ИИ вместе с нами.','Earn from AI with us.','გამოიმუშავეთ AI-ით ჩვენთან ერთად.')}</h1>
