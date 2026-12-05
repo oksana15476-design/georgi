@@ -36,7 +36,7 @@ export function Privacy({x}:{x:X}){
  ];
  return (
   <section className="wrap sec privacy">
-   <nav aria-label="Breadcrumb" className="crumbs"><a href={x.link('').replace(/\/$/,'')}>{s.home}</a><span aria-hidden="true">/</span><span aria-current="page">{c('Конфиденциальность','Privacy','კონფიდენციალურობა')}</span></nav>
+   <nav aria-label="Breadcrumb" className="crumbs"><a href={x.link('')}>{s.home}</a><span aria-hidden="true">/</span><span aria-current="page">{c('Конфиденциальность','Privacy','კონფიდენციალურობა')}</span></nav>
    <h1 className="inner-h1 mt24">{c('Политика конфиденциальности','Privacy policy','კონფიდენციალურობის პოლიტიკა')}</h1>
    <p className="lead">{c('Коротко: ваши контакты используем только чтобы ответить на заявку; обезличенная аналитика помогает улучшать сайт, а рекламные cookie включаются только с вашего согласия.','In short: we use your contact details only to answer your enquiry; anonymous analytics helps us improve the site, and advertising cookies run only with your consent.','მოკლედ: თქვენს კონტაქტებს ვიყენებთ მხოლოდ განაცხადზე პასუხისთვის; ანონიმური ანალიტიკა საიტის გაუმჯობესებაში გვეხმარება, სარეკლამო cookie-ები კი მხოლოდ თქვენი თანხმობით ირთვება.')}</p>
    <div className="privacy-body">
