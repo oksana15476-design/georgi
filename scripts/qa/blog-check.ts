@@ -7,6 +7,7 @@ import {blogSlugs,departments as comDepts,industries as comInds,services,service
 import {geArticles} from '../../lib/ge-blog';
 import {departments as geDepts,industries as geInds} from '../../lib/content';
 import {pageHref} from '../../lib/base';
+import {webinar} from '../../lib/webinar';
 import {pageUrl,siteUrl} from '../../lib/page-jsonld';
 
 type P={title:string;description:string;answer:string;blocks:{h:string;p?:string[];list?:string[];table?:string[][];after?:string[]}[];faq:[string,string][];links:[string,string][]};
@@ -24,7 +25,7 @@ for(const p of posts){
  for(const [h] of p.links)if(!comOk.has(h)||h==='blog/'+p.slug)bad(`com/${p.slug}: link "${h}" does not exist`);
 }
 // praxenai.ge: ru, en and ka for every article; " — Praxen AI" is added only to titles up to 50 characters.
-const geOk=new Set(['','solutions','training','cases','about','security','industries','departments','blog','chatbot',...geInds.map(i=>'industries/'+i.slug),...geDepts.map(d=>'departments/'+d.slug),...geArticles.map(a=>'blog/'+a.slug)]);
+const geOk=new Set(['','solutions','training','cases','about','security','industries','departments','blog','chatbot',webinar.path.slice(1),...geInds.map(i=>'industries/'+i.slug),...geDepts.map(d=>'departments/'+d.slug),...geArticles.map(a=>'blog/'+a.slug)]);
 for(const a of geArticles)for(const l of ['ru','en','ka'] as const){
  const p=a.langs[l];if(!p){bad(`ge/${a.slug}: no ${l} version`);continue}
  if(p.title.length>70)bad(`ge/${a.slug}/${l}: title is ${p.title.length} characters, keep it within 70`);
