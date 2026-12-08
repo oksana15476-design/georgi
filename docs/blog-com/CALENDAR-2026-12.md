@@ -743,3 +743,176 @@
 5. Выдача снята WebSearch (США); топ UK — DataForSEO SERP, платный, только с согласия владельца. Цифр спроса в тексте нет.
 6. Объём: +~260 слов (раздел 4), +~60 (VAT-проверки в разделах 2–3), −~260 (разделы «What stays with finance» и «How to run a first pilot»), −~40 (раздел 1, расчёт). Итог 950–1 100 слов блоков. `blog-check.ts` без FIX: особенно повторы с `accounts-receivable-automation`, `intelligent-document-processing`, `ai-workflow-automation-examples` («Payments, refunds, discounts and changes to bank details always need a person»), `ai-agents-for-business` («cannot make payments, change bank details»).
 7. Порядок дальше не сдвигается: эта строка выходит 07.12 по сдвигу 01.12. Следующая — `accounting-workflow-software` (вт 08.12).
+
+## Бриф 08.12 NEW accounting-workflow-software (SEO-редактор, 08.12.2026)
+
+Строка «пн 07.12 NEW ⚠ `/blog/accounting-workflow-software`», после сдвига 01.12 выход **вт 08.12.2026**. Порядок сверен с `lib/intl-blog.ts` 08.12: `invoice-automation-ai` вышла 07.12 (`updated:'2026-12-07'`, коммит 20adcc4). Статьи `accounting-workflow-software` нет ни в `posts`, ни в `blogSlugs`. Значит, это следующая невыпущенная строка. UPDATE `ai-for-accounting-firms` (строка «вт 08.12») после сдвига выходит **ср 09.12**. **Вердикт: go, NEW** (гейт ⚠ пройден, см. «Выдача»). H1 меняю против строки календаря (см. [HIGH]). Своё у статьи: категория ПО для управления работой практики (повторяющиеся задания, запросы документов клиентам, напоминания, статусы), что такое ПО делает по правилам само, где правила кончаются, слой ИИ поверх него, сроки Self Assessment 2025–26 по gov.uk и расчёт даты, к которой должны прийти документы клиентов.
+
+**Запросы и спрос** (`docs/seo-data/uk-ideas-2026-11-02.csv`: DataForSEO, Google Ads UK, среднее за 12 месяцев, замер 02.11.2026; одинаковые цифры и CPC — одна группа, не суммируем):
+- главный: **accounting workflow software** 110 (= «accounting workflow management software» 110, CPC $44.87, LOW: одна группа);
+- в разделе 1: «workflow management software for accountants» 40 (CPC $54.83) — один раз, по смыслу;
+- без H2 и title: «best workflow management software for accountants» 30 — рейтингов не делаем, слово «best» в текст не ставим; «tax workflow management software» 20 — одна фраза о налоговых заданиях в разделе 1, без точной формы, если звучит неестественно; «accounting workflow automation» 20 — один раз в разделе 2;
+- не трогаем: «ai for accountants» 1 600 (= «artificial intelligence in accounting» 1 600) и «ai for accounting» 1 600 (UK 07.10) — запрос `ai-for-accounting-firms`; «work flow software» 390 и «workflow management software» 110 — `ai-workflow-automation-examples` и `/services/ai-automation` (блок «Не берём»); «accounts payable workflow» 20 — `invoice-automation-ai`.
+- Цифр спроса в тексте статьи нет.
+
+**Выдача** (WebSearch 08.12.2026, в основном выдача США; точный топ UK — DataForSEO SERP, платный, не запускали):
+- «accounting workflow software»: Process Street ×2, monday.com ×2 (workflow management for bookkeepers), Wolters Kluwer `tax-accounting-us/accounting-workflow` (es, en), Capterra «Top 3 Accounting Workflow Management Software», Business2Community «best accounting workflow software», The CFO Club «10 Best…», Kissflow; дальше Access Group (AU), Financial Cents, GoProposal, Scribe, TaxDome blog, Karbon ×2, TOA Global, SuiteFiles, HubiFi. Формат — подборки «лучших» программ и вендорские гайды «что это и зачем». Определение у всех одно: ПО управляет работой практики, а учётная программа записывает операции.
+- «accounting workflow management software»: те же Process Street, monday.com, Wolters Kluwer, Capterra, The CFO Club, Kissflow, Access Group, Business2Community — одна выдача с главным запросом (как и одна группа в Google Ads).
+- «workflow management software for accountants UK»: GetApp UK (2023), SourceForge (Pixie), G2, Altery, Access Group ×3, Process Street, BizAge, AccountingWEB ×2, Acting Office, Figsflow — рейтинги и вендоры UK.
+- «accounting practice management software UK»: AccountingWEB reviews ×2, SourceForge, Content Snare, Slashdot, TaxDome blog, Capterra UK, QuickBooks UK blog. Каталоги и рейтинги.
+- «accounting workflow automation»: IBM ×2, QuickBooks ×2, Process Street, Digital Trends, ANNA, monday.com ×2, Thomson Reuters, FreshBooks, Nintex, TaxDome, Jetpack Workflow, Financial Cents.
+- «ai for accountants» (запрос `ai-for-accounting-firms`): Stanford GSB ×2, QuickBooks AU ×2, Sage US, Google Workspace, Sage IE, Xero US, MIT Sloan, HubSpot; дальше Thomson Reuters, ICAEW, ACCA, AccountingWEB, FreeAgent, TechRepublic. «ai for accounting firms»: Intuit, Thomson Reuters ×3, Wolters Kluwer `expert-insights/the-power-of-ai` (5 локалей), Zoho ×2, Bloomberg Law, Ramp. Формат — обзоры «как ИИ меняет профессию».
+- **seo-cluster** (общие URL в топ-10): «accounting workflow software» ↔ «ai for accountants» **0 из 10**; ↔ «ai for accounting firms» **0 из 10** (у Wolters Kluwer разные страницы); ↔ «accounting practice management software UK» 0; ↔ «workflow management software for accountants UK» 3 (Access Group ×2, Wolters Kluwer); ↔ «accounting workflow automation» 3 (Process Street, monday.com ×2); ↔ «accounting workflow management software» 9 — одна статья, обе формы в один URL. Порог «7 из 10 = одна статья» с `ai-for-accounting-firms` не достигнут. **UPDATE вместо NEW не нужен: no-go для NEW не наступил.**
+- **Пробел, который берём.** Подборки перечисляют функции программ (шаблоны, портал, напоминания) и ставят оценки. Ни одна не говорит, что встроенные напоминания считают отмеченные клиентом пункты и не читают присланное, и ни одна не считает дату, к которой документы должны прийти, чтобы практика успела к 31 января. Рейтингов «лучших» у нас нет, своих тестов программ мы не проводили: сравнений и оценок продуктов в статье нет.
+
+**Вопрос читателя:** «Задания по клиентам у нас в программе для практики (или в таблице), запросы документов уходят с напоминаниями, а до 31 января ещё десятки деклараций без документов. Что из этого программа делает сама, что не делает, где здесь ИИ, и к какому числу всё должно быть у нас?» MOFU. Читатель — партнёр, менеджер практики или администратор британской бухгалтерской практики 3–15 человек с клиентами на Self Assessment. Сезон: до 31 января практики собирают документы.
+
+**Коммерческая страница:** `/industries/accounting` (title «AI for accounting firms: less data entry», сценарии «Chasing missing documents» и «Deadline reminders», `lib/intl.ts`, строки 163–172). Статья подробно раскрывает два сценария страницы, сбор документов и сроки, на уровне программы, где практика ведёт работу, и ссылается на страницу. Не копируем со страницы: `sub` и `desc2` («missing receipts are chased automatically, and deadline reminders go out on time»), формулировку сценария («Polite, personalised reminders until the client sends what’s missing», «VAT, payroll and self-assessment dates tracked per client»), stats («10–20 h», «MTD deadline reminders on autopilot»), сцену Hartley & Sons (23 из 25 документов, 2 чека, 7 Nov), `tested`, `answer` и FAQ страницы.
+
+### Каннибализация и разведение тезисов (seo, аудит 08.12)
+
+- [HIGH] Location: строка календаря, H1 «Accounting workflow software: deadlines and records». Issue: 51 знак, полный title с « | Praxen AI» — 63, больше 60 (правило `seo`: 50–60). Fix: title/H1 **«Accounting workflow software: where AI fits in»** (46, полный 58). Запасной вариант — «Accounting workflow software: what AI adds to it» (48, полный 60).
+- [HIGH] Location: `ai-for-accounting-firms` (title «AI for accounting firms: what to automate first», запрос «ai for accountants» 1 600; пункты «Chasing missing documents», «Preparing deadline reminders», «Answering “where is my return?” questions», строка таблицы «Clients send records late → Document chasing → Documents received before the deadline week», раздел «Why the workload is growing» о Making Tax Digital). Issue: сбор документов и напоминания о сроках — уже пункты этой статьи; завтра (09.12) её UPDATE. Fix — развести так:
+  - **с 08.12 владелец здесь:** как ПО для управления практикой ведёт задания, запросы документов и напоминания; где правила кончаются; слой ИИ, который читает ответы и файлы клиентов и обновляет статусы; сроки Self Assessment 2025–26 по gov.uk; расчёт даты, к которой должны прийти документы (records cut-off); метрика «клиенты, у которых все пункты запроса закрыты к этой дате»;
+  - **остаётся у `ai-for-accounting-firms`:** обзор семи процессов и порядок, Making Tax Digital for Income Tax (пороги, ежеквартальные обновления, источник — страница HMRC о MTD в её UPDATE), чтение и кодирование документов клиентов, списки вопросов по банковским строкам, ответы клиентам «где моя декларация» (телефон и чат), стоимость и защита данных;
+  - **уходит в UPDATE 09.12** (запись для брифа UPDATE): пункты «Chasing missing documents» и «Preparing deadline reminders» сжать в одну фразу со ссылкой на `accounting-workflow-software`; сроки Self Assessment там не пересказывать; в строке таблицы «Clients send records late» метрику оставить словами, без расчёта даты (расчёт — здесь); `links` получает `['blog/accounting-workflow-software', …]` (анкор не совпадает с анкорами из этого брифа). Здесь MTD — одна фраза по названию статьи, без порогов и дат; «где моя декларация» — одна фраза о внутреннем статусе задания, ответы клиентам — по названию статьи и ссылкой на `/services/ai-receptionist`.
+- [HIGH] Location: `/industries/accounting` (см. «Коммерческая страница»). Issue: те же два сценария. Fix: пример статьи — другой клиент, другие документы и не «receipts»; цифр страницы нет; статья добавляет к странице то, чего там нет: программу практики, правила напоминаний, сроки gov.uk и расчёт даты.
+- [MEDIUM] Location: `ai-accounting-software` (встроенный ИИ Xero, QuickBooks, Sage; «What it leaves outside»: «If you run an accounting practice, chasing client records is a separate topic, covered in our guide to AI for accounting firms»). Issue: близкие слова «accounting software». Fix: в разделе 1 одна фраза «учётная программа записывает операции, ПО практики ведёт работу», ИИ внутри учётной программы — по названию гайда и ссылкой. JAX, Smart Document Capture, Sage Copilot и агентов Intuit не называем. В UPDATE `ai-accounting-software` (12.12, после сдвига 13.12) ту фразу можно направить сюда.
+- [MEDIUM] Location: `ai-chatbot-examples`, пример «Accounting firm, client portal chat» («What do you need from me for my tax return?»; список «income records, bank interest statements, rental income and costs, and pension statements»; «the bot gives no tax advice»). Fix: диалог портала, этот список документов и фразу о налоговых советах не повторять. Пример здесь — письмо клиента с вложениями и его разбор, не чат.
+- [MEDIUM] Location: `intelligent-document-processing` (как ИИ читает сканы, фото и PDF). Fix: чтение фото чеков и сканов — одна фраза по названию гайда и ссылкой; механику чтения не пересказываем.
+- [MEDIUM] Location: будущая `client-onboarding-automation` (строка «пт 18.12», после сдвига 19.12: анкета, проверки клиента, письмо-договор, первый запрос документов). Fix: новых клиентов здесь нет. Статья начинается с повторяющегося задания существующего клиента. Онбординг не упоминаем, ссылку не ставим. Запись для брифа 19.12: входящая оттуда сюда — «после онбординга клиент попадает в повторяющиеся задания».
+- [MEDIUM] Location: `invoice-automation-ai` (счета поставщиков самой компании), `accounts-receivable-automation` (счета клиентам и напоминания об оплате). Fix: не упоминаем. Счета практики своим клиентам за услуги и напоминания об оплате гонораров здесь не разбираем: это тезис AR.
+- [MEDIUM] Location: `hr-workflow-automation` (H2 «HR workflow automation: triggers, steps and sign-offs»). Fix: формулу «triggers, steps and sign-offs» в заголовках не повторять.
+- [MEDIUM] Location: `ai-roi` («часы × ставка», ONS ASHE), `invoice-automation-ai` (минуты на счёт), `accounts-receivable-automation` (дни сверх срока). Fix: своя метрика — **дата, к которой должны прийти документы, и доля клиентов, у которых запрос закрыт к ней**. Часов, ставок и фунтов в расчёте нет.
+- [MEDIUM] Location: блог .ge (`lib/ge-blog.ts`, 08.12) — статей о бухгалтерских практиках нет; `ai-1c` — первичка в 1С, другая тема. Fix: Грузию, лари, 1С, rs.ge не упоминаем, на .ge не ссылаемся. Self Assessment — тема только .com.
+
+**Тезисы, которые не пересказываем** (максимум одна фраза со ссылкой или названием статьи):
+- обзор семи процессов практики, Making Tax Digital for Income Tax, ответы клиентам «где моя декларация» → `ai-for-accounting-firms`;
+- встроенный ИИ Xero, QuickBooks и Sage → `ai-accounting-software`;
+- как ИИ читает сканы, фото и PDF → `intelligent-document-processing`;
+- звонки клиентов в сезон → `/services/ai-receptionist`;
+- расчёт окупаемости → `ai-roi` (по названию, без ссылки в `links`);
+- общие оговорки (данные на аккаунтах клиента, оплата ИИ провайдерам, бесплатный аудит) и рефрен «people decide, AI drafts» не пишем. Кто решает — по одной фразе в разделах 3 и 4, своими словами.
+
+### Мета
+
+- `slug`: `accounting-workflow-software`; `cat`: `Accounting`; `date`: `2026-12-08`, `dateLabel`: `8 December 2026`; `minutes` 7; первой в `posts`; slug — **в начало `blogSlugs`** (`lib/intl.ts`, строка 376) тем же коммитом, что и статья. Отдельно, без статьи, slug не добавлять: адрес попадёт в карту сайта и будет отвечать 404.
+- `title` (= H1, 46; полный 58): **Accounting workflow software: where AI fits in**
+- `description` (156): **Accounting workflow software runs jobs, client requests and reminders. See where AI reads replies and uploads, and the Self Assessment dates to plan around.** Не начинается с «X explained».
+- `excerpt` (147, пример): «What practice software automates on its own, where an AI layer reads client replies and uploads, and a records cut-off worked back from 31 January.»
+- «accounting workflow software» — начало title, первое предложение `answer` и раздела 1; «accounting workflow management software» и «workflow management software for accountants» — раздел 1; «accounting workflow automation» — раздел 2.
+
+**Short answer (`answer`)**, 3 предложения, около 90 слов, без цены. Пример: «Accounting workflow software runs a practice’s recurring work: it creates each client’s Self Assessment, VAT or year-end job from a template, sends the request for records and reminds the client on a schedule. It counts the requests a client marks as done but does not read what they send, so an AI layer on top checks each reply and upload against the request list and names what is still missing. For the 2025–26 tax year, HMRC must receive online returns, and the tax owed, by 11:59pm on 31 January 2027.» (⚖ третье предложение — источник 1.) Не повторять `answer` `ai-for-accounting-firms` («quickest return from AI on admin around the work») и страницы отрасли.
+
+### Структура (6 разделов + «Sources», 950–1 200 слов)
+
+1. **Accounting workflow software: jobs, client requests and due dates** (~150 слов, проза, 2 абзаца). Без вступления-оглавления. Первое предложение — определение: программа, в которой практика ведёт повторяющиеся задания по клиентам (Self Assessment, VAT returns, годовая отчётность, payroll): задание создаётся по шаблону с перечнем шагов, исполнителем и сроком, клиенту уходит запрос документов через портал или письмо, на доске виден статус каждого задания. В этом же абзаце «accounting workflow management software» и «workflow management software for accountants» как другие названия той же категории (по выдаче: так её называют вендоры и каталоги). Абзац 2: отличие от учётной программы — та записывает операции, эта ведёт работу практики (одна фраза; ИИ внутри Xero, QuickBooks и Sage — по названию гайда). Примеры продуктов категории — **только названия**, без оценок и функций: Karbon, TaxDome, IRIS, Pixie. Одна фраза: у многих небольших практик ту же роль играют таблица и общий ящик, и всё, что ниже, к ним тоже относится.
+2. **Built-in automation: recurring jobs, requests and reminders** (~170 слов, `p` + список из 4 пунктов с жирной вводной). Первое предложение `p` с «accounting workflow automation»: что такие программы делают по правилам без человека. Факты — **только Karbon по источнику 3**, с названием программы, без обобщения на всю категорию:
+   - **Requests on a schedule.** Запрос можно отправить сразу или запланировать на N дней до или после начала задания (источник 3).
+   - **Reminder patterns.** «Gentle»: за 7 дней до срока, в день срока и затем каждый день после просрочки; «urgent» — каждый день; свой интервал (источник 3).
+   - **A cap.** После пятого напоминания по одному запросу они прекращаются; объяснение Karbon — повторяющиеся одинаковые письма могут попасть в спам (источник 3).
+   - **Stop when done.** Когда все пункты запроса выполнены, напоминания больше не уходят; письма и ответы клиента видны в ленте контакта и задания (источник 3).
+   `after` (1–2 фразы): всё это опирается на то, отметил ли клиент пункт. Программа считает отметки; что именно лежит во вложении, она не проверяет. Это переход к разделу 3, без антитезы «not X but Y».
+3. **Where the rules stop: replies, wrong files and half-done requests** (~190 слов, список с жирной вводной, 5 пунктов, заголовок не начинается с «How»). Пункты:
+   - **The answer comes by email.** Клиент отвечает письмом на напоминание, вложения в ленте, но пункты запроса не отмечены; напоминания идут дальше.
+   - **The wrong document.** Прислан P45 вместо P60 или выписка за прошлый год: пункт отмечен, документа нет.
+   - **Part of the request.** Два пункта из четырёх; задание висит в «waiting for client», и по доске не видно, чего именно ждут.
+   - **A promise with a date.** «Mileage by 5 January»: обещание в тексте письма, ежедневные напоминания продолжаются до пятого и замолкают.
+   - **A question inside the reply.** «Do you need my student loan statement?» — вопрос для бухгалтера, ответить на него может только он.
+   `after`: кто это сейчас разбирает — администратор или бухгалтер, письмо за письмом. Одна фраза о решениях: что считать полученным, решает администратор; налоговые вопросы — бухгалтер.
+4. **One client’s reply, read by an AI layer** (~230 слов; `p` + список, `after`). Свой пример на всю статью, пометка «Example» один раз здесь. **Фотограф-самозанятый**, задание Self Assessment 2025–26, запрос из 4 пунктов: сводка продаж за налоговый год 6 April 2025 – 5 April 2026, список купленного оборудования, журнал поездок, P60 с работы преподавателем по совместительству. Ответ клиента 8 декабря: таблица продаж и 9 фото чеков на оборудование; в тексте: «Mileage by 5 January. Do you need my student loan statement?». Что делает слой ИИ (список, без жирных вводных или с ними — на выбор копирайтера):
+   - открывает таблицу: продажи заканчиваются 31 March 2026, пяти дней до конца налогового года нет — пункт «received, incomplete» с причиной;
+   - фото чеков читает и предлагает закрыть пункт «оборудование» (как читаются фото — по названию гайда по intelligent document processing);
+   - P60 нет — пункт открыт; журнал поездок — дата клиента 5 January записывается в задание, общие напоминания по этому пункту ждут до неё там, где программа позволяет перенести напоминание;
+   - вопрос о student loan уходит бухгалтеру задания отдельной задачей, клиенту ИИ на него не отвечает;
+   - готовит письмо клиенту: P60, продажи за 1–5 April 2026, журнал к 5 January. Письмо уходит после того, как администратор подтвердил статусы.
+   `after` (2 фразы): статус задания на доске меняется на «ready to prepare» только когда все четыре пункта закрыты и администратор это подтвердил; партнёр видит по доске, почему задание стоит. Как слой подключается — одной фразой без обещаний: через API программы, если он есть, или через общий ящик и уведомления портала со списком правок для администратора (функции API конкретных программ не утверждаем). Ответы клиентам «где моя декларация» — по названию «our guide to AI for accounting firms».
+5. **Self Assessment 2025–26: the dates the workflow holds** ⚖ (~170 слов). `p` (1–2 фразы): налоговый год 6 April 2025 – 5 April 2026; срок бумажной декларации, 31 October 2026, прошёл. Таблица из 2 колонок с первым заголовком **«When»** (покажется шкалой), **без £ в строках**:
+   - 30 December 2026, 11:59pm | online return for clients who want the tax collected through their tax code (источник 1);
+   - 12 January 2027 (example) | the practice’s own records cut-off, worked out below;
+   - 31 January 2027, 11:59pm | online return and payment of the tax owed (источник 1);
+   - 31 July 2027 | second payment on account, for clients who make them (источник 1).
+   `after` (⚖, источник 2, своими словами без толкований): поздняя подача — штраф £100 сразу; через 3 месяца — £10 в день, до £900; поздняя оплата — 5% неуплаченного налога на 30-й день, через 6 и 12 месяцев, плюс проценты; при поздней декларации партнёрства штраф получает каждый партнёр. Одна фраза: у клиентов на Making Tax Digital for Income Tax свои даты и свой порядок подачи — по названию «our guide to AI for accounting firms».
+6. **Records cut-off: working back from 31 January** (последний раздел, ~170 слов). Форма — **таблица из 3 колонок без £** (07.12 — проза, 06.12 — карточки, 05.12 — список с жирной вводной). Пометка «Illustrative figures». `p` (1 фраза): дата, к которой у клиента должны быть закрыты все пункты запроса, считается назад от срока. Таблица `['Step','Example','Where it comes from']`:
+   - Returns waiting for records on 8 December | 95 of 240 | the workflow board;
+   - Preparation capacity | 12 returns a working day | 3 accountants × 4 returns;
+   - Preparation time | 8 working days | 95 ÷ 12 = 7.9, rounded up;
+   - Client approval and filing | 25–29 January | 31 January 2027 is a Sunday; five working days kept for sign-off;
+   - Preparation window | 13–22 January | 8 working days before sign-off;
+   - Records cut-off | Tuesday 12 January 2027 | the day before preparation starts.
+   (Даты проверены: 31.01.2027 — воскресенье, 13–29 января банковских выходных нет — gov.uk/bank-holidays.json, 08.12.2026.)
+   `after`: (1) метрика — доля клиентов, у которых все пункты закрыты к этой дате, раз в неделю с 8 декабря; каждый день сдвига съедает окно подписания. Без обещаний «на сколько вырастет». (2) **Цена — одна фраза из переменной `pilot`**, «excluding VAT»; формулировка своя, не как в `invoice-automation-ai` и AR: подключить слой к одному типу заданий в программе практики — пилот от `pilot`, 2–4 недели. Оплату ИИ провайдерам здесь не пишем. (3) CTA — последней фразой (см. ниже).
+7. **Sources** — последний блок, `{h:'Sources',list:[…]}`.
+
+Формы по разделам: проза → список с жирной вводной (факты Karbon) → список с жирной вводной → пример со списком → шкала «When» → таблица. Каркас `ai-for-construction` не повторяем: нет таблицы «Area / What AI does / Who it suits», нет финала «How a … firm starts with one job», нет раздела «What stays with…».
+
+### FAQ (3), без цен
+
+1. «Do we have to change our practice management software to add AI?» Нет: слой работает с программой, которая уже стоит, или с таблицей и общим ящиком. До начала проверяют, можно ли из неё читать запросы и записывать статусы. Функции API конкретных программ не называем.
+2. «Can the AI mark a job as ready to prepare?» Предлагает: показывает, какие пункты закрыты и чем. Статус меняет администратор, когда закрыты все пункты.
+3. «What happens to a client who ignores every reminder?» В Karbon автоматические напоминания по запросу прекращаются после пятого (источник 3). Слой ставит клиента в список на звонок с перечнем недостающего и сроком из раздела 6; звонит человек. Без «in your tone» и «polite, personalised» (формулировки страницы отрасли).
+
+### `links` (5 внутренних, до 6)
+
+1. `['industries/accounting','AI for accounting practices: records and deadlines']` (50) — коммерческая страница и CTA, первой. Анкор не совпадает с существующими («AI for accounting firms», «AI for accounting firms and bookkeepers»).
+2. `['blog/ai-for-accounting-firms','AI for accounting firms: seven workflows in order']` (49) — хаб кластера и владелец MTD. Анкор отличается от «AI for accounting firms: what to automate first» (`ai-accounting-software`).
+3. `['blog/ai-accounting-software','The AI inside the ledger: Xero, QuickBooks and Sage']` (51) — владелец тезиса о встроенном ИИ учётных программ. Анкор отличается от «AI in Xero, QuickBooks and Sage: what it does» и «What the AI in Xero, QuickBooks and Sage covers».
+4. `['blog/intelligent-document-processing','Reading scans and photos of client documents']` (44) — владелец тезиса о чтении документов.
+5. `['services/ai-receptionist','AI receptionist for “has my return been filed?” calls']` (53) — звонки клиентов в сезон (в `lib/intl.ts` у отрасли accounting сценарий ресепшна — «answers “has my return been filed?”»). Анкор не совпадает с четырьмя существующими анкорами ресепшна.
+
+«Read also» добавит две статьи сам. Ссылку на `client-onboarding-automation` не ставим (выйдет 19.12).
+
+**Входящие в день выхода (кроме `ai-for-accounting-firms`, она получит ссылку в своём UPDATE 09.12):**
+- `/industries/accounting`, блок «Related guides» (`lib/related-articles.ts`): статья стоит первой в `links` на страницу отрасли и самая новая, поэтому встанет в блок первой автоматически. Правки не нужно.
+- `ai-accounting-software`: техническая правка только `links`, без правки текста и без `updated` (прецедент — входящая на AR 06.12): добавить пятой `['blog/accounting-workflow-software','Accounting workflow software for practices']` (42). В UPDATE этой статьи (12.12, после сдвига 13.12) фразу «chasing client records is a separate topic, covered in our guide to AI for accounting firms» можно направить сюда по названию.
+- PROMO 13.12 (после сдвига 14.12): в хаб `ai-use-cases-by-department` — accounting → эта статья (как в строке календаря).
+
+**CTA** (последняя фраза раздела 6): предметный шаг — взять один тип заданий, например запросы документов этого сезона Self Assessment, и посмотреть на странице AI for accounting practices, как сбор документов и сроки подключаются к программе практики. Ссылка `/industries/accounting`. Без «audit», «contact us», «book a call», без «If the same questions…» и без обещаний сэкономить часы. Не повторять CTA AR («start with credit control on our AI for finance page») и `invoice-automation-ai`.
+
+### Первоисточники (открыты 08.12.2026)
+
+1. `GOV.UK guide to Self Assessment deadlines: https://www.gov.uk/self-assessment-tax-returns/deadlines (checked 8 December 2026)` (вводная 41). Часть «Deadlines» гайда «Self Assessment tax returns», текст снят через GOV.UK Content API 08.12, `updated_at` 02.12.2026; адрес отвечает 200. Цитаты дословно:
+   - «HM Revenue and Customs (HMRC) must receive your tax return and any money you owe by the deadline.»
+   - «The last tax year started on 6 April 2025 and ended on 5 April 2026.»
+   - «HMRC must receive your paper tax return by 11:59pm on 31 October 2026 or you’ll get a late filing penalty.»
+   - «You must submit your online tax return by 11:59pm on 31 January 2027 or you’ll get a late filing penalty.»
+   - «If you want to pay your Self Assessment bill through your tax code, you must submit it by 11:59pm on 30 December 2026. If you miss this deadline, you’ll have to pay another way.»
+   - «You need to pay your Self Assessment tax by 11:59pm on 31 January 2027 or you’ll get a penalty.»
+   - «There is a second payment deadline of 31 July if you make payments towards your bill - these are known as ‘payments on account’.»
+2. `GOV.UK guide to Self Assessment penalties: https://www.gov.uk/self-assessment-tax-returns/penalties (checked 8 December 2026)` (41). Часть «Penalties» того же гайда, Content API 08.12; адрес отвечает 200. Цитаты:
+   - «You’ll get the following late filing penalties: an initial £100 penalty; after 3 months, additional daily penalties of £10 per day, up to a maximum of £900; after 6 months, a further penalty of 5% of the tax due or £300, whichever is greater; after 12 months, another 5% or £300 charge, whichever is greater» (на странице — список, пункты здесь через точку с запятой);
+   - «All partners will be charged a penalty if a partnership tax return is late.»
+   - «You’ll get penalties of 5% of the tax unpaid at: 30 days; 6 months; 12 months» и «You’ll also be charged interest on the amount owed.»
+   - «If you use Making Tax Digital for Income Tax different penalties apply for updates, returns and payments.» (не цитировать в статье: MTD — у `ai-for-accounting-firms`; это основание для одной фразы-ссылки в разделе 5).
+3. `Karbon help on client request reminders: https://intercom.help/karbon/en/articles/1524688-send-client-requests (checked 8 December 2026)` (40). Справка «Send Client Requests | Karbon Help», открыта 08.12, ответ 200, на странице дата 17 October 2024. Цитаты:
+   - «Client Requests can be manually sent immediately, or scheduled to automatically send in the future.»
+   - «You can schedule Client Requests to auto-send in the future, a certain number of days before or after the work item's start date (for a template) or on a specific date (for a work item).»
+   - «There is an option to schedule automatic reminders to send to your clients, reminding them to complete any outstanding client requests.»
+   - «Gentle reminders: send seven days before the task due date, on the task due date and then every day after a task is overdue»; «Urgent reminders: send every day»; «Custom reminders : customize the frequency and select how often your clients will receive reminder emails».
+   - «A limit is applied to the number of reminders that will auto-send for a single Client Request. After the fifth reminder to your client, they will stop.»
+   - «Identical emails that are sent over and over again can sometimes be flagged by SPAM filters.»
+   - «Once all the client requests have been completed, no other reminders will be sent out»
+   - «These emails and responses from your client, will show on the contact and work timelines.»
+
+Ни одного из трёх адресов нет в «Sources» статей .com и .ge (поиск по `lib/intl-blog.ts` и `lib/ge-blog.ts`, 08.12). Вводные короче 60 знаков, без точек, не кончаются цифрой. Адреса до 70 знаков: на 390 px проверить, что строка не уходит вбок. Блоги и каталоги из выдачи (Capterra, GetApp, The CFO Club, Business2Community, BizAge, Figsflow, AccountingWEB, блоги TaxDome и Karbon) источниками не считаются; их оценки, «Voted #1», отзывы и цифры («15,000+ accounting firms», «save … hours») не берём. Страницу Wolters Kluwer не берём: продуктовая, для США.
+
+**Резерв** (четвёртый — только с разрешения главреда): часть «Sending a return» того же гайда gov.uk — «If you use Making Tax Digital for Income Tax, you need to submit your tax return using Making Tax Digital for Income Tax software.» Справки TaxDome о напоминаниях (`help.taxdome.com/article/1531-requests`, `…/119-automatic-reminders`) с песочницы не открылись (403), дословных цитат нет: функции TaxDome не пишем.
+
+### Каркасы, которых избегаем (08.12)
+
+- нет таблицы «Area / What AI does / Who it suits» и финала «How a … firm starts with one job» (`ai-for-construction`); нет раздела «What stays with…»;
+- нет рейтинга, «best», оценок и сравнения программ; продукты — только названия в разделе 1, функции — только Karbon по источнику;
+- нет расчёта «часы × ставка £» (`ai-roi`), минут на документ (`invoice-automation-ai`) и дней сверх срока (AR); метрика — дата records cut-off и доля закрытых запросов;
+- последний раздел — таблица без £ (не проза 07.12, не карточки 06.12, не список 05.12); шкала «When» — в разделе 5, без £ в строках;
+- без диалога портала и списка документов из `ai-chatbot-examples`, без сцены Hartley & Sons и формулировок страницы отрасли;
+- без январской драматизации («January crunch», «nightmare season», «busy season chaos») и без статистики вендоров.
+
+### Риски
+
+1. ⚖ **Сроки и штрафы HMRC.** Только словами источников 1–2, без толкований (регистрация после 5 октября, partnership с компанией-партнёром, «reasonable excuse», платёжные планы не трогаем). Порядок календаря — сверка правовых фактов с владельцем; здесь это дословные даты gov.uk без выводов. Если владелец недоступен и главред сомневается: оставить шкалу «When» и `answer`, а абзац о штрафах в `after` раздела 5 сократить до одной фразы «HMRC charges penalties for late returns and late payment» с источником 2. Копирайтер открывает обе страницы в день выпуска и сверяет каждую дату.
+2. Справка Karbon датирована 17.10.2024. Новый справочный сайт Karbon (`help.karbonhq.com`) называет функцию «client tasks», с песочницы его статьи отвечают 404. Копирайтер открывает источник 3 в браузере: если функция переименована или лимит в пять напоминаний изменился, пишем по факту на дату и с текущим названием. Если страница пропала — раздел 2 даёт общую фразу без названия программы, FAQ 3 без «fifth», третий источник — резерв gov.uk с разрешения главреда.
+3. Выдача снята WebSearch (США); топ UK — DataForSEO SERP, платный, не запускали (согласия нет). Вывод «0 из 10 с ai for accountants» сделан по выдаче США; разница интентов (подборки программ против обзоров «ИИ и профессия») такая, что в UK результат вряд ли изменится, но это не замер UK.
+4. Пример фотографа, 240 клиентов, 95 деклараций, 3 бухгалтера, 4 декларации в день, 5 дней на подписание — условные, с пометкой. Даты 30.12.2026, 31.01.2027, 31.07.2027 — gov.uk, не условные: копирайтер их не меняет. 12.01.2027 — дата примера, помечена «example».
+5. `ai-for-accounting-firms` выходит 09.12 с UPDATE: если её бриф оставит пункты о сборе документов и напоминаниях в прежнем объёме, будет дубль тезиса. Запись выше («уходит в UPDATE 09.12») — обязательная часть брифа 09.12.
+6. Объём: 6 разделов ~1 080 слов; `blog-check.ts` без FIX — особенно повторы с `ai-for-accounting-firms`, `ai-chatbot-examples` (портал), `accounts-receivable-automation` (напоминания, «promise to pay»: здесь «a promise with a date» формулируется своими словами, без «We’ll pay on the 15th»).
+7. Порядок дальше: следующая строка — UPDATE `ai-for-accounting-firms` (ср 09.12), затем по сдвигу 01.12.
