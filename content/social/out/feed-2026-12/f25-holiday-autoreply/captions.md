@@ -20,7 +20,7 @@
 
 Как включить такое сообщение в WhatsApp Business и Telegram, расскажем сегодня в 18:00 в нашем Telegram-канале.
 
-Автоответ называет дату и контакт. На вопрос «сколько стоит доставка?» отвечает уже чат-бот. Что он умеет и сколько стоит, в статье: https://praxenai.ge/ru/blog/whatsapp-telegram-ai-chatbot?utm_source=facebook&utm_medium=social&utm_campaign=organic_2026-12&utm_content=f25-holiday-autoreply
+Автоответ называет дату и контакт. На вопрос «сколько стоит доставка?» отвечает уже чат-бот. Что он умеет и сколько стоит, разобрано в статье: https://praxenai.ge/ru/blog/whatsapp-telegram-ai-chatbot?utm_source=facebook&utm_medium=social&utm_campaign=organic_2026-12&utm_content=f25-holiday-autoreply
 
 #автоответ #WhatsAppBusiness #малыйбизнес #PraxenAI
 
@@ -44,7 +44,7 @@
 
 Как включить такое сообщение в WhatsApp Business и Telegram, расскажем сегодня в 18:00 в нашем Telegram-канале.
 
-Автоответ называет дату и контакт. На вопрос «сколько стоит доставка?» отвечает уже чат-бот. Что он умеет и сколько стоит, в статье: https://praxenai.ge/ru/blog/whatsapp-telegram-ai-chatbot?utm_source=facebook&utm_medium=social&utm_campaign=organic_2026-12&utm_content=f25-holiday-autoreply
+Автоответ называет дату и контакт. На вопрос «сколько стоит доставка?» отвечает уже чат-бот. Что он умеет и сколько стоит, разобрано в статье: https://praxenai.ge/ru/blog/whatsapp-telegram-ai-chatbot?utm_source=facebook&utm_medium=social&utm_campaign=organic_2026-12&utm_content=f25-holiday-autoreply
 
 #автоответ #WhatsAppBusiness #малыйбизнес #PraxenAI
 
@@ -68,6 +68,6 @@
 
 Как включить такое сообщение в WhatsApp Business и Telegram, расскажем сегодня в 18:00 в нашем Telegram-канале.
 
-Автоответ называет дату и контакт. На вопрос «сколько стоит доставка?» отвечает уже чат-бот. Что он умеет и сколько стоит, в статье: ссылка в шапке профиля
+Автоответ называет дату и контакт. На вопрос «сколько стоит доставка?» отвечает уже чат-бот. Что он умеет и сколько стоит, разобрано в статье: ссылка в шапке профиля
 
 #автоответ #WhatsAppBusiness #малыйбизнес #PraxenAI

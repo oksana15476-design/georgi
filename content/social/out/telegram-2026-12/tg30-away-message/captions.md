@@ -21,7 +21,7 @@ Telegram:
 «Здравствуйте! 1 и 2 января мы отдыхаем. Ответим 4 января до 12:00. Если вопрос по заказу срочный, позвоните: [телефон].»
 Шаблоны на английском и грузинском и вариант для короткого графика — в сегодняшней карусели в Instagram и Facebook.
 
-Автоответ сообщает дату и контакт, на вопросы о цене или записи он не отвечает. Чем отличается бот на аккаунте Telegram Business и что он умеет: https://praxenai.ge/ru/blog/telegram-business-bot?utm_source=telegram&utm_medium=social&utm_campaign=organic_2026-12&utm_content=tg30-away-message
+Автоответ сообщает дату и контакт, на вопросы о цене или записи он не отвечает. Чем бот на аккаунте Telegram Business отличается от автоответа и что он умеет: https://praxenai.ge/ru/blog/telegram-business-bot?utm_source=telegram&utm_medium=social&utm_campaign=organic_2026-12&utm_content=tg30-away-message
 
 Источники:
 Справка WhatsApp, How to use away messages (проверено 9 декабря 2026): https://faq.whatsapp.com/2565868990219715?locale=en_US
