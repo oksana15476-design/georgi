@@ -1,6 +1,6 @@
 {
  "campaign": "organic_{month}",
- "about": "Backgrounds for stories with stickers of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6, marked [В]): polls, quizzes, link stickers, «Новый пост» with a sticker. Stickers are added by hand in the Instagram app (not available in the API). Not in the publisher. Week 21–27 December: i29 (21.12), i30 (22.12, chichilaki checked against Wikipedia «Chichilaki», 9 December 2026), i31 (23.12), i32 (26.12).",
+ "about": "Backgrounds for stories with stickers of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6, marked [В]): polls, quizzes, link stickers, «Новый пост» with a sticker. Stickers are added by hand in the Instagram app (not available in the API). Not in the publisher. Week 21–27 December: i29 (21.12), i30 (22.12, chichilaki checked against Wikipedia «Chichilaki» and RFE/RL, 9 December 2026), i31 (23.12), i32 (26.12).",
  "langs": [
   "ru"
  ],
@@ -173,7 +173,7 @@
    "date": "2026-12-22",
    "time": "15:00",
    "accent": "white",
-   "sticker": "Викторина: «Деревце из ореховой стружки» ✅ / «Сладость из орехов и мёда» / «Новогодний тост». Сверено по статье Wikipedia «Chichilaki» (9 декабря 2026): деревце из сухих веток лещины или грецкого ореха, построганных в стружку; чаще всего встречается в Гурии и Самегрело",
+   "sticker": "Викторина: «Деревце из ореховой стружки» ✅ / «Сладость из орехов и мёда» / «Новогодний тост». Сверено по статье Wikipedia «Chichilaki» (9 декабря 2026): деревце из сухих веток лещины или грецкого ореха, построганных в стружку; чаще всего встречается в Гурии и Самегрело. Второй источник: RFE/RL, «Christmas In Georgia» (rferl.org/a/gerogia-cristmas-celebrations-alilo-chichilaki-satsivi/31009368.html): родом с запада страны, сейчас популярен по всей Грузии, включая Тбилиси",
    "text": "",
    "slides": [
     {
