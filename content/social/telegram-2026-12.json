@@ -1,5 +1,5 @@
 {
- "about": "Telegram channel posts of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): text and polls. Text: content/social/out/telegram-2026-12/<id>/captions.md, section telegram. A post with \"poll\" is sent as a native Telegram poll. «Неделя в блоге» is written on the day from the articles that are actually out. Week 14–20 December: 15, 16, 17, 18.12. 20.12 «Неделя в блоге» [Ф] is written on the day.",
+ "about": "Telegram channel posts of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): text and polls. Text: content/social/out/telegram-2026-12/<id>/captions.md, section telegram. A post with \"poll\" is sent as a native Telegram poll. «Неделя в блоге» is written on the day from the articles that are actually out. Week 14–20 December: 15, 16, 17, 18.12. 20.12 «Неделя в блоге» [Ф] is written on the day. Week 21–27 December: 21, 23, 25, 26.12. 27.12 «Неделя в блоге» [Ф] is written on the day. tg30 (after the fact-check of 9 December): the steps are described in plain words from the WhatsApp Help Centre (English) without quoting Russian menu strings; for Telegram only the path «Настройки → Telegram для бизнеса» is quoted (Telegram’s Russian blog, telegram.org/blog/telegram-business/ru); the features are available to Telegram Premium subscribers (core.telegram.org/api/business). tg31: sources of the fact-check (10-K for 2018, release of 18 October 2021).",
  "posts": [
   {
    "id": "tg20-pilot-terms",
@@ -71,6 +71,40 @@
      "Настроить готовое",
      "Разработать своё",
      "Пока присматриваюсь"
+    ]
+   }
+  },
+  {
+   "id": "tg29-ai-2027-template",
+   "date": "2026-12-21",
+   "time": "18:00",
+   "slides": []
+  },
+  {
+   "id": "tg30-away-message",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "slides": []
+  },
+  {
+   "id": "tg31-zillow",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "slides": []
+  },
+  {
+   "id": "tg32-poll-ai-2026",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "slides": [],
+   "poll": {
+    "question": "Каким ИИ вы пользовались чаще всего в 2026?",
+    "options": [
+     "ChatGPT",
+     "Claude",
+     "Gemini",
+     "DeepSeek",
+     "Не пользуюсь"
     ]
    }
   }
