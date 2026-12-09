@@ -1,6 +1,6 @@
 {
  "campaign": "organic_{month}",
- "about": "Feed posts (Instagram and Facebook) of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): how we work, principles, what we build and for whom, end of the year. Workshop style without \"style\" (plan, section 7). Week 30 November – 6 December: 1.12 «Как мы работаем». Week 7–13 December: 7.12 «Отдел недели: закупки» (lib/page-copy.ts, lib/detail-answers.ts procurement), 9.12 «Что остаётся у вас после запуска» (components/praxen/company.tsx Security; ownership claims only for projects: pilot and development, not chatbot packages), 13.12 «Где в наших решениях стоит человек» (ctl lines of lib/page-copy.ts, HR FAQ). 10–12.12 the feed has only the ready workshop countdown (feed-2026-11, cases-2026-11). Facts only from the site (components/praxen/inner.tsx Process, components/praxen/company.tsx, lib/pricing.ts, lib/dm-assistant.ts FACTS). The Reels of 5.12 is in reels-2026-12.json (posted by hand). Week 14–20 December: 15.12 «Отрасль недели: гостиницы» (lib/page-copy.ts, lib/page-profiles.ts, lib/detail-answers.ts hotels), 19.12 «Три формата работы» (prices from lib/pricing.ts as of 23 November: training 990 ₾ for 2 hours and 1 900 ₾ on the client’s materials, chatbot packages, automation pilot, development; the plan’s «обучение от 1 900 ₾» is outdated), 20.12 «Чего мы не делаем» (lib/page-copy.ts sales ctl, lib/ge-faq.ts, lib/dm-assistant.ts FACTS; ownership only for pilot and development).",
+ "about": "Feed posts (Instagram and Facebook) of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): how we work, principles, what we build and for whom, end of the year. Workshop style without \"style\" (plan, section 7). Week 30 November – 6 December: 1.12 «Как мы работаем». Week 7–13 December: 7.12 «Отдел недели: закупки» (lib/page-copy.ts, lib/detail-answers.ts procurement), 9.12 «Что остаётся у вас после запуска» (components/praxen/company.tsx Security; ownership claims only for projects: pilot and development, not chatbot packages), 13.12 «Где в наших решениях стоит человек» (ctl lines of lib/page-copy.ts, HR FAQ). 10–12.12 the feed has only the ready workshop countdown (feed-2026-11, cases-2026-11). Facts only from the site (components/praxen/inner.tsx Process, components/praxen/company.tsx, lib/pricing.ts, lib/dm-assistant.ts FACTS). The Reels of 5.12 is in reels-2026-12.json (posted by hand). Week 14–20 December: 15.12 «Отрасль недели: гостиницы» (lib/page-copy.ts, lib/page-profiles.ts, lib/detail-answers.ts hotels), 19.12 «Три формата работы» (prices from lib/pricing.ts as of 23 November: training 990 ₾ for 2 hours and 1 900 ₾ on the client’s materials, chatbot packages, automation pilot, development; the plan’s «обучение от 1 900 ₾» is outdated), 20.12 «Чего мы не делаем» (lib/page-copy.ts sales ctl, lib/ge-faq.ts, lib/dm-assistant.ts FACTS; ownership only for pilot and development). Week 21–27 December: 21.12 «Что отдать ИИ в 2027: три вопроса» (link lib/page-copy.ts leadership; the shop example has illustrative numbers), 23.12 «Автоответ на праздники: 4 шаблона» (ru, ru, en, ka; dates are examples: 1–2 January 2027 are Friday and Saturday, so the reply day is Monday 4 January; the Georgian template goes to a native speaker before publishing), 27.12 meme «Уровни новогоднего автоответа» [М] (organic only, not for ads; the same picture goes to Threads as t85).",
  "langs": [
   "ru"
  ],
@@ -492,6 +492,180 @@
     }
    ],
    "text": "Чего мы не делаем. Пять пунктов про наши проекты внедрения.\n\n1. Робота, который сам продаёт и даёт скидки. Ассистент отвечает по вашему прайсу и правилам и скидку, которой в них нет, не предложит. Сделку ведёт менеджер.\n2. Проекты на наших аккаунтах. В пилоте и разработке аккаунты ИИ-сервисов, WhatsApp и серверов оформлены на вашу компанию.\n3. Наценку на токены. Токены ИИ и серверы вы оплачиваете провайдерам напрямую, на своих аккаунтах.\n4. Запуск без метрики. До старта пилота договариваемся, по какой цифре оцениваем результат: время ответа, часы ручной работы или доля заявок, дошедших до сделки.\n5. Запуск везде сразу. Начинаем с одного процесса. Следующий подключаем, когда пилот достиг метрики.\n\nКак мы работаем, от аудита до запуска: {link}\n\nПодписывайтесь на Praxen AI: рассказываем, как мы работаем.\n\n#PraxenAI #ИИдлябизнеса #внедрениеИИ #ИИассистент"
+  },
+  {
+   "id": "f24-ai-2027-matrix",
+   "date": "2026-12-21",
+   "time": "11:00",
+   "pillar": "tips",
+   "accent": "white",
+   "link": "https://praxenai.ge/ru/departments/leadership",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Планы на 2027",
+     "title": "Что отдать ИИ в 2027: *три вопроса*",
+     "sub": "Таблица, по которой выбирают первый процесс. Сохраните до января",
+     "visual": {
+      "type": "paper",
+      "title": "Процесс на 2027",
+      "items": [
+       "Как часто?",
+       "Сколько минут?",
+       "Чем грозит ошибка?"
+      ],
+      "checked": 0
+     }
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "kicker": "Таблица",
+     "title": "Три вопроса про каждый процесс",
+     "items": [
+      "Как часто он повторяется: сколько раз в день или в неделю",
+      "Сколько минут уходит на один раз, от начала до конца",
+      "Чем грозит ошибка: её поправят в той же переписке или она стоит денег и клиента"
+     ]
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "example": true,
+     "kicker": "Цифры условные",
+     "title": "Магазин с доставкой: три процесса",
+     "items": [
+      "Вопросы о наличии и доставке: 30 раз в день по 3 минуты. Ошибку менеджер поправит в чате",
+      "Сверка оплат с заказами: раз в день, 40 минут. При ошибке товар уйдёт без оплаты",
+      "Жалобы покупателей: 2 раза в неделю по 20 минут. Ошибка может стоить клиента"
+     ]
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "kicker": "Как читать",
+     "title": "Что отдать ИИ первым",
+     "items": [
+      "Часто, долго и ошибку легко исправить: первый кандидат. В примере это вопросы о доставке, 90 минут в день",
+      "Ошибка стоит денег: ИИ готовит черновик, решение за сотрудником. Сверку проводит бухгалтер",
+      "Редко, и ошибка стоит клиента: пока оставляем человеку. Жалобы разбирает менеджер"
+     ]
+    },
+    {
+     "layout": "cta",
+     "title": "Подписывайтесь *на Praxen AI*",
+     "sub": "Свою таблицу можно разобрать с нами на бесплатном аудите, 30 минут",
+     "button": "praxenai.ge/ru/departments/leadership"
+    }
+   ],
+   "text": "Что отдать ИИ в 2027 году. Первый процесс удобно выбирать по таблице из трёх вопросов.\n\n1. Как часто процесс повторяется: сколько раз в день или в неделю.\n2. Сколько минут уходит на один раз.\n3. Чем грозит ошибка: её поправят в той же переписке за минуту или она стоит денег и клиента.\n\nПример сценария, цифры условные. Магазин с доставкой выписал три процесса:\n• вопросы о наличии и доставке: 30 раз в день по 3 минуты, то есть 90 минут в день; ошибку менеджер поправит в той же переписке;\n• сверка оплат с заказами: раз в день, 40 минут; при ошибке товар уйдёт без оплаты;\n• жалобы покупателей: два раза в неделю по 20 минут; ошибка может стоить клиента.\n\nПервыми ИИ получает вопросы о наличии и доставке: они повторяются чаще всего, и ошибку легко исправить. Сверку ИИ готовит, а проверяет и проводит бухгалтер. Жалобы пока остаются менеджеру.\n\nПустой шаблон таблицы выложим сегодня в 18:00 в Telegram-канале Praxen AI.\n\nКак собственнику выбрать процессы с понятной экономикой: {link}\n\nСвою таблицу можно разобрать с нами на бесплатном аудите, 30 минут.\n\n#ИИдлябизнеса #планы2027 #внедрениеИИ #PraxenAI"
+  },
+  {
+   "id": "f25-holiday-autoreply",
+   "date": "2026-12-23",
+   "time": "11:00",
+   "pillar": "tips",
+   "accent": "white",
+   "link": "https://praxenai.ge/ru/blog/whatsapp-telegram-ai-chatbot",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Сохраните до праздников",
+     "title": "Автоответ *на праздники*: 4 шаблона",
+     "sub": "Русский, английский, грузинский",
+     "visual": {
+      "type": "chat",
+      "messages": [
+       {
+        "from": "client",
+        "time": "23:10",
+        "text": "Вы работаете 2 января?"
+       },
+       {
+        "from": "bot",
+        "time": "23:10",
+        "text": "Здравствуйте! 1 и 2 января мы отдыхаем. Ответим 4 января до 12:00. Срочно: [телефон]"
+       }
+      ],
+      "badge": "дата и срочный контакт"
+     }
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "kicker": "Две обязательные вещи",
+     "title": "Что должно быть в автоответе",
+     "items": [
+      "Когда ответите: число и время. «4 января до 12:00» клиент поймёт однозначно",
+      "Куда писать срочно: телефон или контакт дежурного для заказов и записей, которые не ждут",
+      "Поздравление и ссылку на прайс добавляйте, если сообщение остаётся коротким"
+     ]
+    },
+    {
+     "layout": "prompt",
+     "bg": "white",
+     "kicker": "Шаблон 1 · русский",
+     "title": "Если закрыты на праздники",
+     "prompt": "Здравствуйте! 1 и 2 января мы отдыхаем. Ответим 4 января до 12:00. Если вопрос по заказу срочный, позвоните: [телефон].",
+     "note": "Даты и контакт замените на свои"
+    },
+    {
+     "layout": "prompt",
+     "bg": "white",
+     "kicker": "Шаблон 2 · русский",
+     "title": "Если работаете по короткому графику",
+     "prompt": "Здравствуйте! С 28 по 30 декабря работаем с 10:00 до 16:00. Сообщения после 16:00 читаем утром и отвечаем до 11:00. Срочно: [телефон или @контакт].",
+     "note": "Даты и контакт замените на свои"
+    },
+    {
+     "layout": "prompt",
+     "bg": "white",
+     "kicker": "Шаблон 3 · English",
+     "title": "Для клиентов, которые пишут по-английски",
+     "prompt": "Hello! We’re closed on 1 and 2 January. We’ll reply on 4 January by 12:00. For anything urgent, please call [phone].",
+     "note": "Даты и контакт замените на свои"
+    },
+    {
+     "layout": "prompt",
+     "bg": "white",
+     "kicker": "Шаблон 4 · ქართული",
+     "title": "Для клиентов, которые пишут по-грузински",
+     "prompt": "გამარჯობა! 1 და 2 იანვარს არ ვმუშაობთ. გიპასუხებთ 4 იანვარს, 12:00-მდე. სასწრაფო საკითხზე დაგვირეკეთ: [ტელეფონი].",
+     "note": "Даты и контакт замените на свои"
+    },
+    {
+     "layout": "cta",
+     "title": "Подписывайтесь *на Praxen AI*",
+     "sub": "Как включить «Нет на месте» в WhatsApp Business и Telegram, пишем сегодня в 18:00 в Telegram-канале",
+     "button": "praxenai.ge/ru/blog"
+    }
+   ],
+   "text": "Автоответ на праздники: четыре шаблона на русском, английском и грузинском. Даты и контакты замените на свои.\n\nВ каждом автоответе нужны две вещи: когда вы ответите и куда писать, если вопрос не ждёт. «4 января до 12:00» клиент поймёт однозначно, а «после праздников» каждый прочитает по-своему.\n\n1. Если закрыты на праздники:\n«Здравствуйте! 1 и 2 января мы отдыхаем. Ответим 4 января до 12:00. Если вопрос по заказу срочный, позвоните: [телефон].»\n\n2. Если работаете по короткому графику:\n«Здравствуйте! С 28 по 30 декабря работаем с 10:00 до 16:00. Сообщения после 16:00 читаем утром и отвечаем до 11:00. Срочно: [телефон или @контакт].»\n\n3. На английском:\n«Hello! We’re closed on 1 and 2 January. We’ll reply on 4 January by 12:00. For anything urgent, please call [phone].»\n\n4. На грузинском:\n«გამარჯობა! 1 და 2 იანვარს არ ვმუშაობთ. გიპასუხებთ 4 იანვარს, 12:00-მდე. სასწრაფო საკითხზე დაგვირეკეთ: [ტელეფონი].»\n\nКак включить такое сообщение в WhatsApp Business и Telegram, расскажем сегодня в 18:00 в нашем Telegram-канале.\n\nАвтоответ называет дату и контакт. На вопрос «сколько стоит доставка?» отвечает уже чат-бот. Что он умеет и сколько стоит, в статье: {link}\n\n#автоответ #WhatsAppBusiness #малыйбизнес #PraxenAI"
+  },
+  {
+   "id": "f26-autoreply-levels",
+   "date": "2026-12-27",
+   "time": "12:00",
+   "pillar": "fun",
+   "accent": "white",
+   "link": "https://praxenai.ge/ru/chatbot",
+   "slides": [
+    {
+     "layout": "meme",
+     "kicker": "Мем",
+     "title": "Уровни *новогоднего автоответа*",
+     "meme": {
+      "type": "levels",
+      "items": [
+       "Тишина до 4 января",
+       "«Мы отдыхаем 🎄»",
+       "«Ответим 4 января до 12:00»",
+       "Ассистент отвечает по прайсу"
+      ]
+     }
+    }
+   ],
+   "text": "Уровни новогоднего автоответа. На каком вы в этом году?\n\nШаблоны для третьего уровня на русском, английском и грузинском — в карусели от 23 декабря в ленте профиля.\n\nНа четвёртом уровне чат-бот отвечает клиентам по вашему прайсу и правилам и записывает заявки в CRM. Как он устроен и сколько стоит: {link}\n\n#мем #автоответ #малыйбизнес #PraxenAI"
   }
  ]
 }

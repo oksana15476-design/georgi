@@ -1,5 +1,5 @@
 {
- "about": "Threads posts of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): 11:00 and 17:00 Tbilisi (weekends 12:00 and 17:00). Text-only, rules of docs/THREADS-PLAYBOOK.md: own opinion first, the question at the end; links in 2 posts of the month (4.12, 19.12). Cases go here as a short text version. Captions: content/social/out/threads-2026-12/<id>/captions.md, section threads, parts split by ---. 11–13.12: the workshop countdown is kept, so by the plan (section 3.3) our posts of 11 and 12.12 and one of 13.12 are \"off\" (written, ready to switch on if the countdown is dropped). 7.12 11:00 «Пара слов о себе» [Ф] is not written: no owner facts. Week 14–20 December: t59–t72; the link post of the week is t70 (19.12). If the owner turns on the post-workshop block (plan, section 3.5), t59 and t60 (14.12) get \"off\".",
+ "about": "Threads posts of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): 11:00 and 17:00 Tbilisi (weekends 12:00 and 17:00). Text-only, rules of docs/THREADS-PLAYBOOK.md: own opinion first, the question at the end; links in 2 posts of the month (4.12, 19.12). Cases go here as a short text version. Captions: content/social/out/threads-2026-12/<id>/captions.md, section threads, parts split by ---. 11–13.12: the workshop countdown is kept, so by the plan (section 3.3) our posts of 11 and 12.12 and one of 13.12 are \"off\" (written, ready to switch on if the countdown is dropped). 7.12 11:00 «Пара слов о себе» [Ф] is not written: no owner facts. Week 14–20 December: t59–t72; the link post of the week is t70 (19.12). If the owner turns on the post-workshop block (plan, section 3.5), t59 and t60 (14.12) get \"off\". Week 21–27 December: t73–t86, no link posts. t85 (27.12) is the meme with a picture: its ru-1.jpg is a copy of content/social/out/feed-2026-12/f26-autoreply-levels/ru-1.jpg (render.mjs is not run on this batch: it has no theme and would overwrite the hand-written captions); copy it again if f26 is re-rendered.",
  "posts": [
   {
    "id": "t35-december-rush",
@@ -231,6 +231,105 @@
   {
    "id": "t72-ski-season",
    "date": "2026-12-20",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t73-first-process-three-questions",
+   "date": "2026-12-21",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t74-start-in-january",
+   "date": "2026-12-21",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t75-ai-budget-2027",
+   "date": "2026-12-22",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t76-chichilaki",
+   "date": "2026-12-22",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t77-autoreply-two-things",
+   "date": "2026-12-23",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t78-work-jan-1-2",
+   "date": "2026-12-23",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t79-prompt-greeting",
+   "date": "2026-12-24",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t80-strange-greeting",
+   "date": "2026-12-24",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t81-zillow",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t82-forecast-human",
+   "date": "2026-12-25",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t83-prompt-year-summary",
+   "date": "2026-12-26",
+   "time": "12:00",
+   "slides": []
+  },
+  {
+   "id": "t84-strange-question",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t85-autoreply-levels-meme",
+   "date": "2026-12-27",
+   "time": "12:00",
+   "slides": [
+    {
+     "layout": "meme",
+     "kicker": "Мем",
+     "title": "Уровни *новогоднего автоответа*",
+     "meme": {
+      "type": "levels",
+      "items": [
+       "Тишина до 4 января",
+       "«Мы отдыхаем 🎄»",
+       "«Ответим 4 января до 12:00»",
+       "Ассистент отвечает по прайсу"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "t86-ask-ai-2027",
+   "date": "2026-12-27",
    "time": "17:00",
    "slides": []
   }

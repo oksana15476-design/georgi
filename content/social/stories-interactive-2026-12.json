@@ -1,6 +1,6 @@
 {
  "campaign": "organic_{month}",
- "about": "Backgrounds for stories with stickers of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6, marked [В]): polls, quizzes, link stickers, «Новый пост» with a sticker. Stickers are added by hand in the Instagram app (not available in the API). Not in the publisher.",
+ "about": "Backgrounds for stories with stickers of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6, marked [В]): polls, quizzes, link stickers, «Новый пост» with a sticker. Stickers are added by hand in the Instagram app (not available in the API). Not in the publisher. Week 21–27 December: i29 (21.12), i30 (22.12, chichilaki checked against Wikipedia «Chichilaki», 9 December 2026), i31 (23.12), i32 (26.12).",
  "langs": [
   "ru"
  ],
@@ -149,6 +149,70 @@
      "kicker": "Вопрос",
      "title": "Что спросить у нас *про ИИ?*",
      "sub": "Ответим в сторис 25 декабря ↓"
+    }
+   ]
+  },
+  {
+   "id": "i29-12-21",
+   "date": "2026-12-21",
+   "time": "13:00",
+   "accent": "white",
+   "sticker": "Опрос: «Заложили» / «Ещё думаем». Можно поверх репоста карусели f24-ai-2027-matrix",
+   "text": "",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Новый пост · планы на 2027",
+     "title": "ИИ в бюджете *на 2027*: заложили?",
+     "sub": "Таблица, по которой выбирают первый процесс, в ленте профиля. Ответьте ↓"
+    }
+   ]
+  },
+  {
+   "id": "i30-12-22",
+   "date": "2026-12-22",
+   "time": "15:00",
+   "accent": "white",
+   "sticker": "Викторина: «Деревце из ореховой стружки» ✅ / «Сладость из орехов и мёда» / «Новогодний тост». Сверено по статье Wikipedia «Chichilaki» (9 декабря 2026): деревце из сухих веток лещины или грецкого ореха, построганных в стружку; чаще всего встречается в Гурии и Самегрело",
+   "text": "",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Викторина · Новый год в Грузии",
+     "title": "Что такое *чичилаки?*",
+     "sub": "Выберите ответ ↓"
+    }
+   ]
+  },
+  {
+   "id": "i31-12-23",
+   "date": "2026-12-23",
+   "time": "13:00",
+   "accent": "white",
+   "sticker": "Опрос: «Да» / «Нет». Можно поверх репоста карусели f25-holiday-autoreply",
+   "text": "",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Новый пост · автоответ",
+     "title": "Работаете *1–2 января?*",
+     "sub": "Четыре шаблона праздничного автоответа в ленте профиля. Ответьте ↓"
+    }
+   ]
+  },
+  {
+   "id": "i32-12-26",
+   "date": "2026-12-26",
+   "time": "15:00",
+   "accent": "white",
+   "sticker": "Стикер «Вопросы»: «Самый странный вопрос клиента за год (без имён)»",
+   "text": "",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Вопрос",
+     "title": "Самый странный *вопрос клиента* за год?",
+     "sub": "Без имён и деталей, по которым можно узнать человека. Напишите ↓"
     }
    ]
   }
