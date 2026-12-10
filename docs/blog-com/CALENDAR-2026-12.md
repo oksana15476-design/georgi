@@ -1076,3 +1076,187 @@
 5. Выдача снята WebSearch (смесь UK и США); топ UK — DataForSEO SERP, платный, не запускали (согласия нет, баланс почти пуст). Цифр спроса в тексте нет.
 6. Объём: −~130 слов (пункты о сборе документов и напоминаниях, «What stays with…», «Data protection», таблица цен), +~190 (раздел 2), +~250 (раздел 3), +~40 (пункт 4 списка). Итог 850–1 050 слов блоков. `blog-check.ts` без FIX: особенно повторы с `accounting-workflow-software` (запросы, напоминания, «where their return has got to»), `ai-accounting-software` («What it leaves outside», FAQ о API) и страницей отрасли.
 7. Порядок дальше: следующая строка — UPDATE `n8n-vs-zapier-vs-make` (строка «ср 09.12», после сдвига 01.12 — чт 10.12), затем по сдвигу 01.12.
+
+## Бриф 10.12 UPDATE n8n-vs-zapier-vs-make (SEO-редактор, 10.12.2026)
+
+Строка «ср 09.12 UPDATE `/blog/n8n-vs-zapier-vs-make`», после сдвига 01.12 выход **чт 10.12.2026**. Порядок сверен с `lib/intl-blog.ts` 10.12: `ai-for-accounting-firms` вышла 09.12 (`updated:'2026-12-09'`, коммит cda1802). У `n8n-vs-zapier-vs-make` (строка ~382, `date:'2026-11-06'`) нет `updated`, в `answer` стоит цена пилота, блока «Sources» нет, Make описан в «operations», последний раздел — карточки цен Praxen. **Вердикт: go, UPDATE.** Адрес, title, H1 и description не меняем (правило 2: данных Search Console нет с 16.11). Своё у статьи после правки: единицы оплаты трёх сервисов по их страницам на 10.12, что происходит при исчерпании лимита, и новый раздел о n8n на своём сервере и в n8n Cloud — что платите и кто обслуживает. Гейт `n8n-templates` (11.12) пройден предварительно: NEW остаётся (см. «Выдача»).
+
+**Запросы и спрос** (`docs/seo-data/uk-ideas-2026-11-02.csv`: DataForSEO, Google Ads UK, среднее за 12 месяцев, замер 02.11.2026; одинаковые цифры и CPC — одна группа, не суммируем):
+- главный: **n8n vs zapier vs make** — в `docs/seo-data/` не замерен (нет ни в uk-ideas 02.11, ни в UK 07.10), цифру не пишем. Стоит в начале title и в первом предложении `answer`;
+- раздел 6 (новый) и FAQ 1–2: **n8n price** 1 000 (CPC $3.85), **n8n self hosted** 320, **n8n free** 210, **n8n open source** 110, **n8n cloud pricing** 40;
+- FAQ 4, по смыслу: «zapier ai» 590 — выдача 10.12: страница продукта zapier.com/ai и новости, навигационный запрос, в H2 не тянем;
+- одно упоминание «Make (formerly Integromat)» в разделе 1 или 2: «make integromat» 140, «make formerly integromat» 50. «make automation» / «make automations» 390 в H2 не берём: выдача 10.12 смешана с GNU Make (Makefile);
+- по смыслу, один раз, без H2: «workflow automation tools» 90 (выдачу не смотрели);
+- **не берём:** «n8n workflow» 1 900 и «n8n automation» 480 — см. [MEDIUM] ниже; «n8n templates» 590, «n8n example» 110, «n8n workflow examples» 50, «n8n use cases» 50 — строка 11.12 `n8n-templates`; «ai automation agency» 720 (UK 07.10) — запрос главной `/` (`docs/INTL-SITE-MAP.md`), в статье не используем.
+
+**Выдача** (WebSearch 10.12.2026; инструмент даёт в основном выдачу США, точный топ UK — DataForSEO SERP, платный, не запускали):
+- «n8n vs zapier vs make»: zapier.com/blog/n8n-vs-make, G2 compare, Contabo ×2, blog.n8n.io/make-vs-zapier, dev.to ×2, tray.ai, Enterprise DNA, Digidop; ниже whitehat-seo.co.uk, cut-the-saas, intuz, Orchestra. Формат — сравнительная таблица, цены, «что выбрать». Половина пишет про Make в operations и даёт цены без даты.
+- «n8n price»: n8n.io/pricing ×2, The Digital Project Manager, zapier.com/blog/n8n-pricing, Orb, dev.to, CloudZero, LowCode Agency, Capterra, Lilach Bullock. Сторонние страницы расходятся в суммах и валюте.
+- «n8n self hosted»: Wikipedia, docs.n8n.io llms-full, DreamHost ×2, Hostinger, Gizmodo, DigitalOcean, форум n8n, InMotion, Railway. Формат — инструкции по установке (VPS, Docker). Установку не пишем, это не наш интент; берём стоимость и обслуживание.
+- «n8n workflow»: GitHub awesome-n8n-templates, npm, IONOS (3 локали), Hugging Face, Akamai, Hostinger, DigitalOcean, Wikipedia — что такое воркфлоу и примеры.
+- «n8n templates»: GitHub awesome-n8n-templates, Hostinger ×2, GitHub paoloronco, ClickUp ×2, G2, docs.n8n.io/workflows/templates, Algolia.
+- «n8n workflow examples»: IONOS ×3, Hostinger ×2, awesome-n8n-templates, jsDelivr, Tallyfy, dev.to, Zernio.
+- «ai workflow automation examples»: Zapier blog ×6 (разные страницы), Kissflow, Jotform, DocuSign, Workato, Airtable, monday, Gumloop, Wrike. «rpa vs ai automation»: TechTarget ×4, Keyence ×2, Automation Anywhere ×2, Botpress, Appian.
+- **seo-cluster** (общие URL в топ-10): «n8n vs zapier vs make» ↔ «n8n price» **0** (у Zapier разные статьи: n8n-vs-make и n8n-pricing); ↔ «n8n self hosted» 0; ↔ «n8n workflow» 0; ↔ «n8n templates» **0**; ↔ «ai workflow automation examples» 0; ↔ «rpa vs ai automation» 0. «n8n templates» ↔ «n8n workflow» **1** (awesome-n8n-templates); ↔ «n8n workflow examples» **1** (то же репо, у Hostinger разные страницы); ↔ «ai workflow automation examples» 0. «n8n workflow» ↔ «n8n workflow examples» 3 (IONOS ×2, awesome-n8n-templates). «n8n price» ↔ «n8n self hosted» 0. Порог «7 из 10 = одна статья» нигде не достигнут.
+- **Гейт `n8n-templates` (11.12):** максимум 1 общий URL из 10 против этой статьи и `ai-workflow-automation-examples` → строка остаётся NEW, UPDATE владельца не нужен. Бриф 11.12 перепроверяет выдачу в день выпуска.
+- **Пробел, который берём.** Сравнения в топе пишут про Make в operations, цены — без даты и часто из сторонних агрегаторов; почти никто не говорит, что Business у n8n продаётся только для своего сервера, что ключ Business ежедневно передаёт n8n число запусков, что Make тратит кредиты на проверки триггера, а Zapier — нет, и что делать при исчерпании лимита. Плюс кто обновляет и бэкапит n8n — по документации n8n.
+
+**Вопрос читателя:** «Мы выбираем, на чём автоматизировать процессы. Сколько на деле стоит каждый из трёх сервисов на нашем объёме, за что именно они берут деньги, и если n8n — ставить его у себя или платить за n8n Cloud, и кто тогда его обслуживает?» MOFU; владелец, операционный директор или технический сотрудник британской компании.
+
+**Коммерческая страница:** `/services/ai-automation` (title «AI automation for invoices, documents and CRM», `lib/intl.ts`, строка 120). Статья — выбор инструмента под процесс, который страница предлагает построить. Не копируем со страницы: `answer` («AI automation uses language models to read documents and messages…»), `sub` («People approve, the system types»), stats («2–4 wks», «1 metric», «Human»), `tested` («We run the workflow on a month of your real documents before launch»), FAQ «Which tools do you connect to?» («HubSpot, Pipedrive, Xero… most tools with an API»), «Do we need to change our software?», «What do you need from us to start?». На странице Zapier, Make и n8n не названы — в анкоре и CTA не обещаем, что страница о них.
+
+### Каннибализация и что устарело (seo, аудит 10.12)
+
+Grep `lib/intl-blog.ts` 10.12: Zapier, Make и n8n упоминают только `rpa-vs-ai` (строки 231, 234, 235: таблица «Which one fits which job», FAQ об API, `links`) и `ai-workflow-automation-examples` (`links`, строка 536); `lib/related-articles.ts` — `departments/operations`. Других статей об этих сервисах нет; в `lib/ge-blog.ts` и календарях .ge — 0 (тема только .com).
+
+- [HIGH] Location: `answer` («…A Praxen pilot puts one workflow live in the tool that fits within 2–4 weeks, from '+pilot+', excluding VAT.»). Issue: цена в кратком ответе (решение 11.11). Fix: новый `answer` без цены (см. «Мета»).
+- [HIGH] Location: таблица «The short comparison» («Operations or credits: each module run»), раздел 2 («about 5,000 Make operations»), `excerpt` («Tasks, operations or executions»). Issue: у Make единица оплаты — кредиты (страница цен Make: «As of August 27, credits are the billing unit in Make»). Fix: везде «credits»; оговорка, что кредиты заменили operations, — один раз в разделе 2.
+- [HIGH] Location: блок «Sources» отсутствует, `updated` не стоит, цены вендоров в тексте без даты. Fix: «Sources» последним блоком (6 строк + 1 по условию, см. «Первоисточники»), `updated:'2026-12-10'`, цены — с датой 10 December 2026 и пометкой «billed annually / yearly».
+- [HIGH] Location: раздел 6 «Getting it built with Praxen» (таблица с £ → карточки цен; `pilot`, `custom`, `care`; «The tool’s plan… and any AI usage are billed to you directly»). Issue: каркас «Building it with Praxen» с карточками цен запрещён (блок «Каркасы»); цена три раза; общая оговорка об оплате. Fix: раздел снять. Цена Praxen — одна фраза из `pilot` в `after` нового последнего раздела; `custom`, `care` и оговорку об оплате не пишем.
+- [HIGH] Location: раздел 2, H2 «How the billing units change the cost». Issue: ловушка рендера — заголовок на «How» (`stepHeading` в `components/article-blocks.tsx`), список из четырёх параллельных фактов показывается нумерованными шагами 1–4. Fix: H2 «Tasks, credits and executions: what each tool counts» (52; H2 не title и не H1, правило 2 не задето).
+- [MEDIUM] Location: строка календаря, первый запрос «n8n workflow» 1 900. Issue: выдача — что такое воркфлоу, учебники и шаблоны; общих URL с главным запросом 0 из 10. Это не интент сравнения. Fix: в H2 и `answer` не ставим. Кандидат во второй запрос `n8n-templates` (общий URL с «n8n templates» — 1); решение — в брифе 11.12.
+- [MEDIUM] Location: title без «price / pricing». Issue: «n8n price» 1 000, «n8n self hosted» 320 и «n8n free» 210 — отдельный кластер (0 общих URL с главным запросом). По ним статья получит в основном хвосты. Fix: сейчас — H2 раздела 6 с «what you pay» и FAQ «Is n8n free?». Отдельную статью «n8n pricing» не делаем: она пересказала бы единицы оплаты и хостинг (тезисы этой статьи). Когда вернётся Search Console: при показах по «n8n price» с низким CTR — предложить владельцу title (≤ 53) или выделение статьи.
+- [MEDIUM] Location: раздел 5, последний шаг («…then run it in parallel with the manual process for two weeks»). Issue: каркас «parallel run / две пробные недели» (аудит 24.11). Fix: шаг заменить на «что будет, когда месячный лимит кончится» (см. «Структура»).
+- [MEDIUM] Location: раздел 3, пункт 1 («Check which region your account uses»). Issue: выбор региона у Zapier и Make 10.12 не проверяли. Fix: «check where the vendor stores your data and sign its data processing agreement». Сюда же — факт n8n о Франкфурте (источник 1). UK GDPR не расширяем: тезис `gdpr-and-ai`.
+- [MEDIUM] Location: FAQ «Are Zapier and n8n the same?». Issue: слабый вопрос; ответ повторяет таблицу. Fix: заменить на «Is n8n open source?» («n8n open source» 110, источник 2).
+- [MEDIUM] Location: FAQ «Can these tools use AI?». Issue: не сказано, как оплачивается шаг ИИ. Fix: по одной фразе об оплате на сервис (источники 1, 5, 6); ставки кредитов Make за ИИ не давать (меняются с 10.12.2026, см. «Риски»). Агенты в общем виде — тезис `ai-agents-for-business`, не пересказываем.
+- [MEDIUM] Location: FAQ «Is n8n the same as Power Automate?». Issue: Power Automate будет вести `power-automate-ai-builder` (строка «ср 23.12», после сдвига 24.12). Fix: сегодня оставить как есть; в день выхода той статьи — ссылка и одна фраза.
+- [MEDIUM] Location: будущая `n8n-templates` (11.12). Fix: шаблоны здесь не упоминаем (см. список ниже). Ссылку на неё не ставим: в день выхода строка 11.12 добавит в `links` этой статьи входящую.
+- [MEDIUM] Location: `rpa-vs-ai` (ответ «Does the target system have an API? → a workflow tool such as Zapier, Make or n8n», CTA «take that workflow to our AI automation service, which runs a pilot on one workflow»). Fix: роботы RPA — одна фраза со ссылкой (уже в шаге 3); CTA здесь — своими словами, без «runs a pilot on one workflow».
+
+### Тезисы, которые не пересказываем (одна фраза или название статьи)
+
+- роботы RPA, системы без API, работа через экран → `rpa-vs-ai` (ссылка в `links`, фраза в шаге 3 уже есть);
+- примеры процессов, точки согласования, как выбрать первый процесс → `ai-workflow-automation-examples` (по названию в шаге 1);
+- встроенный ИИ или своя доработка → `custom-ai-vs-off-the-shelf` (в `links`, в тексте не пересказываем);
+- агенты в общем виде → `ai-agents-for-business` (не пересказываем);
+- UK GDPR, DPA, DPIA → `gdpr-and-ai` (не пересказываем);
+- окупаемость, «часы × ставка» → `ai-roi` (не пишем);
+- общие оговорки (оплата токенов провайдерам, данные на аккаунтах клиента, бесплатный аудит) и рефрен «people decide, AI drafts» не пишем. Оплата шага ИИ — только в FAQ 4, как факт о каждом сервисе.
+
+**Оставляем для `n8n-templates` (11.12), здесь не пишем:** галерея шаблонов n8n и число шаблонов; импорт шаблона; что проверить в чужом шаблоне (ключи и credentials, права, обработка ошибок, какие данные он отправляет); community и custom nodes и то, что custom nodes работают только на своём сервере (строка таблицы на странице цен n8n — тоже туда); запросы «n8n workflow», «n8n example», «n8n workflow examples», «n8n use cases»; какие шаблоны подходят бизнесу; примеры с узлом AI Agent. Здесь остаются: единицы оплаты, тарифы, лицензия на уровне «бесплатно для внутреннего использования», Cloud или свой сервер — цена и обслуживание, где хранятся данные.
+
+### Мета
+
+- `updated:'2026-12-10'`; `slug`, `date`, `dateLabel`, `cat:'Automation'`, `minutes:8` не меняем; место в `posts` и `blogSlugs` прежнее (UPDATE).
+- `title` (= H1, 51) «n8n vs Zapier vs Make: which one fits your business» и `description` (148) — **без изменений** (правило 2). Description обещает «how each one bills, where your data runs, who can build in it and which workflows suit which tool» — всё остаётся в тексте.
+- `excerpt` обновить (141): «Tasks, credits or executions: what each tool counts, what n8n costs on its cloud or your own server, and which jobs suit Zapier, Make or n8n.»
+- «n8n vs Zapier vs Make» / «n8n, Zapier and Make» — первое предложение `answer`; «n8n self-hosted», «n8n Cloud» — H2 и первые предложения раздела 6; «n8n free» и «open source» — FAQ 1–2.
+
+**Short answer (`answer`)**, 3 предложения, ~80 слов, без цены. Не повторять `answer` `rpa-vs-ai` и страницы услуги. Пример: «n8n, Zapier and Make are workflow automation tools that start steps in other apps when something happens in one, such as a new form entry. They bill in different units: Zapier counts a task for each completed action, Make counts credits for each module action, and n8n Cloud counts one execution per run of the whole workflow, however many steps it has. n8n can also run on your own server, where the Community Edition is free for internal business use, and your team or a partner then handles updates and backups.» (источники 1, 2, 5, 6.)
+
+### Структура (6 разделов + «Sources», блоки 880–1 000 слов; сейчас ~720)
+
+1. **The short comparison** (H2 не меняем; таблица, первый заголовок колонки пустой `''`, поэтому карточек цен не будет даже с ценами; на телефоне — карточки таблицы), ~120 слов. Правки:
+   - «What you pay for», Make: «Credits: most module actions use 1 credit» (источник 6). Zapier и n8n — без изменений по смыслу.
+   - Новая строка «Lowest paid plan, billed yearly»: Zapier «Professional: $19.99 a month for 750 tasks» (5) · Make «Core: $12 a month for 10,000 credits» (6) · n8n «Cloud Starter: €20 a month for 2,500 executions» (1). Валюта — как на страницах 10.12, в фунты сами не пересчитываем. Первая колонка остаётся `''` — иначе строка с $ и € может включить карточки цен.
+   - Make один раз назвать «Make (formerly Integromat)» — в первой строке таблицы или в `p` раздела 2.
+2. **Tasks, credits and executions: what each tool counts** (новый H2 вместо «How the billing units change the cost»; список — точки с жирной вводной, не шаги), ~200 слов. `p` 1: пример остаётся (триггер и 4 действия × 1 000 запусков = 4 000 задач Zapier, около 5 000 кредитов Make, 1 000 запусков n8n Cloud), «operations» → «credits». Одна фраза: цены в таблице — в валюте страницы вендора на 10 December 2026, при оплате за год; помесячная оплата дороже (Zapier «Save 33%», Make «Save 25%», n8n «Save 17%»). `p` 2 (свой расчёт, **только если главред разрешит источник 7**): проверка каждые 15 минут — 2 880 раз за 30 дней. Zapier за проверки задач не берёт; в Make каждая проверка триггера — operation, для обычных приложений это 1 кредит, даже если нового нет; воркфлоу n8n по расписанию раз в 15 минут — 2 880 запусков (так считает и страница цен n8n: каждые 5 минут — около 8 600–8 900 в месяц). Без источника 7 — фразу о Make убрать, о Zapier и n8n оставить. Список (3 пункта, «Lead: rest», вводные без цифры на конце):
+   - **Zapier:** одна задача за каждое успешно выполненное действие; триггеры, проверки новых данных и встроенные шаги Filter, Formatter, Paths задач не тратят; шаг AI by Zapier может стоить больше одной задачи (5).
+   - **Make:** кредиты заменили operations; большинство действий модуля — 1 кредит, роутер и обработчики ошибок — 0, часть ИИ-функций Make — больше 1 (6).
+   - **n8n Cloud:** один запуск — весь воркфлоу, сколько бы в нём ни было шагов и данных (1).
+   Пункт «Self-hosted n8n has no per-run fee…» уходит в раздел 6.
+3. **Data, hosting and UK GDPR** (H2 не меняем, список), ~100 слов. Пункт 1 — см. [MEDIUM] о регионе. Пункт 2: n8n Cloud хранит данные в ЕС, на серверах во Франкфурте; свой сервер — там, где вы его поставите, например в UK (1); шаг ИИ всё равно отправляет текст провайдеру модели (оставить). Пункты 3–4 без изменений.
+4. **Which one to pick** (H2 и список не меняем по смыслу), ~110 слов. Проверить, что нет «operations».
+5. **How to compare them on your own workflow** (H2 не меняем: «How» даёт нумерованные шаги, здесь это правильно), ~180 слов, 5 шагов:
+   1. Как сейчас + в скобках по названию «our ten AI workflow automation examples», если процесс ещё не выбран.
+   2–4. Без изменений (подсчёт запусков и шагов; коннекторы и RPA со ссылкой по названию; где можно обрабатывать данные).
+   5. Новый вместо «parallel run»: что будет, когда месячный лимит кончится. Zapier ставит воркфлоу на паузу до следующего периода, если не включена оплата задач сверх лимита (5); в Make сценарии останавливаются, пока не добавлены кредиты, входящие вебхуки ждут в очереди, а неиспользованные кредиты сгорают в конце срока (6); на n8n Business воркфлоу продолжают работать, но может начисляться плата сверх квоты (1). Про n8n Cloud не пишем: в таблице цен у Starter и Pro стоит «Capped» без пояснения.
+6. **n8n self-hosted or n8n Cloud: what you pay and who maintains it** (новый, 63 знака; нет «how», «step», «start», «launch», «the N », слова «Starter» в H2 нет — `stepHeading` его поймал бы по «start»), ~260 слов. Последний содержательный раздел, единственное место с ценой Praxen. Форма: `p` (2 абзаца) + список с жирной вводной + `after`. Последний раздел 09.12 — проза, 08.12 — таблица: список не повторяет предыдущую статью.
+   - `p` 1, n8n Cloud: сервер ведёт n8n, вы платите за запуски; после Starter (он в таблице выше) идёт Pro — €50 в месяц при оплате за год, 10 000 запусков; во всех планах неограниченно пользователей и воркфлоу. Business в n8n Cloud не продаётся, только для своего сервера (1).
+   - `p` 2, свой сервер: без лицензионного ключа n8n работает как бесплатная Community Edition. По Sustainable Use License её можно бесплатно использовать и менять для внутренних нужд своей компании; нельзя открывать n8n своим клиентам, чтобы они подключали аккаунты и строили воркфлоу (2). Лицензия ничего не стоит; стоят сервер и часы того, кто его ведёт.
+   - список (3 пункта):
+     - **Updates:** в n8n Cloud n8n обновляет каждый инстанс не реже раза в две недели, 1–2 минуты простоя, в окне, которое можно задать (3). На своём сервере обновления ставит кто-то из ваших: читает release notes и обновляет.
+     - **Backups:** на своём сервере полная копия — папка `.n8n` плюс база данных. В папке лежит ключ, которым зашифрованы сохранённые учётные данные; без него восстановленная база их не расшифрует. n8n советует делать полную копию перед каждым обновлением (4).
+     - **Paid features:** SSO, контроль версий в Git и отдельные среды — в Business: €667 в месяц при оплате за год, 40 000 запусков, только свой сервер. Лицензионный ключ раз в день сообщает n8n число production-запусков, так что запуски считаются и на своём сервере (1).
+   - `after` (2 фразы): одна фраза о Praxen с ценой из `pilot` («excluding VAT»): строим первый процесс в том инструменте, на который указывают ваши цифры, на вашем аккаунте или сервере и при желании ведём его дальше. Формулировка своя: не «is a pilot of 2–4 weeks, priced from…» (`accounting-workflow-software`), не «costs … as a standard process; it takes 2–4 weeks» (`invoice-automation-ai`). Затем CTA (см. ниже). `custom`, `care`, калькулятор, оплату ИИ провайдерам не пишем.
+7. **Sources** — `{h:'Sources',list:[…]}`, последний блок.
+
+Формы по разделам: таблица → проза и список → список → список → шаги → проза, список и `after`. Нет карточек цен, нет «Building it with Praxen», нет «parallel run».
+
+### FAQ (4), без цен Praxen
+
+1. «Is n8n free?» (оставить вопрос) — Community Edition на своём сервере бесплатна по Sustainable Use License для внутренних нужд компании: воркфлоу строят и правят ваши сотрудники. Бесплатно нельзя давать n8n своим клиентам, чтобы они строили воркфлоу. n8n Cloud — бесплатный пробный период, затем платный план. Сервер и время на него — ваши расходы. (1, 2.) Цен не повторять: они в таблице и разделе 6.
+2. Новый вместо «Are Zapier and n8n the same?»: «Is n8n open source?» — Исходный код n8n открыт под Sustainable Use License, которая ограничивает коммерческое использование. Open Source Initiative не признаёт лицензии с ограничениями на использование, поэтому n8n не называет себя open source и говорит «fair-code» (2). ⚠ Без конструкции «not … , but» (`blog-check.ts` считает её антитезой).
+3. «Is n8n the same as Power Automate?» — без изменений.
+4. «Can these tools use AI?» — первые две фразы оставить. Вместо «Zapier and Make also have their own AI features…»: шаг AI by Zapier может стоить больше одной задачи (5); часть ИИ-функций Make — больше одного кредита (6); в n8n Cloud запуск считается один раз, сколько бы шагов ИИ в нём ни было, а узлы AI Agent есть во всех планах (1). Ставок кредитов Make за ИИ не давать.
+
+### `links` (4)
+
+1. `['services/ai-automation','AI automation for your workflows']` — коммерческая страница и CTA, первой. Анкор уже уникален (другие статьи: «AI automation», «…for systems with and without an API», «…for documents and invoices» и т. д.) и не обещает Zapier, Make, n8n, которых на странице нет.
+2. `['blog/rpa-vs-ai','RPA vs AI automation: screens, rules and reading']` — уже стоит, второй (ссылка по названию в шаге 3).
+3. `['blog/ai-workflow-automation-examples','AI workflow automation: 10 everyday examples']` — уже стоит, третьей (по названию в шаге 1).
+4. `['blog/custom-ai-vs-off-the-shelf','Custom AI or off-the-shelf tools']` — оставить последней (входящая на ту статью).
+
+Входящие уже есть: `rpa-vs-ai` (×2 анкора), `ai-workflow-automation-examples`, `lib/related-articles.ts` (`departments/operations`). Новых сегодня не добавляем. **11.12:** при выходе `n8n-templates` добавить в `links` этой статьи `['blog/n8n-templates', …]` с анкором, отличным от «n8n templates: which to use and what to change first», и при необходимости одну фразу в раздел 6; анкор той статьи сюда должен отличаться от «…which tool to choose» и «…API workflow tools compared».
+
+**CTA** (последняя фраза `after` раздела 6): предметный шаг — посчитать запуски и шаги одного процесса за месяц и, если цифры указывают на n8n, а сервер вести некому, посмотреть на странице AI automation, как мы строим и сопровождаем один процесс на аккаунте клиента. Ссылка `/services/ai-automation`. Без «audit», «contact us», «book a call», без «runs a pilot on one workflow» (`rpa-vs-ai`), без фраз FAQ страницы («What do you need from us to start?»).
+
+### Первоисточники (открыты 10.12.2026)
+
+Вводные короче 60 знаков, без точек, не кончаются цифрой. Ни одного адреса нет в «Sources» статей .com и .ge (поиск `n8n.io`, `zapier.com`, `make.com` по `lib/intl-blog.ts` и `lib/ge-blog.ts` — 0, 10.12).
+
+1. `n8n plans and pricing page: https://n8n.io/pricing/ (checked 10 December 2026)` (26). Ответ 200; цены показаны в евро (так страница открылась у нас; валюта может зависеть от страны), переключатель «Annually (Save 17%)» включён. Цитаты:
+   - «All plans include unlimited users and workflows and every integration. Pricing is based on monthly workflow executions, regardless of complexity.»
+   - Starter: «20€ /mo, billed annually», «2.5K workflow executions with unlimited steps», «Hosted by n8n»; Pro: «50€ /mo, billed annually», «10K workflow executions»; Business: «For companies with < 100 employees needing collaboration and scale.», «667€ /mo, billed annually», «40K workflow executions», «Self-hosted only», в составе «SSO and LDAP», «Multiple environments», «Version control using Git»; Enterprise — «Contact Sales».
+   - «An execution is a single run of your entire workflow. It doesn’t matter how many steps are in the workflow or how much data it processes. It’s still a single execution.»
+   - «…a daily schedule would result in 30 or 31 executions per month, while one that runs every 5 minutes would result in about 8,600–8,900 executions monthly.»
+   - «Is the Business plan available on n8n Cloud? Not yet. The Business plan is currently only available for self-hosted n8n.»
+   - «To access Business or Enterprise features on your self-hosted instance, you receive a license key that must ping our license server daily to stay active. This ping includes data like the number of production executions…»
+   - «If you exceed your quota, rest assured your workflows will continue running without interruption, but overage charges may apply if you do not upgrade to the next usage tier.» (Business и Enterprise)
+   - «For hosted plans, data is stored within the EU, on servers located in Frankfurt, Germany. For self-hosted plans, it’s wherever you decide to host n8n.»
+   - «Community Edition. A standard, self-hosted version of n8n is available on GitHub.»; «No credit card is required for the n8n Cloud trial.»
+   - Не берём: помесячные суммы (в данных страницы для режима Monthly — Starter 24, Pro 60, Business 800 в валюте страницы; визуально по умолчанию не показаны), «Overage fees: Capped» без пояснения, Startup plan (−50% к Business), Assistant credits.
+2. `n8n community licence and Sustainable Use License: https://docs.n8n.io/n8n-community-license (checked 10 December 2026)` (49). Старый адрес `docs.n8n.io/sustainable-use-license/` переадресует сюда; «Last updated 2 months ago». Цитаты:
+   - «The license allows you the free right to use, modify, create derivative works, and redistribute, with three limitations:» — «You may use or modify the software only for your own internal business purposes or for non-commercial or personal use.»; «You may distribute the software or provide it to others only if you do so free of charge for non-commercial purposes.»
+   - «Provided you are using n8n for internal business purposes, and not making n8n available to your customers for them to connect their accounts and build workflows, you should be able to use n8n.»
+   - «…according to the Open Source Initiative (OSI), open source licenses can't include limitations on use, so we do not call ourselves open source.»; «We coined the term 'fair-code'…»
+   - Для фактчека, в статью не цитировать: License FAQ (`…/community-license/license-faq`) — «If workflows are only created or modified by you or people in your organization, you can use n8n under the Community license for free.»; разрешено «Charge your customers for workflow creation, setup, and maintenance services» (то, что делает Praxen); нельзя «Host n8n as a service and allow your clients to build workflows».
+3. `n8n Cloud update settings: https://docs.n8n.io/deploy/use-n8n-cloud/update-your-version (checked 10 December 2026)` (25). Цитаты:
+   - «n8n upgrades every instance at least every two weeks, so security fixes reach everyone, whichever cadence you choose»
+   - «Each upgrade takes one to two minutes of downtime.»
+   - «Pick a window: n8n only applies upgrades between the Start time and End time you set.»
+4. `n8n guide to backing up a self-hosted instance: https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/backup-and-restore (checked 10 December 2026)` (46). Цитаты:
+   - «The `.n8n` user folder… holds the `config` file, which stores the credential encryption key.»
+   - «Without the encryption key from the `config` file, or a custom `N8N_ENCRYPTION_KEY`, a restored database or encrypted credential export can't be decrypted.»
+   - «n8n recommends taking a full backup before updating.»
+5. `Zapier plans and pricing page: https://zapier.com/pricing (checked 10 December 2026)` (29). Ответ 200; по умолчанию выбраны «Pay yearly» и USD (в списке валют есть GBP, но суммы в фунтах в HTML нет — **не подтверждены**). Цитаты:
+   - Free: «$0 /month», «100 tasks», «Two-step Zaps»; Professional: «Starting from $19.99 /month», «750 tasks»; Team: «Starting from $69 /month», «2,000 tasks», «25 users». В данных страницы Pro 750: $29.99 при помесячной оплате и $239.88 за год; Team 2K: $103.50 и $828.
+   - «A task is used each time Zapier successfully completes an action for you, wherever it happens: a step in a Zap, a tool call from your AI app through MCP, or an action your code runs with the SDK.»
+   - «Some steps, like AI by Zapier, can use more than one task. If an action isn’t successfully completed, it doesn’t count against your task limit.»
+   - «Triggers don't count toward your task limit.»; «Zapier never charges you a task to check for new data—only when a Zap successfully completes an action for you.»
+   - «The following steps do not count as a task: Zapier Tables, Filter by Zapier, Formatter by Zapier, Path by Zapier, Delay, Looping, Sub-Zap, Digest, Zapier Manager, Storage»
+   - «If pay-per-task billing is turned off, your workflows will pause when you reach your plan's included task limit and resume at the start of your next usage period.»
+   - Не берём: «Free Zapier MCP usage… through Jan. 5, 2027» (временная акция), «10,000+ apps» (маркетинговая цифра).
+6. `Make plans and pricing page: https://www.make.com/pricing (checked 10 December 2026)` (27). Канонический адрес, ответ 200 (`/en/pricing` с песочницы отдаёт 403 — защита от ботов); по умолчанию «Annual billing», суммы в USD, в том числе с `?country=GB` — **фунты не подтверждены**. Цитаты:
+   - «Each module action in your scenario, like adding a Google Sheet row or fetching Gmail account data, counts as one credit.»
+   - Free: «$0 /mo», «1,000 credits/month», «15-minute minimum interval between runs»; при выборе 10,000 credits/mo: Core «$12 /mo», «$1.20 /1,000 credits»; Pro «$21 /mo»; Teams «$38 /mo»; у платных планов «Save 25%». Помесячных сумм в HTML нет.
+   - «As of August 27, credits are the billing unit in Make. Each action your scenario performs consumes a certain number of credits - most actions consume 1 credit, while some advanced features leveraging Make's AI Provider may use more.»
+   - «Error handler modules (Rollback, Break, Resume, Commit, Ignore) - no credits counted»; «Router module - no credits counted»
+   - «Your scenarios won't continue to run, until credits are added again. Incoming webhooks will be queued up to the amount of webhook queue storage you have available…»
+   - «Credits expire at the end of the term.»
+   - Для фактчека: справка `https://help.make.com/credits` — «Credits replaced operations as the term for Make's billing unit.»; «Non-AI apps: 1 operation equals 1 credit.»; «Upcoming change: From Dec 10, 2026, credit usage for the recommended models in Make's AI Provider changes.»
+7. **По условию** (только если в разделе 2 остаётся расчёт с проверками каждые 15 минут и главред разрешит седьмой источник): `Make help page on operations: https://help.make.com/operations (checked 10 December 2026)` (28). «Updated 09 Dec 2026». Цитаты: «The exception to this rule is trigger modules. When they run to check for or retrieve data, each run results in 1 operation, regardless of the number of bundles returned.»; «The Google Sheet > Watch New Rows module checks for new rows in a Google spreadsheet = 1 operation (one per check)».
+
+**Резерв** (только с разрешения главреда): `https://docs.n8n.io/deploy/use-n8n-cloud/download-workflows` — «n8n creates backups automatically. They contain workflows only, never credentials.»; `https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n` — «Try to update at least once a month.»; `https://docs.n8n.io/deploy/host-n8n/community-edition-features` — в Community Edition нет общего доступа к воркфлоу и учётным данным («Only the instance owner and the user who creates them can access workflows and credentials»), SSO и Git. Сторонние сравнения и цены (Zapier blog, G2, Capterra, CloudZero, хостинги, dev.to) источниками не считаются; цены VPS из выдачи («$4–10», «£5», «£8») не берём.
+
+### Каркасы, которых избегаем (10.12)
+
+- нет «Building it with Praxen» и карточек цен; цена Praxen — одна фраза в `after` последнего раздела;
+- нет «parallel run / две пробные недели», «shadow mode», раздела «What stays with…»;
+- H2 со списком фактов не начинается с «How» и не содержит «start» / «launch»;
+- нет расчёта «часы × ставка £» (`ai-roi`); свои расчёты статьи — единицы оплаты на 1 000 запусков и проверки каждые 15 минут;
+- `answer` не повторяет `answer` `rpa-vs-ai` и страницы услуги; CTA не повторяет CTA `rpa-vs-ai`;
+- нет статистики вендоров и рейтингов «лучший инструмент».
+
+### Риски
+
+1. Страницы вендоров меняются без даты (у n8n лицензия обновлена «2 months ago», справка Make об operations — 09.12.2026). Копирайтер и фактчекер открывают источники 1–6 в день выпуска; если цифра или формулировка изменилась — пишем по странице на эту дату, по памяти не пересказываем.
+2. С 10.12.2026 Make меняет расход кредитов для рекомендованных моделей Make’s AI Provider: ставок кредитов за ИИ в статье нет. MCP у Zapier бесплатен до 05.01.2027 — не упоминаем.
+3. Валюта: n8n показал евро, Zapier и Make — доллары (GBP у Zapier есть в списке, суммы не подтверждены). Сами в фунты не пересчитываем. Если фактчек увидит на странице цены в GBP — можно заменить с той же датой.
+4. Видимые цены — при оплате за год; помесячные суммы видны только в данных страниц. В тексте всегда «billed annually / yearly».
+5. Лицензия — условия вендора, не закон: только словами n8n (источник 2), без толкования «internal business purposes» сверх цитат.
+6. Title без «price»: по «n8n price» статья получит хвосты; решение — по Search Console и с владельцем.
+7. Выдача — WebSearch (в основном США); точный топ UK — DataForSEO SERP, платный, согласия нет. Цифр спроса в тексте нет.
+8. Объём: −~80 слов (раздел Praxen), −~25 (шаг «parallel run»), +~260 (раздел 6), +~60 (единицы и лимиты). Итог 880–1 000 слов блоков. `blog-check.ts` без FIX: особенно повторы с `rpa-vs-ai` (таблица «Which one fits which job», CTA) и `ai-workflow-automation-examples`; антитезы в FAQ 2.
+9. Порядок дальше: 11.12 — `n8n-templates` (гейт пройден предварительно, бриф перепроверяет); затем по сдвигу 01.12. Замена по гейту `christmas-out-of-office` применена 10.12 (строки 15.12 и 21.12, «Итого», «Риски» п. 1).
