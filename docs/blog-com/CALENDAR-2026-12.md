@@ -1767,3 +1767,99 @@ Grep `lib/intl-blog.ts` 13.12: JAX, Intuit AI и Sage Copilot подробно �
 6. Выдача — WebSearch (в основном США), DataForSEO не использовали. Цифр спроса в тексте нет.
 7. Объём: −~150 слов (раздел 5 с ценами), −~130 (раздел «How…»), −~40 (пункт о Sage), +~260 (раздел 3), +~170 (раздел 4), +~80 (таблица и раздел 2). Итог 950–1 100 слов блоков. `blog-check.ts` без FIX: особенно повторы с AR (Sage, напоминания), `accounting-workflow-software` (запросы документов), `custom-ai-vs-off-the-shelf` («check what your … plan includes»), антитезы в разделе 4 («acts or only suggests» — без «not … but»).
 8. Порядок дальше: строка «вс 13.12 PROMO» уходит на пн 14.12, `purchase-order-automation` — на вт 15.12, далее по сдвигу 01.12.
+
+## Бриф 14.12 PROMO: входящие ссылки на статьи 22.11–12.12 (SEO-редактор, 14.12.2026)
+
+Строка «вс 13.12 PROMO» (после сдвига — **пн 14.12.2026**), `purchase-order-automation` уходит на вт 15.12. Новый адрес не создаём. Правка только в `links` шести статей-доноров: текст, title, H1, description и `answer` не меняем, `updated` не ставим (меняются указатели, не содержание; прецеденты — входящие 06.12, 08.12, 11.12, 12.12). Спрос не замеряли: PROMO не берёт новый запрос.
+
+### Подсчёт входящих (`lib/intl-blog.ts`, `lib/related-articles.ts`, `components/intl/route.tsx`, 14.12)
+
+Как считались входящие:
+- из `links` других статей. Ссылки в тексте не кликаются: `components/article-blocks.tsx` выводит текст без ссылок. Поэтому упоминания по названию учтены отдельно, как сигнал для читателя, а не как ссылка;
+- «Related guides» на страницах услуг, отраслей и отделов (`intlRelated`). Хаб `/departments` этот блок не показывает (`components/intl/site.tsx`, строка 108);
+- автоматический «Read also» (`route.tsx`) берёт две следующие статьи по порядку в массиве `posts`, после последней статьи список начинается сначала. Новые статьи встают в начало массива, поэтому у последних статей (`how-to-implement-ai`, `custom-ai-vs-off-the-shelf`) «Read also» всегда показывает две самые новые. Такие входящие уходят со следующим выпуском.
+- Жёстких ссылок на статьи блога на коммерческих страницах нет (grep `blog/` по `lib/intl.ts`, `lib/intl-guides.ts`, `components/intl`: 0).
+
+| Статья (дата в `lib`) | Входящие из `links` статей | По названию в тексте | Related guides | Итог |
+|---|---|---|---|---|
+| `n8n-templates` (12.12) | 1: `n8n-vs-zapier-vs-make` | — | `services/ai-automation` | **одна** |
+| `document-automation` (11.12) | 1: `ai-contract-review` | — | `services/ai-automation` | **одна** |
+| `accounting-workflow-software` (08.12) | 2: `ai-accounting-software`, `ai-for-accounting-firms` | те же две | `industries/accounting` | две |
+| `accounts-receivable-automation` (05.12) | 2: `ai-accounting-software`, `invoice-automation-ai` | те же две | `departments/finance` | две |
+| `facebook-messenger-chatbot` (03.12) | 1: `automated-instagram-dms` | — | `services/ai-chatbot` | **одна** |
+| `ai-roi` (01.12) | 1: `ai-implementation-cost` | AR, `invoice-automation-ai` | — | **одна** |
+| `salesforce-einstein` (30.11) | 1: `ai-crm` | — | `departments/sales` | **одна** |
+| `ai-use-cases-by-department` (29.11; в строке календаря 27.11) | 1: `how-to-implement-ai` | — | — (хаб `/departments` блок не показывает) | **одна** |
+| `hr-workflow-automation` (27.11) | 1: `ai-workflow-automation-examples` | хаб | `departments/hr` | **одна** |
+| `automated-instagram-dms` (25.11) | 2: `facebook-messenger-chatbot`, `ai-chatbot-examples` | — | `services/ai-chatbot` | две |
+| `chatgpt-for-customer-service` (24.11) | 1: `chatgpt-for-business` | хаб, `chatgpt-for-business` | `departments/customer-support` | **одна** |
+| `ai-for-property-management` (23.11) | 1: `ai-phone-answering-service` | `ai-phone-answering-service` | `industries/estate-agents` | **одна** |
+| `ai-crm` (22.11) | 2: `salesforce-einstein`, `hubspot-ai` | хаб, `hubspot-ai` | `departments/sales` | две |
+
+Статей без входящих из `links` нет. Одна входящая — у девяти статей.
+
+### Аудит (seo)
+
+- [HIGH] Location: `scripts/qa/blog-check.ts`. Issue: лимита на число `links` в коде нет: проверяется только, что адрес существует и статья не ссылается на себя. Скилл `praxen-blog` просит 3 ссылки, в блоге максимум 6 (`copilot-training-for-staff`, `chatgpt-for-business`, `ai-accounting-software`, `invoice-automation-ai`). Fix: в этом PROMO держим не больше 6 ссылок в `links`; после правок максимум в блоге остаётся 6. Нужна ли в `blog-check.ts` проверка (WARN при 7 и больше), решает code-сессия, не сегодня.
+- [HIGH] Location: строка календаря «finance → AR и AP» и хаб `ai-use-cases-by-department` (сейчас в `links` 3 ссылки). Issue: хаб должен получить AR, AP, `accounting-workflow-software` и `n8n-templates`, это 7 ссылок, больше потолка 6. Fix: в `links` хаба ставим AR, `accounting-workflow-software` и `n8n-templates`. AP (`invoice-automation-ai`, 09.10) не ставим: статья старше этого PROMO, у неё 4 входящих из `links` (AR, `intelligent-document-processing`, `ai-accounting-software`, `ai-for-construction`), она есть в «Related guides» страницы финансов, и хаб уже называет её в тексте («Supplier invoices are in our invoice automation guide», раздел 5, `after`). Если координатор всё же хочет AP в `links` хаба, это седьмая ссылка: код её пропустит, но это будет единственная статья блога с 7 ссылками.
+- [MEDIUM] Location: ноябрьский календарь, строка 1252 (хаб: «ссылки на `salesforce-einstein`, `ai-roi`, AR добавит PROMO 13.12»). Fix: AR ставим из хаба, `salesforce-einstein` и `ai-roi` получают ссылки из доноров ближе по теме (`ai-for-sales-teams`, `how-to-implement-ai`). В хабе свободных мест нет, по одному донору на статью.
+- [MEDIUM] Location: ноябрьский календарь, строка 1130 (строка HR хаба ссылается на `hr-workflow-automation`). Issue: в `links` хаба этой ссылки нет, есть только упоминание в тексте. Fix: сегодня не ставим, мест нет. Входящая придёт вт 23.12 из `slack-workflow-automation` (ссылка уже стоит в строке «вт 22.12»).
+- [MEDIUM] Location: хаб `ai-use-cases-by-department`. Issue: страница `/departments` не показывает «Related guides», так что входящей с коммерческой страницы у хаба нет. Fix: показывать ли блок на хабе отделов, решает code-сессия, не сегодня. До тех пор хаб держится на ссылках статей: сегодня вторая, из `custom-ai-vs-off-the-shelf`.
+- [MEDIUM] Location: строка календаря «(27.11)» у хаба. Issue: в `lib/intl-blog.ts` у хаба `date:'2026-11-29'`. Fix: в брифах дальше указываем дату 29.11.
+
+### Правки (8 ссылок, 6 доноров)
+
+Позиция означает место в массиве `links`, правка — добавить элемент в конец массива. Старые элементы не переставляем: позиция коммерческой страницы влияет на «Related guides». Проверено симуляцией 14.12: ни у одной страницы «Related guides» не меняются, «Read also» у доноров тоже (новые цели не входили в их автоматический список). Все цели уже опубликованы. Анкоры на британском английском, сверены со всеми анкорами и title блога (grep 14.12): совпадений нет.
+
+| # | Донор (строка в `lib/intl-blog.ts`) | Цель | Элемент `links` | Позиция | Было → стало |
+|---|---|---|---|---|---|
+| 1 | `ai-use-cases-by-department` (157) | `n8n-templates` | `['blog/n8n-templates','n8n templates: ready-made workflows and their credentials']` (57) | 4 | 3 → 4 |
+| 2 | `ai-use-cases-by-department` | `accounts-receivable-automation` | `['blog/accounts-receivable-automation','Accounts receivable automation: chasers and short payments']` (58) | 5 | 4 → 5 |
+| 3 | `ai-use-cases-by-department` | `accounting-workflow-software` | `['blog/accounting-workflow-software','Accounting workflow software: an AI layer for client replies']` (59) | 6 | 5 → 6 |
+| 4 | `how-to-implement-ai` (717) | `ai-roi` | `['blog/ai-roi','AI ROI: turning the hours saved into money']` (42) | 5 | 4 → 5 |
+| 5 | `custom-ai-vs-off-the-shelf` (701) | `ai-use-cases-by-department` | `['blog/ai-use-cases-by-department','AI use cases by department: one task per team']` (45) | 4 | 3 → 4 |
+| 6 | `ai-for-sales-teams` (588) | `salesforce-einstein` | `['blog/salesforce-einstein','Salesforce Einstein: Agentforce add-ons and Flex Credits']` (56) | 5 | 4 → 5 |
+| 7 | `whatsapp-business-api` (460) | `facebook-messenger-chatbot` | `['blog/facebook-messenger-chatbot','Facebook Messenger chatbot: utility templates for reminders']` (58) | 5 | 4 → 5 |
+| 8 | `whatsapp-chatbot-for-business` (430) | `ai-for-property-management` | `['blog/ai-for-property-management','AI for property management: repairs reported on WhatsApp']` (56) | 5 | 4 → 5 |
+
+Почему так:
+1. **Хаб, operations → `n8n-templates`.** Ссылка относится к разделу 4 «Customer support and operations…», абзац 5: там хаб уже ведёт к процессам operations («Order entry and the weekly report…», RPA vs AI). Готовый шаблон для такого процесса — тема `n8n-templates`. Анкор отличается от «n8n templates: checks before one goes live» (`n8n-vs-zapier-vs-make`) и опирается на раздел 2 статьи (учётные записи).
+2. **Хаб, finance → AR.** Раздел 5 «HR, finance and procurement…», `after`, рядом с AP по названию. Ограничение строки 368: в хабе финансы начинаются с заявки на кредит, а AR — со счёта. Поэтому анкор про напоминания и недоплаты, без «credit control» и лимитов. Отличается от «…reminders and replies» и «…customer invoices».
+3. **Хаб, accounting → `accounting-workflow-software`** (бриф 08.12, строка 868). Тот же `after` раздела 5, рядом с «AI accounting software» по названию. В хабе нет отдела «бухгалтерия»: статья для практик, а не для финансового отдела компании. Анкор поэтому называет её тезис (ИИ читает ответы клиентов, разделы 3–4) и не обещает статью «для финансовой команды». Отличается от «…for practices» и «…requests and reminders».
+4. **`how-to-implement-ai` → `ai-roi`.** Последний пункт раздела «How to measure the result» («Turn the time saved into money…») по брифу `ai-roi` (ноябрьский календарь, строка 1480) отсылает к теме `ai-roi`, но ссылки там не было. Анкор отличается от «AI ROI: a year’s sum with the real cost of an hour».
+5. **`custom-ai-vs-off-the-shelf` → хаб.** FAQ хаба «Do we need a separate AI tool for each department?» ведёт в `custom-ai-vs-off-the-shelf`. Обратная ссылка даёт читателю «купить или сделать» список задач по отделам. В `links` донора сейчас нет ни одной статьи. `ai-training-for-teams` (раздел о задачах по отделам) не берём: у неё 5 ссылок, а 31.12 по строке «ср 30.12» туда придёт ссылка на `ai-policy-template`. Анкор отличается от «AI use cases by department, with examples for each team».
+6. **`ai-for-sales-teams` → `salesforce-einstein`.** Раздел 3 «CRM updates in HubSpot, Pipedrive or Salesforce» называет Salesforce, а `hubspot-ai` в `links` уже стоит. Анкор по разделам 3–4 цели, отличается от «Salesforce Einstein and Agentforce: AI in each edition» (`ai-crm`).
+7. **`whatsapp-business-api` → `facebook-messenger-chatbot`.** Общая политика Meta. У WhatsApp есть категории сообщений, в Messenger с 27.04.2026 напоминания идут шаблонами utility вместо тегов (раздел 4 цели). Анкор отличается от «Facebook Messenger chatbot: tags and routing». Об оплате utility в Messenger в анкоре ничего (бриф 03.12: цены нет в источниках).
+8. **`whatsapp-chatbot-for-business` → `ai-for-property-management`.** Пункт «Photos and voice notes with no plan» (раздел 4) — у цели это пример: жилец присылает фото протечки в WhatsApp, FAQ «Can tenants report repairs on WhatsApp?». Анкор отличается от «…tenant repair reports» (`ai-phone-answering-service`).
+
+**Фраз в тексте нет ни в одной статье.** Текст не кликается, так что фраза ссылки не даёт. А правка текста — это правка содержания: нужен `updated` и проход главреда, что противоречит формату PROMO (как в брифе 12.12, раздел `links`). Хаб и так называет по тексту AP, «AI accounting software», «HR workflow automation» и «ChatGPT for customer service». AR и `n8n-templates` по названию — в следующий UPDATE хаба (раздел 5 `after` и раздел 4 абзац 5, одна фраза в каждом, с `updated`).
+
+### Ограничения из брифов (grep по календарям 11 и 12 по каждому донору, 14.12)
+
+- `ai-use-cases-by-department`: кредитных лимитов и тезисов AR не пересказывает (строка 368). PO в хаб не ставим: статья выходит 15.12, ссылка — в PROMO вс 27.12 (после сдвига пн 28.12) или в UPDATE хаба.
+- `invoice-automation-ai`: сегодня не донор. На PO ссылку не ставим (строка 639): её добавит строка `purchase-order-automation` в день выхода.
+- `how-to-implement-ai`: «последнюю строку не трогаем» (ноябрь, строка 1480), правка только в `links`.
+- `whatsapp-business-api`, `whatsapp-chatbot-for-business`: текст о шаблонах, окне 24 часа и меню не меняем (ноябрь, строки 734, 930, 1071).
+- `ai-for-sales-teams`: тезис «данные вне CRM» остаётся там же (ноябрь, строки 646, 1375), текст не меняем.
+- `custom-ai-vs-off-the-shelf`: стоит в очереди UPDATE на январь (вендорская цена без источника). Сегодня только `links`.
+- В `links` нет будущих статей (`purchase-order-automation`, `ai-contract-management`, `client-onboarding-automation`, `slack-workflow-automation`, `ai-policy-template`).
+
+### Не ставим сегодня (лимит 8 правок)
+
+- `document-automation`: четыре входящие уже стоят в строках календаря: `ai-contract-management` (16.12), `client-onboarding-automation` (19.12), UPDATE `ai-for-law-firms` (21.12), `ai-for-financial-advisers` (27.12; все даты после сдвига).
+- `hr-workflow-automation`: входящая из `slack-workflow-automation` (23.12).
+- `chatgpt-for-customer-service`: единственная входящая — из `chatgpt-for-business`, статьи с самым большим спросом в блоге. Плюс упоминание в хабе и «Related guides» поддержки. Резерв, девятая правка, если координатор разрешит: `ai-knowledge-base-for-support` (3 ссылки) → позиция 4, `['blog/chatgpt-for-customer-service','ChatGPT for customer service: agents drafting replies']` (51). Иначе — в PROMO пт 01.01.2027 (итог месяца).
+- AR из `ai-workflow-automation-examples` (строка 366, «можно»): у AR сегодня третья входящая, из хаба. Пример «Overdue invoice reminders» получит ссылку в январском UPDATE этой статьи (очередь «Резерв»).
+- `ai-crm`, `automated-instagram-dms`: по две входящие; `ai-crm` получит ещё из `zoho-zia` (18.12) и `automated-reporting` (28.12).
+
+### Кто что делает и проверки
+
+1. Копирайтер (`praxen-copywriter`): 8 элементов в `links` по таблице, текст не трогает. Если анкор не нравится, новый вариант проходит ту же сверку: уникален, до 60 знаков, без «best», «ultimate», «guide to everything».
+2. Главред (`praxen-editor-in-chief`): анкоры по `humanizer` и `brand-voice` (британский английский, без антитез), правдивость анкора против текста цели (разделы указаны выше).
+3. Проверки: `npx tsx scripts/qa/blog-check.ts` (без FIX), `npx tsc --noEmit -p .`, `npx eslint components lib app`. Сборка .com и скриншоты блока «Related pages» на 1440 и 390 у хаба (6 ссылок плюс 2 автоматические — самый длинный список блога) и у одного донора с 5 ссылками.
+4. После выкладки: `node scripts/qa/live-check.mjs`; IndexNow — `NEXT_PUBLIC_SITE_URL=https://praxenai.com node scripts/seo/indexnow.mjs`. Скрипт отправляет всю карту сайта .com, в ней шесть изменённых адресов: `/blog/ai-use-cases-by-department`, `/blog/how-to-implement-ai`, `/blog/custom-ai-vs-off-the-shelf`, `/blog/ai-for-sales-teams`, `/blog/whatsapp-business-api`, `/blog/whatsapp-chatbot-for-business`.
+5. Посты в соцсети вне плана не делаем (CLAUDE.md, правило 7).
+
+### Заметка к строке «пн 21.12 `lead-generation-chatbot`» (после сдвига — вт 22.12; SEO-редактор, 14.12.2026)
+
+Лид-формы Meta (Facebook и Instagram Lead Ads, мгновенные формы) с 13.12 — тезис .ge: `real-estate-leads-batumi` (`lib/ge-blog.ts`, UPDATE 13.12 — маршруты источников лидов, лид-форма Meta, поле согласия, Bitrix24 Lead Ads). На .com лид-формы как пример и как канал не берём: ни раздела, ни строки в таблице, ни FAQ. Квалификация в статье — только в чате на сайте или в мессенджере, по строке календаря. Каналы Messenger и Instagram, как и раньше, даём ссылкой на `facebook-messenger-chatbot` и `automated-instagram-dms`. В брифе 22.12 проверить grep «lead form», «Lead Ads», «instant form» по `lib/intl-blog.ts` (14.12 — 0 совпадений).
