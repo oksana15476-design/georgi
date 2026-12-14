@@ -1848,7 +1848,7 @@ Grep `lib/intl-blog.ts` 13.12: JAX, Intuit AI и Sage Copilot подробно �
 
 - `document-automation`: четыре входящие уже стоят в строках календаря: `ai-contract-management` (16.12), `client-onboarding-automation` (19.12), UPDATE `ai-for-law-firms` (21.12), `ai-for-financial-advisers` (27.12; все даты после сдвига).
 - `hr-workflow-automation`: входящая из `slack-workflow-automation` (23.12).
-- `chatgpt-for-customer-service`: единственная входящая — из `chatgpt-for-business`, статьи с самым большим спросом в блоге. Плюс упоминание в хабе и «Related guides» поддержки. Резерв, девятая правка, если координатор разрешит: `ai-knowledge-base-for-support` (3 ссылки) → позиция 4, `['blog/chatgpt-for-customer-service','ChatGPT for customer service: agents drafting replies']` (51). Иначе — в PROMO пт 01.01.2027 (итог месяца).
+- `chatgpt-for-customer-service`: единственная входящая — из `chatgpt-for-business`, статьи с самым большим спросом в блоге. Плюс упоминание в хабе и «Related guides» поддержки. Резерв, девятая правка, если координатор разрешит: `ai-knowledge-base-for-support` (3 ссылки) → позиция 4, `['blog/chatgpt-for-customer-service','ChatGPT for customer service: agents drafting replies']` (51). **Поставлена 14.12** девятой правкой (см. «Итог 14.12»), из PROMO пт 01.01.2027 снята.
 - AR из `ai-workflow-automation-examples` (строка 366, «можно»): у AR сегодня третья входящая, из хаба. Пример «Overdue invoice reminders» получит ссылку в январском UPDATE этой статьи (очередь «Резерв»).
 - `ai-crm`, `automated-instagram-dms`: по две входящие; `ai-crm` получит ещё из `zoho-zia` (18.12) и `automated-reporting` (28.12).
 
@@ -1857,8 +1857,18 @@ Grep `lib/intl-blog.ts` 13.12: JAX, Intuit AI и Sage Copilot подробно �
 1. Копирайтер (`praxen-copywriter`): 8 элементов в `links` по таблице, текст не трогает. Если анкор не нравится, новый вариант проходит ту же сверку: уникален, до 60 знаков, без «best», «ultimate», «guide to everything».
 2. Главред (`praxen-editor-in-chief`): анкоры по `humanizer` и `brand-voice` (британский английский, без антитез), правдивость анкора против текста цели (разделы указаны выше).
 3. Проверки: `npx tsx scripts/qa/blog-check.ts` (без FIX), `npx tsc --noEmit -p .`, `npx eslint components lib app`. Сборка .com и скриншоты блока «Related pages» на 1440 и 390 у хаба (6 ссылок плюс 2 автоматические — самый длинный список блога) и у одного донора с 5 ссылками.
-4. После выкладки: `node scripts/qa/live-check.mjs`; IndexNow — `NEXT_PUBLIC_SITE_URL=https://praxenai.com node scripts/seo/indexnow.mjs`. Скрипт отправляет всю карту сайта .com, в ней шесть изменённых адресов: `/blog/ai-use-cases-by-department`, `/blog/how-to-implement-ai`, `/blog/custom-ai-vs-off-the-shelf`, `/blog/ai-for-sales-teams`, `/blog/whatsapp-business-api`, `/blog/whatsapp-chatbot-for-business`.
+4. После выкладки: `node scripts/qa/live-check.mjs`; IndexNow — `NEXT_PUBLIC_SITE_URL=https://praxenai.com node scripts/seo/indexnow.mjs`. Скрипт отправляет всю карту сайта .com, в ней семь изменённых адресов: `/blog/ai-use-cases-by-department`, `/blog/how-to-implement-ai`, `/blog/custom-ai-vs-off-the-shelf`, `/blog/ai-for-sales-teams`, `/blog/whatsapp-business-api`, `/blog/whatsapp-chatbot-for-business`, `/blog/ai-knowledge-base-for-support` (девятая правка, см. «Итог 14.12»).
 5. Посты в соцсети вне плана не делаем (CLAUDE.md, правило 7).
+
+### Итог 14.12 (SEO-редактор, 14.12.2026)
+
+- **Сделано: 9 ссылок у 7 доноров**, только `links`, без `updated`; текст, title, H1, description и `answer` не менялись. Восемь правок по таблице плюс запасная девятая: `ai-knowledge-base-for-support` → `chatgpt-for-customer-service`, `['blog/chatgpt-for-customer-service','ChatGPT for customer service: agents drafting replies']`, позиция 4 (3 → 4). У `chatgpt-for-customer-service` теперь две входящие из `links`.
+- **PROMO пт 01.01.2027 (итог месяца):** ссылку `ai-knowledge-base-for-support` → `chatgpt-for-customer-service` второй раз не ставить — она уже стоит.
+- **Изменённые адреса** (для IndexNow и live-check): `/blog/ai-use-cases-by-department`, `/blog/how-to-implement-ai`, `/blog/custom-ai-vs-off-the-shelf`, `/blog/ai-for-sales-teams`, `/blog/whatsapp-business-api`, `/blog/whatsapp-chatbot-for-business`, `/blog/ai-knowledge-base-for-support`.
+- **В ближайший UPDATE хаба `ai-use-cases-by-department`** (одна правка, с `updated` и проходом главреда):
+  1. Раздел 5 «HR, finance and procurement…», `after`: одна фраза с AR по названию (напоминания и недоплаты, без кредитных лимитов — строка 368).
+  2. Раздел 4 «Customer support and operations…», абзац 5: одна фраза с `n8n-templates` по названию.
+  3. [MEDIUM] Location: `excerpt` хаба. Issue: «Two tasks for each of eight departments» неточно — по факту статьи (`lib/intl-blog.ts`, 14.12) у семи отделов по две задачи, у руководства одна (sector brief), всего 15. Fix: переписать excerpt по факту, например «Fifteen tasks across eight departments: …» или «Up to two tasks per department…»; title «tasks for 8 teams» и H1 не трогаем. Окончательную формулировку — копирайтер, проверка — главред.
 
 ### Заметка к строке «пн 21.12 `lead-generation-chatbot`» (после сдвига — вт 22.12; SEO-редактор, 14.12.2026)
 
