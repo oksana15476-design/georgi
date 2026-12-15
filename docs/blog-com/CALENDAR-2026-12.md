@@ -93,6 +93,7 @@
 4. Факты вендоров меняются: OpenAI, n8n/Zapier/Make, Xero/QuickBooks/Sage, Zoho, Slack, Microsoft (AI Builder). Копирайтер открывает источники в день выпуска.
 5. Темы декабря .com заняты для .ge: AR, PO, автоматизация документов, управление договорами, онбординг клиентов, страховые брокеры, финансовые консультанты, Slack, Power Automate, Zoho, политика ИИ, оценка готовности, отчёты, рождественские автоответы. Календаря .ge на декабрь ещё нет — при его сборке сверить.
 6. Нет доступа к Search Console: решения «объединить или развести» (`ai-implementation-cost` и `how-to-implement-ai`) и правки title по показам ждут доступа.
+7. **UPDATE `whatsapp-business-api` (очередь, SEO-редактор 15.12.2026).** [HIGH] Location: раздел «How pricing works», `after`, абзац 2: «Chats that start from a click-to-WhatsApp ad on Facebook or Instagram are the exception». Issue: по документации Meta (developers.facebook.com/documentation/business-messaging/whatsapp/pricing, проверено 15.12.2026) окно бесплатной точки входа описано только для рекламы click-to-WhatsApp и только если клиент пишет из приложения WhatsApp на Android или iOS (desktop и web не поддерживаются), а компания отвечает в окне обслуживания; слов «Facebook or Instagram» у Meta нет. Фраза «Meta Business Agent messages are still charged» в статье уже верна. Fix: убрать «on Facebook or Instagram», добавить условие Android/iOS (desktop и web не дают окна), ставки и остальной абзац не трогать; `updated`, проход главреда, IndexNow `/blog/whatsapp-business-api`. Подтверждено, не менять: «Meta changes rates only on the first day of a quarter, with at least a month’s notice» (pricing calendar и таблица minimum advanced notice: rate card update — 1 month). **Слот:** свободных дней в таблице нет, новых дат не добавляем. Ставим в PROMO «вс 27.12» (после сдвига 01.12 — пн 28.12) отдельной правкой текста, как и фразу об онбординге в `ai-for-accounting-firms` в той же строке. Если до 28.12 отпадёт строка ⚠ по гейту выдачи — правка переезжает в освободившийся день. PROMO 01.01.2027 — запасной вариант, только если 28.12 не успеем.
 
 **Сдвиг (SEO-редактор, 01.12.2026):** UPDATE `ai-for-recruitment-agencies` (последняя строка ноябрьского календаря) выходит ср 02.12, поэтому все строки таблицы сдвигаются на день, порядок прежний: `facebook-messenger-chatbot` — чт 03.12, UPDATE `ai-voice-agents` — пт 04.12 и далее; последняя строка «чт 31.12 PROMO» (итог месяца) уходит на пт 01.01.2027, в январский календарь.
 
@@ -2028,3 +2029,16 @@ Grep `lib/intl-blog.ts` 13.12: JAX, Intuit AI и Sage Copilot подробно �
 5. `blog-check.ts` без FIX: повторы с `invoice-automation-ai` (согласование; связку «the approver your rules name» из шага «Route» не использовать), с `ai-agents-for-business` («drafts purchase orders for the buyer to approve»), со страницей не проверяется скриптом — главред сверяет вручную по списку в [MEDIUM] о странице; антитезы в FAQ 4.
 6. Ловушки рендера (`components/article-blocks.tsx`): H2 на «How»/«Step» или со словами «start», «launch», «the N » превращает список в нумерованные шаги — в H2 брифа их нет; колонка с £ $ € или «цифра + p» в половине строк (колонки 2+) либо заголовок с «price», «cost», «standard», «launch» превращает таблицу в карточки цен — в таблице раздела 5 £ только в первой колонке, она не проверяется; таблица из двух колонок с первым заголовком «When» становится шкалой — обе таблицы из 3 и 4 колонок; жирная вводная перед двоеточием — не длиннее 60 знаков, без точек и не на цифру. Ключи строк (`key={r[0]}`, `key={t}`) — первые ячейки и пункты списков не повторяются.
 7. Порядок дальше: ср 16.12 — `ai-contract-management` (строка «вт 15.12»), затем по сдвигу 01.12. В тот же день, что и эта статья, — замена в `links` `invoice-automation-ai` (см. «Входящие»). IndexNow: `/blog/purchase-order-automation`, `/blog/invoice-automation-ai`.
+
+### Итог 15.12 (SEO-редактор, 15.12.2026)
+
+- **Вышла** `purchase-order-automation` по этому брифу.
+- **Входящая поставлена:** в `links` статьи `invoice-automation-ai` пятая ссылка — `purchase-order-automation` вместо `ai-workflow-automation-examples` (замена, а не седьмая ссылка; риск 3 брифа).
+- **Правки главреда по фактам:**
+  1. `answer` называет только Sage 200.
+  2. FAQ 2 — оговорка о тарифе Xero: доступность purchase orders по тарифам не подтверждена.
+  3. «Not required» у Sage значит «согласование не требуется».
+  4. Пороги: «Up to £300», «Over £300 to £3,000», «Over £3,000».
+  5. PDF — только у Xero.
+  6. Источник называется «Sage 200 Professional».
+- **Дальше:** ср 16.12 — `ai-contract-management` (п. 7 «Рисков» брифа).
