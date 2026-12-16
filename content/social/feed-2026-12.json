@@ -1,6 +1,6 @@
 {
  "campaign": "organic_{month}",
- "about": "Feed posts (Instagram and Facebook) of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): how we work, principles, what we build and for whom, end of the year. Workshop style without \"style\" (plan, section 7). Week 30 November – 6 December: 1.12 «Как мы работаем». Week 7–13 December: 7.12 «Отдел недели: закупки» (lib/page-copy.ts, lib/detail-answers.ts procurement), 9.12 «Что остаётся у вас после запуска» (components/praxen/company.tsx Security; ownership claims only for projects: pilot and development, not chatbot packages), 13.12 «Где в наших решениях стоит человек» (ctl lines of lib/page-copy.ts, HR FAQ). 10–12.12 the feed has only the ready workshop countdown (feed-2026-11, cases-2026-11). Facts only from the site (components/praxen/inner.tsx Process, components/praxen/company.tsx, lib/pricing.ts, lib/dm-assistant.ts FACTS). The Reels of 5.12 is in reels-2026-12.json (posted by hand). Week 14–20 December: 15.12 «Отрасль недели: гостиницы» (lib/page-copy.ts, lib/page-profiles.ts, lib/detail-answers.ts hotels), 19.12 «Три формата работы» (prices from lib/pricing.ts as of 23 November: training 990 ₾ for 2 hours and 1 900 ₾ on the client’s materials, chatbot packages, automation pilot, development; the plan’s «обучение от 1 900 ₾» is outdated), 20.12 «Чего мы не делаем» (lib/page-copy.ts sales ctl, lib/ge-faq.ts, lib/dm-assistant.ts FACTS; ownership only for pilot and development). Week 21–27 December: 21.12 «Что отдать ИИ в 2027: три вопроса» (link lib/page-copy.ts leadership; the shop example has illustrative numbers), 23.12 «Автоответ на праздники: 4 шаблона» (ru, ru, en, ka; dates are examples: 1–2 January 2027 are Friday and Saturday, so the reply day is Monday 4 January; the Georgian template goes to a native speaker before publishing), 27.12 meme «Уровни новогоднего автоответа» [М] (organic only, not for ads; the same picture goes to Threads as t85).",
+ "about": "Feed posts (Instagram and Facebook) of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): how we work, principles, what we build and for whom, end of the year. Workshop style without \"style\" (plan, section 7). Week 30 November – 6 December: 1.12 «Как мы работаем». Week 7–13 December: 7.12 «Отдел недели: закупки» (lib/page-copy.ts, lib/detail-answers.ts procurement), 9.12 «Что остаётся у вас после запуска» (components/praxen/company.tsx Security; ownership claims only for projects: pilot and development, not chatbot packages), 13.12 «Где в наших решениях стоит человек» (ctl lines of lib/page-copy.ts, HR FAQ). 10–12.12 the feed has only the ready workshop countdown (feed-2026-11, cases-2026-11). Facts only from the site (components/praxen/inner.tsx Process, components/praxen/company.tsx, lib/pricing.ts, lib/dm-assistant.ts FACTS). The Reels of 5.12 is in reels-2026-12.json (posted by hand). Week 14–20 December: 15.12 «Отрасль недели: гостиницы» (lib/page-copy.ts, lib/page-profiles.ts, lib/detail-answers.ts hotels), 19.12 «Три формата работы» (prices from lib/pricing.ts as of 23 November: training 990 ₾ for 2 hours and 1 900 ₾ on the client’s materials, chatbot packages, automation pilot, development; the plan’s «обучение от 1 900 ₾» is outdated), 20.12 «Чего мы не делаем» (lib/page-copy.ts sales ctl, lib/ge-faq.ts, lib/dm-assistant.ts FACTS; ownership only for pilot and development). Week 21–27 December: 21.12 «Что отдать ИИ в 2027: три вопроса» (link lib/page-copy.ts leadership; the shop example has illustrative numbers), 23.12 «Автоответ на праздники: 4 шаблона» (ru, ru, en, ka; dates are examples: 1–2 January 2027 are Friday and Saturday, so the reply day is Monday 4 January; the Georgian template goes to a native speaker before publishing), 27.12 meme «Уровни новогоднего автоответа» [М] (organic only, not for ads; the same picture goes to Threads as t85). Week 28–31 December: 28.12 «Итоги года Praxen AI — честно» [Ф] (f27-year-review) is built only from public facts of the repository, no analytics, Metrika, Search Console or traffic: .ge blog articles counted in lib/ge-blog.ts by \"date\" (31 from 8 October to 16 December 2026, all in ru, en and ka; the text names the date range, so it stays true; recount on 27.12 if the range is moved), the pages «О нас» and «Безопасность и данные» (git, 7 October), the chatbot page with packages and prices (November), the social channels since late October (published.json on the branch social-state: first posts 25–26 October), and one honest miss: the break in publishing in December (no posts after 6 December in published.json), said shortly, without the cause and without dates. The item «статья каждый день» was removed by the chief editor (16.12): on .ge something went out almost every day, but part of the days were updates of older articles, and the daily plan is an internal decision, so the item was misleading. If the owner sends facts for the review by 27.12 (plan, section 6), add only what can be checked publicly. praxenai.com is not mentioned: it is another company. 30.12 «Чек-лист на январь» (f28-january-checklist) points to the owner posts of each item without retelling them: tg12 (19.11), tg07b (10.11), tg18 (29.11) in Telegram, f24 (21.12) in the feed. On 29.12 check published.json: tg07b was among the posts of 10–15.11 waiting for the owner’s yes, and f24 (21.12) falls into the December break; if any of them did not go out, remove its sentence from the text (and the date reference on slide 3 for f24). 31.12 greeting (f29-new-year): no link and no call to action; \"off\" until the owner gives the line «когда отвечаем в праздники» (plan 3.6): put it in place of the bracket in \"text\" and remove \"off\". The card needs a chichilaki picture; render.mjs has no such visual, the designer adds it (own drawing or a picture with a free licence and a source). If there is no chichilaki on the card, remove the sentence «На открытке чичилаки…» from the text.",
  "langs": [
   "ru"
  ],
@@ -698,6 +698,139 @@
     }
    ],
    "text": "Уровни новогоднего автоответа. На каком вы в этом году?\n\nШаблоны для третьего уровня на русском, английском и грузинском — в карусели от 23 декабря в ленте профиля.\n\nНа четвёртом уровне чат-бот отвечает клиентам по вашему прайсу и правилам, а в версии с CRM ещё и записывает туда заявки. Как он устроен и сколько стоит: {link}\n\n#мем #автоответ #малыйбизнес #PraxenAI"
+  },
+  {
+   "id": "f27-year-review",
+   "date": "2026-12-28",
+   "time": "11:00",
+   "pillar": "about",
+   "accent": "white",
+   "link": "https://praxenai.ge/ru/blog",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Итоги 2026",
+     "title": "Итоги года *Praxen AI*: честно",
+     "sub": "Что сделали и что не получилось. Только то, что можно проверить",
+     "visual": {
+      "type": "paper",
+      "title": "2026",
+      "items": [
+       "31 статья в блоге",
+       "Страницы о работе и данных",
+       "Соцсети с конца октября",
+       "Посты без перерывов"
+      ],
+      "checked": 3
+     }
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "kicker": "Получилось",
+     "title": "Что сделали за год",
+     "items": [
+      "Блог praxenai.ge: с 8 октября по 16 декабря вышла 31 статья, каждая на русском, грузинском и английском",
+      "Страницы «О нас» и «Безопасность и данные»: как проходит проект и где хранятся данные клиента",
+      "Страница чат-бота: пакеты и их цены",
+      "С конца октября ведём Instagram, Facebook, Threads и Telegram-канал"
+     ]
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "kicker": "Не получилось",
+     "title": "Выходить *без перерывов*",
+     "items": [
+      "В декабре посты в соцсетях не выходили больше недели"
+     ]
+    },
+    {
+     "layout": "cta",
+     "title": "Подписывайтесь *на Praxen AI*",
+     "sub": "Все статьи блога на трёх языках",
+     "button": "praxenai.ge/ru/blog"
+    }
+   ],
+   "text": "Итоги года Praxen AI. Здесь только то, что можно проверить на сайте и в наших соцсетях.\n\nЧто сделали:\n• в блоге praxenai.ge с 8 октября по 16 декабря вышла 31 статья, каждая на русском, грузинском и английском;\n• на сайте появились страницы «О нас» и «Безопасность и данные»: как проходит проект и где хранятся данные клиента;\n• на странице чат-бота собраны пакеты и их цены;\n• с конца октября ведём Instagram, Facebook, Threads и Telegram-канал.\n\nЧто не получилось: выходить без перерывов. В декабре посты в соцсетях не выходили больше недели.\n\nПодробнее об итогах напишем сегодня в 18:00 в Telegram-канале Praxen AI.\n\nВсе статьи блога: {link}\n\nПодписывайтесь на Praxen AI: рассказываем, как мы работаем.\n\n#итогигода #PraxenAI #ИИдлябизнеса #внедрениеИИ"
+  },
+  {
+   "id": "f28-january-checklist",
+   "date": "2026-12-30",
+   "time": "11:00",
+   "pillar": "tips",
+   "accent": "white",
+   "link": "https://praxenai.ge/ru/blog/ai-business-automation",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Сохраните на январь",
+     "title": "Чек-лист на январь: *одно дело в неделю*",
+     "sub": "Четыре недели, четыре дела. Начать можно 4 января",
+     "visual": {
+      "type": "paper",
+      "title": "Январь 2027",
+      "items": [
+       "Выгрузить декабрьские чаты",
+       "Собрать 20 частых вопросов",
+       "Обновить прайс на 2027",
+       "Выбрать один процесс"
+      ],
+      "checked": 0
+     }
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "kicker": "Недели 1–2",
+     "title": "Чаты и частые вопросы",
+     "items": [
+      "Выгрузите декабрьские чаты с клиентами из WhatsApp и Telegram",
+      "Выберите из них 20 вопросов, которые задают чаще всего, и запишите ответ на каждый"
+     ]
+    },
+    {
+     "layout": "list",
+     "bg": "white",
+     "start": 3,
+     "kicker": "Недели 3–4",
+     "title": "Прайс и первый процесс",
+     "items": [
+      "Обновите прайс на 2027 и держите его в одном месте для всех, кто отвечает клиентам",
+      "Выберите один процесс для ИИ по таблице из трёх вопросов. Она в карусели от 21 декабря"
+     ]
+    },
+    {
+     "layout": "cta",
+     "title": "Подписывайтесь *на Praxen AI*",
+     "sub": "Как разделить выбранный процесс между ИИ и правилами CRM",
+     "button": "praxenai.ge/ru/blog/ai-business-automation"
+    }
+   ],
+   "text": "Чек-лист на январь: одно дело в неделю. Сохраните, чтобы открыть 4 января.\n\n1. Выгрузите декабрьские чаты с клиентами из WhatsApp и Telegram. По ним можно посчитать, сколько заявок ждали ответа дольше часа. Как сделать это за 15 минут, мы писали в Telegram-канале 19 ноября.\n2. Выберите из этих чатов 20 вопросов, которые клиенты задают чаще всего, и запишите ответ на каждый. Формат записи из шести строк есть в посте от 10 ноября в том же канале.\n3. Обновите прайс на 2027 год. Держите его в одном месте, откуда цены берут все, кто отвечает клиентам.\n4. Выберите один процесс, который в 2027 отдадите ИИ. Таблица из трёх вопросов есть в карусели от 21 декабря в ленте профиля.\n\nЕсли будете разбирать чаты в ChatGPT или Claude, сначала прочитайте три правила из поста от 29 ноября в Telegram-канале.\n\nКак разделить выбранный процесс между ИИ и правилами CRM: {link}\n\nПодписывайтесь на Praxen AI: пишем, как ИИ работает в продажах и обслуживании.\n\n#планнаянварь #малыйбизнес #ИИдлябизнеса #PraxenAI"
+  },
+  {
+   "id": "f29-new-year",
+   "date": "2026-12-31",
+   "time": "11:00",
+   "off": "Ждёт строку владельца «когда отвечаем в праздники» (план 3.6, 31.12): вписать её вместо скобки в text и убрать off",
+   "pillar": "about",
+   "accent": "white",
+   "photo": "chichilaki-f29.jpg",
+   "design": "Чичилаки — свой рисунок (content/social/photos/chichilaki-f29.svg, растр chichilaki-f29.jpg 1080×1350), идёт фоном через \"photo\". Пустой visual bubbles — только отступ 520 px: поднимает текст наверх, рисунок в рамке внизу (y 652–1214). Без него текст ляжет на рисунок; при смене текста открыть ru-1.jpg и проверить.",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "31 декабря",
+     "title": "С наступающим *Новым годом!*",
+     "sub": "Спокойных праздников вам, вашим командам и клиентам",
+     "visual": {
+      "type": "bubbles",
+      "items": []
+     }
+    }
+   ],
+   "text": "С наступающим Новым годом!\n\nСпасибо, что читали Praxen AI в 2026 году. Желаем вам спокойных праздников, а в 2027 году больше времени на клиентов и меньше рутины.\n\nНа открытке чичилаки, новогоднее деревце из ореховой стружки. В Грузии его ставят к Новому году и Рождеству.\n\n[КОГДА ОТВЕЧАЕМ В ПРАЗДНИКИ: одна строка с датами и временем от владельца]\n\n#сНовымгодом #PraxenAI"
   }
  ]
 }

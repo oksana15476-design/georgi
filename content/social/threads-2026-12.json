@@ -1,5 +1,5 @@
 {
- "about": "Threads posts of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): 11:00 and 17:00 Tbilisi (weekends 12:00 and 17:00). Text-only, rules of docs/THREADS-PLAYBOOK.md: own opinion first, the question at the end; links in 2 posts of the month (4.12, 19.12). Cases go here as a short text version. Captions: content/social/out/threads-2026-12/<id>/captions.md, section threads, parts split by ---. 11–13.12: the workshop countdown is kept, so by the plan (section 3.3) our posts of 11 and 12.12 and one of 13.12 are \"off\" (written, ready to switch on if the countdown is dropped). 7.12 11:00 «Пара слов о себе» [Ф] is not written: no owner facts. Week 14–20 December: t59–t72; the link post of the week is t70 (19.12). If the owner turns on the post-workshop block (plan, section 3.5), t59 and t60 (14.12) get \"off\". Week 21–27 December: t73–t86, no link posts. t85 (27.12) is the meme with a picture: its ru-1.jpg is a copy of content/social/out/feed-2026-12/f26-autoreply-levels/ru-1.jpg (render.mjs is not run on this batch: it has no theme and would overwrite the hand-written captions); copy it again if f26 is re-rendered.",
+ "about": "Threads posts of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6): 11:00 and 17:00 Tbilisi (weekends 12:00 and 17:00). Text-only, rules of docs/THREADS-PLAYBOOK.md: own opinion first, the question at the end; links in 2 posts of the month (4.12, 19.12). Cases go here as a short text version. Captions: content/social/out/threads-2026-12/<id>/captions.md, section threads, parts split by ---. 11–13.12: the workshop countdown is kept, so by the plan (section 3.3) our posts of 11 and 12.12 and one of 13.12 are \"off\" (written, ready to switch on if the countdown is dropped). 7.12 11:00 «Пара слов о себе» [Ф] is not written: no owner facts. Week 14–20 December: t59–t72; the link post of the week is t70 (19.12). If the owner turns on the post-workshop block (plan, section 3.5), t59 and t60 (14.12) get \"off\". Week 21–27 December: t73–t86, no link posts. t85 (27.12) is the meme with a picture: its ru-1.jpg is a copy of content/social/out/feed-2026-12/f26-autoreply-levels/ru-1.jpg (render.mjs is not run on this batch: it has no theme and would overwrite the hand-written captions); copy it again if f26 is re-rendered. Week 28–31 December: t87–t94, no link posts. t87 [Ф] uses the public facts of f27 (feed-2026-12 about), no analytics; the only miss is the December break, without the cause (chief editor, 16.12). t93: mekvle checked against Georgian Wikipedia «მეკვლეობა» (revision of 10 February 2026): the first New Year visitor who blesses the family for a good year («ფეხბედნიერი»).",
  "posts": [
   {
    "id": "t35-december-rush",
@@ -330,6 +330,54 @@
   {
    "id": "t86-ask-ai-2027",
    "date": "2026-12-27",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t87-year-review",
+   "date": "2026-12-28",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t88-year-one-number",
+   "date": "2026-12-28",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t89-prompt-january-plan",
+   "date": "2026-12-29",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t90-quiet-days",
+   "date": "2026-12-29",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t91-january-checklist",
+   "date": "2026-12-30",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t92-not-in-2027",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "slides": []
+  },
+  {
+   "id": "t93-new-year",
+   "date": "2026-12-31",
+   "time": "11:00",
+   "slides": []
+  },
+  {
+   "id": "t94-last-post",
+   "date": "2026-12-31",
    "time": "17:00",
    "slides": []
   }
