@@ -1,6 +1,6 @@
 {
  "campaign": "organic_{month}",
- "about": "Backgrounds for stories with stickers of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6, marked [В]): polls, quizzes, link stickers, «Новый пост» with a sticker. Stickers are added by hand in the Instagram app (not available in the API). Not in the publisher. Week 21–27 December: i29 (21.12), i30 (22.12, chichilaki checked against Wikipedia «Chichilaki» and RFE/RL, 9 December 2026), i31 (23.12), i32 (26.12).",
+ "about": "Backgrounds for stories with stickers of the plan to 31 December (docs/SMM-PLAN-2026-12.md, sections 3.2–3.6, marked [В]): polls, quizzes, link stickers, «Новый пост» with a sticker. Stickers are added by hand in the Instagram app (not available in the API). Not in the publisher. Week 21–27 December: i29 (21.12), i30 (22.12, chichilaki checked against Wikipedia «Chichilaki» and RFE/RL, 9 December 2026), i31 (23.12), i32 (26.12). Week 28–31 December: i33 (28.12, slider over the repost of f27-year-review), i34 (31.12, the greeting with the «Добавить своё» sticker).",
  "langs": [
   "ru"
  ],
@@ -213,6 +213,38 @@
      "kicker": "Вопрос",
      "title": "Самый странный *вопрос клиента* за год?",
      "sub": "Без имён и деталей, по которым можно узнать человека. Напишите ↓"
+    }
+   ]
+  },
+  {
+   "id": "i33-12-28",
+   "date": "2026-12-28",
+   "time": "13:00",
+   "accent": "white",
+   "sticker": "Шкала (эмодзи-слайдер): «Насколько полезными были наши посты в 2026?» Можно поверх репоста карусели f27-year-review",
+   "text": "",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "Новый пост · итоги года",
+     "title": "Итоги года *Praxen AI*",
+     "sub": "Что сделали и что не получилось, в ленте профиля. Оцените наши посты ↓"
+    }
+   ]
+  },
+  {
+   "id": "i34-12-31",
+   "date": "2026-12-31",
+   "time": "15:00",
+   "accent": "white",
+   "sticker": "Стикер «Добавить своё» (Add Yours): «Что пожелаете своей команде?»",
+   "text": "",
+   "slides": [
+    {
+     "layout": "cover",
+     "kicker": "С наступающим Новым годом",
+     "title": "Что пожелаете *своей команде* в 2027?",
+     "sub": "Добавьте своё ↓"
     }
    ]
   }
