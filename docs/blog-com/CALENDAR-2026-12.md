@@ -2210,3 +2210,15 @@ Grep `lib/intl-blog.ts` 13.12: JAX, Intuit AI и Sage Copilot подробно �
 5. `blog-check.ts` без FIX: повторы с `ai-contract-review` (пункт о продлении, «notice deadline», «calendar»), `document-automation` («Term and notice period», «signed copy»), PO («contract price»); со страницей скрипт не сверяет — главред вручную по списку в [MEDIUM] о странице; антитезы в FAQ 1.
 6. Ловушки рендера (`components/article-blocks.tsx`): H2 без «How»/«Step»/«start»/«launch»/«the N »; в таблицах разделов 3 и 5 нет £ $ € и «цифра + p» (проверить ячейки «30 days to 6 months», «1 to 3 months»), в заголовках нет «price», «cost», «standard», «launch», «time»; обе таблицы из 3 и 4 колонок, шкалой не станут; жирные вводные списков разделов 2 и 6 ≤ 60 знаков, без точек и не на цифру; первые ячейки таблиц и пункты списков не повторяются (ключи `key={r[0]}`, `key={t}`).
 7. Порядок дальше: чт 17.12 — UPDATE `gdpr-and-ai` (строка «ср 16.12», ⚖ сверка с владельцем), затем по сдвигу 01.12. В тот же день, что и эта статья, — пятая ссылка в `links` `ai-contract-review`. IndexNow: `/blog/ai-contract-management`, `/blog/ai-contract-review`.
+
+### Итог 16.12 (SEO-редактор, 16.12.2026)
+
+- **Вышла** `/blog/ai-contract-management` по этому брифу (commit d3cdf2c).
+- **Входящая поставлена:** пятая ссылка в `links` статьи `ai-contract-review` — `ai-contract-management` (п. 7 «Рисков» брифа).
+- **Правки главреда по фактам:**
+  1. Правило SharePoint «a date approaches»: в какой момент приходит письмо, не утверждаем; решение за 60 дней — правило компании.
+  2. Получатель письма — «a column that holds people».
+  3. Microsoft Lists убраны.
+  4. Оговорка о типах колонок и лицензии автозаполнения.
+  5. Раздел 3, строка 2: calendar months и 90 days дают разные даты (2 марта 2027).
+- **Дальше:** чт 17.12 — UPDATE `gdpr-and-ai` (сдвиг на день сохраняется). Обратные ссылки из `document-automation` и `purchase-order-automation` — PROMO 28.12.
