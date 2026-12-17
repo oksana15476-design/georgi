@@ -2222,3 +2222,191 @@ Grep `lib/intl-blog.ts` 13.12: JAX, Intuit AI и Sage Copilot подробно �
   4. Оговорка о типах колонок и лицензии автозаполнения.
   5. Раздел 3, строка 2: calendar months и 90 days дают разные даты (2 марта 2027).
 - **Дальше:** чт 17.12 — UPDATE `gdpr-and-ai` (сдвиг на день сохраняется). Обратные ссылки из `document-automation` и `purchase-order-automation` — PROMO 28.12.
+
+## Бриф 17.12 UPDATE gdpr-and-ai (SEO-редактор, 17.12.2026)
+
+Строка «ср 16.12 UPDATE ⚖ `/blog/gdpr-and-ai`» (строка 39 таблицы), после сдвига 01.12 выход **чт 17.12.2026**. Порядок сверен с `lib/intl-blog.ts` 17.12: первая в `posts` — `ai-contract-management` (`date:'2026-12-16'`). У `gdpr-and-ai` (строка 396, `date:'2026-11-10'`) нет `updated`, в `answer` цена обучения, блока «Sources» нет, последний раздел — карточки цен Praxen (`training`, `pilot`), блоки ~1 680 слов (лимит 1 300). **Вердикт: go, UPDATE.** Адрес, title (52), H1 и description (154) не меняем: данных Search Console нет с 16.11 (правило 2). Своё у статьи после правки: девять проверок до того, как сотрудники вставляют персональные данные в ИИ-инструмент, DPIA с таблицей рисков, законное основание и новый раздел о том, что изменил Data (Use and Access) Act 2025 и с какой даты, — все даты по legislation.gov.uk.
+
+**Правовые утверждения — минимальные и проверяемые.** Все факты о законе собраны в одном разделе (7, шкала «When») и в FAQ 3. Каждое утверждение — из цитаты ниже, открытой 17.12.2026 (около 06:00–06:30 UTC). Чего нет в цитатах, в статью не пишем. По CLAUDE.md, п. 7 (решение 9 ноября) публикуем сами; противоречие с заметкой строки календаря и риском 3 («сверить с владельцем») — см. «Риски», п. 1.
+
+**Запросы и спрос** (`docs/seo-data/uk-ideas-2026-11-02.csv`: DataForSEO, Google Ads UK, среднее за 12 месяцев, замер 02.11.2026; одинаковые цифры — одна группа, не суммируем):
+- главный, не меняется: **gdpr ai** 210 (= «ai gdpr», «gdpr and ai», одна группа) — начало title (уже), первое предложение `answer` («UK GDPR … AI tool»);
+- **ico guidance on ai and data protection** 70 — FAQ 3 (новый вопрос) и вводная источника 3 «ICO guidance on AI and data protection»;
+- «ai and data protection» 40, «ai data protection» 30, «data protection and artificial intelligence» 30 — по смыслу в разделах 1 и 4, без отдельных H2;
+- «data use and access act» в замере нет — цифр не пишем; H2 раздела 7 содержит название закона по смыслу строки календаря;
+- «chatgpt data protection» 20 — у `chatgpt-for-business` (бриф 06.12), здесь не берём.
+- Цифр спроса в тексте нет.
+
+**Выдача** (WebSearch 17.12.2026; инструмент даёт в основном США и ЕС, точный топ UK — DataForSEO SERP, платный, не запускали): «gdpr ai» — EU-гайды (CNIL, TechTarget, WilmerHale, usercentrics, cloudsek), про AI Act и EU GDPR; «GDPR and AI UK businesses checks staff AI tools» — ICO (мониторинг работников), APSCo, Crunch, Kennedys, ITPro, Worknest, HR Magazine — гайды для работодателей. **Пробел, который берём:** в сниппетах UK-гайдов ещё «UK GDPR establishes a general prohibition on decision-making based solely on automated processing» — с 5 февраля 2026 это уже не так (источник 1, ст. 22A–22D). Своих дат вступления в силу с первоисточником у гайдов в выдаче нет. seo-cluster не пересчитывали: «gdpr ai» ↔ `chatgpt-for-business` — 0 из 10 (бриф 06.12), title не меняем.
+
+**Вопрос читателя:** «Сотрудники уже вставляют письма клиентов в ChatGPT или Copilot. Что проверить по UK GDPR, нужна ли DPIA и что изменилось в законе в 2026 году?» MOFU; владелец, операционный директор или ответственный за защиту данных британской компании.
+
+**Коммерческая страница:** `/security` (title «Security and UK GDPR: how Praxen AI handles your data», `lib/intl.ts`, строка 423; карточки — `components/intl/blocks.tsx`, строка 737). Статья — обязанности компании-контролёра, страница — как Praxen работает обработчиком. Не копируем со страницы: «Your data, your rules.», «We use enterprise APIs. Your data never trains public models.», «We act as your processor under a data processing agreement signed before work starts.», «UK or EU hosting wherever the provider allows», «Role-based access, least privilege by default», «Every AI action is logged…», таблицу Subprocessors, FAQ «Do you sign a DPA?».
+
+### Правовые факты: первоисточники и цитаты (открыты 17.12.2026)
+
+**A. Что вступило в силу и когда (legislation.gov.uk).**
+1. SI 2026/82, The Data (Use and Access) Act 2025 (Commencement No. 6 and Transitional and Saving Provisions) Regulations 2026, made 29 January 2026, `https://www.legislation.gov.uk/uksi/2026/82/made`:
+   - reg. 2: «The following provisions of the 2025 Act, so far as not already in force, come into force on 5th February 2026— … (c) section 70 (lawfulness of processing); … (j) section 80 (automated decision-making); … (z6) Schedule 4 (lawfulness of processing: recognised legitimate interests); … (z8) Schedule 6 (automated decision-making: minor and consequential amendments)»;
+   - reg. 3: «The following provisions of the 2025 Act, so far as not already in force, come into force on 19th June 2026— (a) section 103 (complaints by data subjects); (b) Schedule 10 (complaints: minor and consequential amendments).»;
+   - reg. 5: «The amendments made by section 80 of, and Schedule 6 to, the 2025 Act do not apply in relation to any decision taken before 5th February 2026 to which Article 22(3) of the UK GDPR … applied.»;
+   - reg. 7: «The duties in section 164A(3) and (4) of the 2018 Act … apply only in relation to a complaint that is received by the controller on or after the 19th June 2026.»
+2. Act, s. 142(2) (`https://www.legislation.gov.uk/ukpga/2025/18/section/142`): «The following provisions come into force on the day on which this Act is passed— … (b) section 78 (searches in response to data subjects’ requests)». Act passed (Royal Assent) 19 June 2025 — ICO hub (п. C3).
+3. UK GDPR Article 15(1A) (`https://www.legislation.gov.uk/eur/2016/679/article/15`): «Under paragraph 1, the data subject is only entitled to such confirmation, personal data and other information as the controller is able to provide based on a reasonable and proportionate search for the personal data and other information described in that paragraph.» Сноска: «Art. 15(1A) inserted (retrospective to 1.1.2024) by Data (Use and Access) Act 2025 … ss. 78(1)(a)(5), 142(2)(b)».
+
+**B. Что говорит закон (legislation.gov.uk, UK GDPR и DPA 2018 в редакции на 17.12.2026; «no known outstanding effects»).**
+1. Article 22A(1) (`…/eur/2016/679/article/22A`): «(a) a decision is based solely on automated processing if there is no meaningful human involvement in the taking of the decision, and (b) a decision is a significant decision, in relation to a data subject, if— (i) it produces a legal effect for the data subject, or (ii) it has a similarly significant effect for the data subject.» Сноска: «substituted for Art. 22 (19.6.2025 for specified purposes, 5.2.2026 in so far as not already in force)».
+2. Article 22B(4) (`…/article/22B`): «A significant decision may not be taken based solely on automated processing if the processing … is carried out entirely or partly in reliance on Article 6(1)(ea).» Article 22B(1)–(3): решение на данных Art. 9(1) — только при explicit consent или договоре / требовании закона вместе с Art. 9(2)(g).
+3. Article 22C(2) (`…/article/22C`): «The safeguards must consist of or include measures which— (a) provide the data subject with information about decisions …; (b) enable the data subject to make representations about such decisions; (c) enable the data subject to obtain human intervention …; (d) enable the data subject to contest such decisions.»
+4. Article 6(1)(ea) (`…/article/6`): «processing is necessary for the purposes of a recognised legitimate interest»; 6(5): «…only if it meets a condition in Annex 1». Annex 1 (`…/annex/1`), «inserted (5.2.2026)»: 1 «Disclosure for purposes of processing described in Article 6(1)(e)», 2 «National security, public security and defence», 3 «Emergencies», 5 «Crime», 6 «Safeguarding vulnerable individuals».
+5. DPA 2018 s. 164A, вставлена s. 103 (`https://www.legislation.gov.uk/ukpga/2025/18/section/103`): «(2) A controller must facilitate the making of complaints under this section by taking steps such as providing a complaint form which can be completed electronically and by other means. (3) … must acknowledge receipt of the complaint within the period of 30 days beginning when the complaint is received. (4) … must without undue delay— (a) take appropriate steps to respond to the complaint, and (b) inform the complainant of the outcome of the complaint.» Сноска: «S. 103 in force at 19.6.2026 in so far as not already in force by S.I. 2026/82, reg. 3(a) (with reg. 7)».
+
+**C. ICO (ico.org.uk).**
+1. «The Data Use and Access Act 2025 (DUAA) - what does it mean for organisations?» (`https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations/`), «Latest updates - 19 June 2026»:
+   - «19 June 2026 - We have updated this guidance to reflect that all data protection provisions in the Data (Use and Access) Act 2025 are now in force.»
+   - ADM: «it opens up the full range of reasons, or ‘lawful bases’, that you can rely on when you use people’s personal information to make significant automated decisions about them. So long as you continue to apply appropriate safeguards. … This doesn’t apply to special category data which is more protected.»
+   - RLI: «when you use personal information for certain ‘recognised legitimate interests’, it removes the need for you to balance the impact on the people whose personal information you use, against the benefits arising from that use. For example, when protecting public security.»
+   - SAR: «it makes it clear that you only have to make reasonable and proportionate searches when someone asks for access to their personal information.»
+   - Жалобы: «the DUAA requires you to take steps to help people who want to make complaints about how you use their personal information, such as providing an electronic complaints form. You also have to acknowledge complaints within 30 days and respond to them ‘without undue delay’.»
+   - Cookies («it allows you to set some types of cookies without having to get consent…») — **не берём**: к ИИ-инструментам сотрудников не относится. Research, charities soft opt-in, children’s services, disclosures to the police, compatibility — **не берём**.
+2. «Guidance on AI and data protection», глава «What are the accountability and governance implications of AI?» (`https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/`):
+   - плашка: «Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change.» Главная страница гайда: «This guidance was updated on 15 March 2023.»
+   - «In the vast majority of cases, the use of AI will involve a type of processing likely to result in a high risk to individuals’ rights and freedoms, and will therefore trigger the legal requirement for you to undertake a DPIA. You will need to make this assessment on a case by case basis. In those cases where you assess that a particular use of AI does not involve high risk processing, you still need to document how you have made this assessment.»
+   - «If the result of an assessment indicates residual high risk to individuals that you cannot sufficiently reduce, you must consult with the ICO prior to starting the processing.»
+3. Хаб DUAA (`https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/`), для фактчека: «The Data (Use and Access) Act 2025 got Royal Assent on 19 June 2025. All the provisions affecting data protection law and the Privacy and Electronic Regulations Communications are now in force.» (опечатка на странице, дословно не цитировать).
+4. Для фактчека, в «Sources» не ставим: ICO «Legitimate interests» (обновлено 23 March 2026) — «There are three elements to the legitimate interests basis. For this three-part test, you must: identify a legitimate interest; show that the use of personal information is necessary to achieve it; and balance it against the interests, rights and freedoms…»; «Recognised legitimate interest only applies if you want to use personal information for specific purposes.»; «We refer to this as a 'legitimate interests assessment' (LIA).» ICO «A brief guide to international transfers» (обновлено 15 January 2026) — «Every restricted transfer must be covered by one of the following transfer mechanisms: UK adequacy regulations; appropriate safeguards; or an exception»; safeguards «for example: the International data transfer agreement (IDTA); the International data transfer addendum (the Addendum); or UK binding corporate rules (BCRs)». UK GDPR Article 35(7) (содержание DPIA) и Article 37(1) (когда обязателен DPO) — текст на legislation.gov.uk совпадает с тем, что в статье.
+
+**Не нашёл / не берём в статью:**
+- отдельной даты вступления в силу для «reasonable and proportionate search» на ICO нет; на legislation.gov.uk — «in force at Royal Assent» и «retrospective to 1.1.2024». В статье даты для этого правила **не пишем**, только норму со ссылкой на Article 15(1A).
+- финального гайда ICO по автоматизированным решениям на страницах, открытых 17.12, нет («We’ve consulted on draft guidance about automated decision-making») — о нём не пишем.
+- 30.09.2026 должность Information Commissioner упразднена, функции перешли к Information Commission (SI 2026/1015, reg. 2(b)–(c)). Регулятор продолжает называть себя ICO, сайт ico.org.uk. В статье **пишем «the ICO»**, не «the Information Commissioner»; о реформе не пишем (не про ИИ).
+- UK-US data bridge 17.12 не проверяли — из статьи убираем.
+
+### Каннибализация и что устарело (seo, аудит 17.12)
+
+Grep `lib/intl-blog.ts` 17.12. Входящие на статью: `hr-workflow-automation` (строка 220), `ai-email-assistant` (379), `ai-for-construction` (395), `copilot-training-for-staff` (428), `chatgpt-for-business` (445), `ai-for-recruitment-agencies` (570), `lib/related-articles.ts` (`departments/hr`, `industries/clinics`, `industries/law-firms`, `industries/recruitment`). В `lib/ge-blog.ts` UK GDPR и DUAA — 0.
+
+- [HIGH] Location: FAQ 3 «Does the Data (Use and Access) Act 2025 change these checks?», «Since 5 February 2026 it has … limited subject access searches to what is reasonable and proportionate». Issue: **неверная дата.** s. 78 вступила в силу в день принятия закона (s. 142(2)(b)), а Article 15(1A) — «retrospective to 1.1.2024» (п. A2–A3). 5 февраля 2026 — дата для ст. 22A–22D и recognised legitimate interests (п. A1). Fix: факты закона переходят в раздел 7 (шкала), правило о поиске — без даты, со ссылкой на Article 15(1A); FAQ 3 — новый вопрос (см. «FAQ»).
+- [HIGH] Location: `answer` («Praxen drafts a usage policy from these decisions and trains up to 12 people on it in a half-day session for '+training+', excluding VAT.»). Issue: цена в кратком ответе (решение 11.11). Fix: новый `answer` без цены (см. «Мета»).
+- [HIGH] Location: раздел 7 «If Praxen trains your team or builds the tool» (таблица Option / What you get / Timeline / Price → карточки цен; `training`, `pilot`). Issue: каркас «Building it with Praxen» с карточками цен; читатель «gdpr ai» пришёл не за ценой; «up to 12 people… follow-up Q&A two weeks later» — текст страницы `/training`. Fix: раздел снять целиком. Цены Praxen в статье нет. Роль Praxen как обработчика — одна фраза в `after` раздела 7 и CTA на `/security`.
+- [HIGH] Location: блока «Sources» нет, `updated` не стоит. Fix: «Sources» последним блоком (3 строки), `updated:'2026-12-17'`.
+- [HIGH] Location: H2 раздела 6 «After launch: accuracy, access requests and retention». Issue: ловушка рендера: в заголовке есть «launch» (`stepHeading` в `components/article-blocks.tsx`, строка 9), список показывается нумерованными шагами, хотя пункты не идут по порядку. Fix: H2 «After go-live: accuracy, access requests and retention» (54; нет How/Step/launch/start).
+- [MEDIUM] Location: раздел 5, последний абзац («Where a significant decision about a person, such as a shortlist or a credit limit, rests on AI output with no meaningful human involvement, Articles 22A to 22D of UK GDPR apply (in force since 5 February 2026).»). Issue: формулировка близка к `ai-for-recruitment-agencies` («Since 5 February 2026, Articles 22A–22D of UK GDPR have set the rules for significant decisions taken by automated processing alone, with no meaningful human involvement.»); пример со шорт-листом — тезис той статьи. Fix: абзац снять; правило — в строке «5 February 2026» раздела 7, своими словами, со ссылкой по названию «our guide to AI recruitment software» для примера с кандидатами. Перечень четырёх мер Article 22C не пересказываем (он у рекрутинга).
+- [MEDIUM] Location: раздел 6, пункт «Complaints. Since 19 June 2026, controllers must make it easy to complain…». Issue: в законе «facilitate the making of complaints by taking steps such as providing a complaint form which can be completed electronically and by other means»; «make it easy» — пересказ; не сказано, что обязанности действуют для жалоб, полученных с 19.06.2026 (reg. 7). Fix: пункт снять, факт — в строке «19 June 2026» раздела 7 по п. B5 и A1 (reg. 7).
+- [MEDIUM] Location: раздел 3, таблица «Vendor and business offering / What the vendor states about model training / Where the terms are». Issue: строка OpenAI — тезис `chatgpt-for-business` (раздел «Data settings: training, retention and UK storage», граница из брифа 06.12: факты OpenAI о хранении и обучении — там, обязанности по закону — здесь); строка Microsoft — FAQ `copilot-training-for-staff` («Does Microsoft use our prompts to train its models?»); строку Google 17.12 не проверяли. Fix: таблицу снять; одна фраза: условия об обучении и хранении читать для того плана, который покупаете, для ChatGPT — «our guide to ChatGPT for business» (по названию, ссылка в `links`).
+- [MEDIUM] Location: раздел 3, абзац 2 (Gemini apps, «human reviewers read some conversations»). Issue: факт вендора, 17.12 не проверяли, в «Sources» его не будет. Fix: снять. Мысль «у бесплатных версий свои условия» — одной фразой без вендора.
+- [MEDIUM] Location: раздел 3, абзац 4 («UK-US data bridge (for vendors certified to the UK Extension to the Data Privacy Framework), the International Data Transfer Agreement or the UK Addendum…»). Issue: data bridge 17.12 не проверяли. Fix: механизмы — по ICO brief guide (C4): «UK adequacy regulations or a safeguard such as the IDTA or the Addendum»; data bridge не называем.
+- [MEDIUM] Location: «usage policy» в `answer`, разделе 1 (абзац 3), разделе 4 (строка таблицы «The policy names Copilot Chat…»), разделе 5 (абзац 2), разделе 6 («write the rule into the usage policy»), разделе 7. Issue: шесть упоминаний; строка календаря — одной фразой в разделе 7; владелец темы с 30.12 — `ai-policy-template`. Fix: везде кроме раздела 7 убрать (формулировки — в «Структуре»); в разделе 7 одна фраза со ссылкой по названию на `ai-training-for-teams`. Ссылку на `ai-policy-template` **не ставим** (статьи ещё нет; ставим 30.12–31.12 по строке PROMO).
+- [MEDIUM] Location: раздел 4, абзац 1 («The ICO’s guidance on AI and data protection says that, in the vast majority of cases, AI use that involves personal data is likely to result in a high risk and so needs a DPIA.»). Issue: пересказ; ICO говорит «will involve a type of processing likely to result in a high risk… and will therefore trigger the legal requirement… DPIA» и требует записать, почему DPIA не нужна. Плашки «under review» в статье нет. Fix: по цитате C2, плюс одна фраза «the ICO says this guidance is under review after the Data (Use and Access) Act».
+- [MEDIUM] Location: FAQ 1 «Is ChatGPT GDPR compliant?» («keeps your content out of model training by default»). Issue: факт OpenAI — тезис `chatgpt-for-business`. Fix: ответ без фактов OpenAI о хранении и обучении; что даёт план — «our guide to ChatGPT for business».
+- [MEDIUM] Location: FAQ 2, «UK GDPR sets no specific rule for labelling an individual reply…». Issue: утверждение об отсутствии нормы; первоисточником его не подтвердить. Fix: начать с того, что закон требует (privacy notice о целях и получателях), без «sets no specific rule».
+- [MEDIUM] Location: блоки ~1 680 слов. Fix: 1 150–1 300 (см. «Структура»).
+
+### Тезисы, которые не пересказываем (одна фраза или название статьи)
+
+- тарифы, хранение, обучение, UK storage и DPA OpenAI → `chatgpt-for-business` (по названию в разделе 3 и FAQ 1, в `links`);
+- проверка надстройки, которая читает почтовый ящик → `ai-email-assistant` (по названию в разделе 3, в `links`; та статья уже отдаёт сюда DPA и DPIA);
+- обучение моделей Microsoft на запросах, проверка прав доступа к Copilot → `copilot-training-for-staff` (не пишем);
+- автоматическое решение по кандидату, меры Article 22C на шорт-листе, Equality Act → `ai-for-recruitment-agencies` (по названию в разделе 7, в `links`);
+- срок хранения кадровых записей, гайд ICO по employment records → `hr-workflow-automation` (не пишем);
+- что звонящий слышит в начале звонка, right to be informed → `ai-voice-agents` (не пишем);
+- что не вставлять в промпт службы поддержки → `chatgpt-for-customer-service` (не пишем);
+- база знаний из одобренных документов → `ai-knowledge-base-for-support` (по названию в разделе 6, как сейчас);
+- политика использования ИИ для сотрудников → одна фраза в разделе 7, по названию на `ai-training-for-teams` (с 30.12 — `ai-policy-template`);
+- общие оговорки (токены, данные на аккаунтах клиента, бесплатный аудит) и рефрен «people decide, AI drafts» не пишем.
+
+### Что оставляем без изменений
+
+- `slug`, `date:'2026-11-10'`, `dateLabel`, `cat:'Data protection'`, `minutes:8` (если блоки выйдут меньше 1 200 слов — `minutes:7`), место в `posts` и `blogSlugs` (UPDATE не поднимает статью).
+- `title` «GDPR and AI: what to check before staff use AI tools» (52) и `description` (154): description обещает «vendor terms, a DPIA and lawful basis» — всё остаётся.
+- H2 1–5 без изменений; таблица девяти проверок (раздел 2) — «nine checks» цитируют другие статьи и строка 30.12.
+- FAQ 4 о DPO (Article 37(1) сверен 17.12, текст совпадает).
+- Первое предложение `answer` по смыслу.
+
+### Мета
+
+- `updated:'2026-12-17'`, `date` не трогаем.
+- `excerpt` (145): «Nine checks before staff put personal data into AI tools, an example DPIA risk table and what the Data (Use and Access) Act 2025 changed in 2026.»
+- **Short answer (`answer`)**, 3 предложения, до 85 слов, без цены. Пример (91 слово, сократить): «UK GDPR applies as soon as staff type or paste personal data into an AI tool for work, and your business is the controller of that data whichever tool they use. Before anyone starts, put staff on company accounts where the vendor acts as your processor, name a lawful basis for each use and run a DPIA where the risk is high. The Data (Use and Access) Act 2025 changed two rules that touch AI use: automated decisions about people since 5 February 2026 and complaint handling since 19 June 2026.» (A1.) Не повторяет `answer` `chatgpt-for-business` и `ai-for-recruitment-agencies`.
+
+### Структура (7 разделов + «Sources», блоки 1 150–1 300 слов; сейчас ~1 680)
+
+1. **When UK GDPR applies to an AI tool** (H2 не меняем), ~150. Абзацы 1, 2, 4 оставить. Абзац 3: «…fall outside UK GDPR. Client contracts and unpublished figures can still be confidential under your agreements.» — без «so the usage policy deals with them as well».
+2. **Nine checks and where each answer is recorded** (H2 не меняем), ~245. Таблица остаётся. В последней строке: первая ячейка «After go-live» (вместо «After launch»), вопрос «How long is chat history kept, and do your access request and complaints procedures reach it?». Остальные строки без изменений.
+3. **Company accounts, vendor terms and transfers** (H2 не меняем), ~140, только `p` (таблица вендоров снята):
+   - абзац 1 без изменений (по названию «our guide to ChatGPT for business»);
+   - абзац 2: бесплатные версии идут по своим условиям, без названия вендора;
+   - абзац 3: на бизнес-планах вендор даёт DPA и действует как ваш обработчик; что он говорит об обучении и хранении — в условиях именно вашего плана; для ChatGPT это разбирает «our guide to ChatGPT for business» (одно упоминание названия на раздел: второе слить с абзацем 1). Надстройка, которая читает почтовый ящик, — такой же вендор: что проверить до установки — «our guide to AI email assistants» (по названию);
+   - абзац 4: где вендор обрабатывает данные; для передачи за пределы UK его условия называют механизм: UK adequacy regulations или safeguard, например IDTA или Addendum (C4, фактчек). Без data bridge. «Keep a copy of the terms with your records» — оставить.
+4. **When a DPIA is needed and what it records** (H2 не меняем), ~250. Абзац 1 — по цитате C2 (своими словами, без кавычек длиннее строки): по ICO, в подавляющем большинстве случаев использование ИИ — обработка с вероятным высоким риском, значит, DPIA обязательна; если решили, что риска нет, запишите, как пришли к этому. Плюс фраза: ICO пересматривает этот гайд после Data (Use and Access) Act (C2, плашка). «We therefore recommend…» оставить. Абзац 2 (Article 35, консультация с ICO) — без изменений (C2, Article 35(7)). Пример и таблица рисков — оставить, 4 строки вместо 5: строку «Customer emails stay in chat history with no end date» снять (срок хранения — пункт раздела 6); в строке «An agent uses a personal AI account…» мера: «IT approves Copilot Chat as the only AI tool for support work and blocks other AI sites on work devices» (без «The policy names»).
+5. **Lawful basis and the privacy notice** (H2 не меняем), ~180, только `p`. Абзац 1 (legitimate interests, three-part test, LIA) — без изменений (C4, фактчек). Абзац 2: «Health details and the other special categories of data need a condition under Article 9 as well as a lawful basis, so staff keep them out of prompts until that condition is settled.» Абзац 3 (профилирование) и 4 (privacy notice) — без изменений. Абзац 5 (ст. 22A–22D) — снять, факт переезжает в раздел 7.
+6. **After go-live: accuracy, access requests and retention** (новое H2, 54), ~150. Список, точки с жирной вводной: Accuracy (без изменений); Access requests (без изменений по смыслу; закон о «reasonable and proportionate search» здесь не пишем — он в разделе 7); Retention: «…Where the plan has no such setting, record the period in your retention schedule and check once a month that it is followed.»; Review (без изменений, с базой знаний по названию). Пункт Complaints — снять (в разделе 7).
+7. **What the Data (Use and Access) Act 2025 changed** (новый, 47; последний содержательный раздел), ~200. Форма: `p` (1 фраза) + таблица из **двух колонок с заголовком `When`** → шкала (намеренно; ловушка из «Каркасов» здесь используется по назначению) + `after`. Последний раздел 16.12 — проза + список + `after`, 15.12 — тоже; шкала их не повторяет. Заголовки: `['When','What changed']`. В ячейках нет £ $ € и «число + p». Строки — только по цитатам выше:
+   - `19 June 2025` — закон принят; с этого дня в UK GDPR есть Article 15(1A): по запросу доступа человек получает то, что вы можете найти «reasonable and proportionate search» (A2, A3). Даты 1.1.2024 не пишем.
+   - `5 February 2026` — Articles 22A–22D заменили прежнюю Article 22: значимое решение о человеке, принятое только автоматически, без meaningful human involvement, допустимо при мерах защиты из Article 22C, но не на основании recognised legitimate interests (Article 22B(4)); для данных особых категорий — узкие условия Article 22B (B1–B3, A1 reg. 2(j)). Тот же день — новое основание recognised legitimate interests (Article 6(1)(ea)) для закрытого списка Annex 1: раскрытие данных по запросу для публичной задачи, безопасность и оборона, чрезвычайные ситуации, преступления, защита уязвимых людей; для этого списка не нужен тест баланса (B4, C1). Пример с кандидатами — «our guide to AI recruitment software» (по названию). Меры 22C не перечислять.
+   - `19 June 2026` — обязанность работать с жалобами на обработку данных (DPA 2018 s. 164A): дать способ подать жалобу, например форму, которую можно заполнить электронно; подтвердить получение в течение 30 дней; без неоправданной задержки разобраться и сообщить итог. Для жалоб, полученных с 19 June 2026 (B5, A1 reg. 3, reg. 7). Жалоба на то, как ИИ-инструмент обошёлся с данными человека, идёт тем же путём — одна фраза.
+   - `after` (3 фразы, по порядку): (1) ICO пишет, что все положения закона о защите данных уже действуют (C1, «all data protection provisions… are now in force»); девять проверок выше от этого не меняются. (2) **Usage policy — одной фразой:** ответы на девять проверок становятся правилами письменной политики для сотрудников, что в неё входит — «our article on AI training for teams» (по названию). (3) **CTA по теме:** если инструмент строит подрядчик, его список субобработчиков и место обработки ложатся в contract file из проверок 3 и 5; у Praxen они на странице безопасности (ссылка `/security`). Без цены, без «audit», «contact us», «book a call», без текста страницы («Your data never trains public models», «signed before work starts»).
+8. **Sources** — `{h:'Sources',list:[…]}`, последний блок.
+
+Формы по разделам: проза → таблица → проза → проза + таблица → проза → список → шкала + `after`. Нет карточек цен, нет «Building it with Praxen», нет H2 со словами How/Step/launch/start над списком. Таблица раздела 2 — 3 колонки, первая «Check» (не «When») → таблица и карточки на телефоне; таблица раздела 4 — «Risk / Measure / Owner», без валюты.
+
+### FAQ (4), без цен
+
+1. «Is ChatGPT GDPR compliant?» — вопрос оставить. Ответ: соответствие зависит от того, как компания использует инструмент; бизнес-план закрывает сторону вендора (DPA), законное основание, DPIA и privacy notice — работа контролёра; что даёт каждый план — «our guide to ChatGPT for business». Без «keeps your content out of model training by default».
+2. «Do we have to tell customers that a reply was drafted with AI?» — оставить, ответ начать с privacy notice (цели и получатели, в том числе ИИ-вендор как обработчик); договоры клиентов — как сейчас. Без «UK GDPR sets no specific rule…».
+3. **Новый вместо «Does the Data (Use and Access) Act 2025 change these checks?»** (тот уходит в раздел 7): «Is the ICO guidance on AI and data protection still current?» — ICO держит гайд опубликованным; на странице сказано, что после Data (Use and Access) Act он пересматривается и может измениться, а какие гайды и когда обновят — на странице ICO «Our plans for new and updated guidance» (C2). Что уже изменилось в законе — раздел выше. Под запрос «ico guidance on ai and data protection» (70). Ни слова о содержании будущих правок.
+4. «Do we need a data protection officer to use AI tools?» — без изменений.
+
+### `links` (6, только опубликованные)
+
+1. `['security','How Praxen handles data, access and UK GDPR']` — коммерческая страница и CTA, первой (уже).
+2. `['blog/chatgpt-for-business','ChatGPT for business: plans and data settings']` — оставить.
+3. `['blog/ai-email-assistant','AI email assistant: checks before an add-in reads mail']` (52) — **новая** (карта ссылок строки календаря). Анкор отличается от «AI email assistant: Outlook, Gmail and add-in options» (`copilot-training-for-staff`).
+4. `['blog/ai-for-recruitment-agencies','AI recruitment software: automated decisions and safeguards']` (59) — **новая** (раздел 7). Анкор отличается от «AI recruitment software: what to ask before buying» (`hr-workflow-automation`).
+5. `['blog/ai-knowledge-base-for-support','AI knowledge base for support: what goes in and what stays out']` — оставить.
+6. `['blog/ai-training-for-teams','AI training for teams: programme and usage policy']` — оставить до 30.12; 31.12 по строке PROMO меняем на `ai-policy-template`.
+
+Входящие уже есть (6 статей и 4 страницы через `lib/related-articles.ts`). Новых сегодня не добавляем.
+
+### Первоисточники для «Sources» (открыты 17.12.2026)
+
+Вводные короче 60 знаков, без точек, не кончаются цифрой. Ни одного из этих адресов нет в «Sources» статей .com и .ge (поиск `ico.org.uk`, `legislation.gov.uk` по `lib/intl-blog.ts` и `lib/ge-blog.ts`, 17.12: заняты ICO employment records — `hr-workflow-automation`, ICO 2024 о рекрутинге и `eur/2016/679/article/22A` — `ai-for-recruitment-agencies`, ICO right to be informed — `ai-voice-agents`; их не берём).
+
+1. `Data (Use and Access) Act commencement regulations: https://www.legislation.gov.uk/uksi/2026/82/made (checked 17 December 2026)` (вводная 50). Подтверждает даты 5 February 2026 и 19 June 2026 (цитаты A1).
+2. `ICO, what the Data (Use and Access) Act means: https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations/ (checked 17 December 2026)` (вводная 45). Подтверждает «all data protection provisions… are now in force», RLI без теста баланса, жалобы (цитаты C1). Адрес ~150 знаков — см. «Риски», п. 3.
+3. `ICO guidance on AI and data protection: https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/what-are-the-accountability-and-governance-implications-of-ai/ (checked 17 December 2026)` (вводная 38, совпадает с запросом). Подтверждает DPIA «in the vast majority of cases», запись решения без DPIA, консультацию с ICO, плашку «under review» (цитаты C2).
+
+**Для фактчека, в «Sources» не ставим:** s. 142 и s. 103 Act; UK GDPR Articles 6, 15, 22A–22D, 35, 37, Annex 1 (legislation.gov.uk); хаб ICO DUAA; ICO «Legitimate interests» (23.03.2026); ICO «A brief guide to international transfers» (15.01.2026); ICO «How to deal with data protection complaints» (08.05.2026: «acknowledge receipt of complaints within 30 days of receiving them»). Обзоры юрфирм и блоги из выдачи источниками не считаются.
+
+### Каркасы, которых избегаем (17.12)
+
+- нет «Building it with Praxen», карточек цен и цены Praxen вообще;
+- нет H2 со словами How/Step/launch/start над списком; шкала «When» — только в разделе 7;
+- нет перечня мер Article 22C и примера с шорт-листом (у рекрутинга), фактов OpenAI и Microsoft об обучении (у `chatgpt-for-business` и `copilot-training-for-staff`);
+- нет «usage policy» вне раздела 7; нет ссылки на `ai-policy-template`;
+- нет cookies, Information Commission, research и charities из DUAA — не по теме;
+- Грузия не упоминается; «for businesses».
+
+### Риски
+
+1. **Сверка с владельцем.** Строка календаря («формулировки сверить с владельцем до выпуска») и риск 3 требуют сверки ⚖, а CLAUDE.md, п. 7 (решение 9 ноября) — публиковать без «да»; в `docs/BLOG-EDITORIAL.md` в строке владельца ещё стоит «законы и юридические тексты сверяем с ним». Бриф сделан так, чтобы каждое правовое утверждение было дословно в цитатах A–C. Решение «выпускать без сверки» — за координатором; владельцу в итоге — список правовых фраз раздела 7 с адресами.
+2. Страницы ICO меняются без предупреждения (гайд по ИИ «under review», ADM-гайд в консультации). Копирайтер и главред открывают источники 1–3 и C4 в день выпуска; если формулировка изменилась — пишем по странице на эту дату или снимаем фразу.
+3. Длинный адрес источника 2 (~150 знаков) и источника 3 (~150): на 390 px проверить, что строка не уходит вбок. Запасной адрес для 2 — хаб `https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/` (подтверждает «All the provisions affecting data protection law… are now in force», но не RLI и жалобы — тогда эти строки подтверждает источник 1 плюс s. 103 из фактчека).
+4. Шкала: `timeHeading` требует, чтобы первый заголовок был ровно `When`, а таблица — из двух колонок; иначе выйдет обычная таблица. Длинные ячейки шкалы на 390 px — проверить скриншотом.
+5. `blog-check.ts` без FIX: особенно повторы с `ai-for-recruitment-agencies` (фраза о 5 February 2026 и ст. 22A–22D), `chatgpt-for-business` («our guide to GDPR and AI» с той стороны, «data processing addendum»), `ai-email-assistant` (DPA, DPIA), антитезы в строке «5 February 2026» (без «not … but» и «rather than»).
+6. Объём: −~180 (раздел 7 с ценами), −~120 (таблица вендоров), −~60 (Gemini, data bridge), −~90 (ADM и Complaints из разделов 5–6), −~40 (строка DPIA), +~200 (новый раздел 7). Итог ~1 250–1 300 слов блоков.
+7. Выдача — WebSearch (США и ЕС), DataForSEO не использовали; цифр спроса в тексте нет.
+8. Порядок дальше: после выхода 17.12 — следующая невыпущенная строка по сдвигу 01.12. IndexNow: `/blog/gdpr-and-ai`.
+
+### Итог 17.12 (SEO-редактор, 17.12.2026)
+
+- **Вышел** UPDATE `/blog/gdpr-and-ai` по этому брифу, `updated:'2026-12-17'` (commit dec81e5). date, title, H1, description и URL не менялись.
+- **Что добавлено:**
+  1. Новые разделы «After go-live: accuracy, access requests and retention» и «What the Data (Use and Access) Act 2025 changed» (шкала: 19.06.2025, 5.02.2026, 19.06.2026).
+  2. Убрана таблица вендоров.
+  3. FAQ 3 — об актуальности гайда ICO по ИИ.
+  4. 6 внутренних ссылок.
+- **Исправлена ошибка прежней версии:** правило «reasonable and proportionate search» (s.78, Art. 15(1A)) действует с Royal Assent 19.06.2025, с обратной силой с 1.01.2024, а не с 5.02.2026.
+- **Источники** (проверены 17.12.2026): legislation.gov.uk/uksi/2026/82/made; страница ICO о DUAA для организаций; глава ICO AI guidance «accountability and governance».
+- **Пересмотреть при обновлении:** гайд ICO по ИИ (стоит дата 15.03.2023, ICO пересматривает его после DUAA); факт про DPA OpenAI на бизнес-плане (опора — статья `chatgpt-for-business`, проверено 6.12).
+- **Опубликовано** по правилу 7 без согласования. Правовые формулировки раздела о DUAA вынесены в отчёт владельцу.
