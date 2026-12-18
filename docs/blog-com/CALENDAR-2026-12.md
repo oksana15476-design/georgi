@@ -2410,3 +2410,200 @@ Grep `lib/intl-blog.ts` 17.12. Входящие на статью: `hr-workflow-
 - **Источники** (проверены 17.12.2026): legislation.gov.uk/uksi/2026/82/made; страница ICO о DUAA для организаций; глава ICO AI guidance «accountability and governance».
 - **Пересмотреть при обновлении:** гайд ICO по ИИ (стоит дата 15.03.2023, ICO пересматривает его после DUAA); факт про DPA OpenAI на бизнес-плане (опора — статья `chatgpt-for-business`, проверено 6.12).
 - **Опубликовано** по правилу 7 без согласования. Правовые формулировки раздела о DUAA вынесены в отчёт владельцу.
+
+## Бриф 18.12 NEW zoho-zia (SEO-редактор, 18.12.2026)
+
+Строка «чт 17.12 NEW ⚠ `/blog/zoho-zia`» (строка 40 таблицы), после сдвига 01.12 выход **пт 18.12.2026**. Порядок сверен с `lib/intl-blog.ts` и `lib/intl.ts` 18.12: первая в `posts` — `ai-contract-management` (16.12), UPDATE `gdpr-and-ai` вышел 17.12 (`updated:'2026-12-17'`, commit dec81e5); статьи `zoho-zia` нет ни в `posts`, ни в `blogSlugs` (`lib/intl.ts`, строка 376). **Вердикт: go, NEW** (гейт ⚠ пройден, см. «Выдача» и «Гейт и каннибализация»; замена из «Резерва» не нужна). **H1 меняем против строки календаря:** «…by edition and its limits» повторяет схему `salesforce-einstein` («Salesforce Einstein (Agentforce): AI by edition»). У новой статьи показов нет, правило 2 CLAUDE.md о title с показами её не касается. Свой вход: **пять условий**, от которых зависит, заработает ли функция Zia у конкретной команды: редакция, история записей, тип лицензии пользователя, дата-центр аккаунта, модель для черновиков (Zia LLM или свой ключ OpenAI). Редакция — одно условие из пяти, на ней статья не строится. Свой пример — установщик тепловых насосов и солнечных панелей: команда прогоняет через пять условий четыре функции Zia, которых ждал менеджер. Метрика — сколько из четырёх функций прошли все условия; закрытых сделок на каждый исход против порога Zoho; минуты расшифровки против лимита.
+
+**Запросы и спрос** (`docs/seo-data/uk-ideas-2026-11-02.csv`: DataForSEO, Google Ads UK, среднее за 12 месяцев, замер 02.11.2026; grep «zoho», «zia» по `docs/seo-data/` 18.12):
+- главный: **zoho zia** 70 (LOW, CPC $2.64; одна группа с «zia zoho» 70, не суммируем) — начало title, H1, description, первое предложение `answer` и раздела 1;
+- **zoho artificial intelligence** 70 (MEDIUM, CPC $34.58) — по конкуренции и CPC это **другая группа**, хотя цифра та же. Одна фраза в абзаце 2 раздела 1 («Zoho’s artificial intelligence…»). Отдельной статьи не делаем: в видимой выдаче обоих запросов одни и те же страницы Zoho (см. ниже), интент один — «что за ИИ у Zoho»;
+- «zoho workflow» 30 (одна группа с «zoho work flow» 30) и «zoho automation» 30 (CPC $7.42) — первое предложение раздела 5, без отдельного H2 под каждый;
+- **не берём:** «zoho marketing automation» 320 — другой продукт Zoho (маркетинг), тема ИИ в маркетинге на .com не берётся (список «Не берём» этого календаря); «ai crm» 260 и его группа — у `ai-crm`; «ai powered crm» 30, «best ai crm» 20 — у `ai-crm`. Строку «zoho zia 10» в `keyword-ideas-georgia-2026-10.csv` не используем: это замер другого рынка.
+- Цифр спроса в тексте статьи нет. Платных вызовов DataForSEO не было.
+
+**Выдача** (WebSearch 18.12.2026; инструмент даёт в основном выдачу США и показал неполный топ, точный топ UK — DataForSEO SERP, платный, согласия владельца нет, не запускали):
+- «zoho zia» — инструмент вернул только 2 адреса: zoho.com/zia/skills.html, zoho.com/it/zia/. Формат: собственные страницы Zoho о Zia (Zia Skills, Ask Zia, Zia Agents по описанию сниппета).
+- «zoho zia uk» — каталоги getapp.co.uk, capterra.co.uk ×2, softwareadvice.co.uk (по сниппету это карточки другого продукта с именем «Zoho Zia», журнального, — источниками не годятся), форум help.zoho.com «Zia – AI for your business» ×2, G-Cloud (digitalmarketplace.service.gov.uk) ×2, новости itbrief.co.uk, datacentrenews.uk и silicon.co.uk о Zia LLM и Zia Agents (2025), itpro.com о росте Zoho в UK, форум ManageEngine.
+- «zoho artificial intelligence» — zoho.com/developer/ai-ml.html, zoho.com/zia/skills.html, manageengine.com ×2 (академия, Zia для предприятий), PDF zoho.com.au, eweek (запуск Zia в CRM, 2017), white paper Intel.
+- «zia zoho crm features» — zoho.com/crm/help/zia, zoho.com/crm/ai-features-in-zoho-crm.html, zoho.com/crm/sales-assistant.html, help.zoho.com «Zia – Overview» ×3, zoho.com/crm/ai, zoho.com/crm/prediction-builder.html, «Zia Features Availability» (Ready Reckoner), zoho.com/crm/ziagpt.html (переадресует на `zia-chatgpt-integration.html`), обзор ZoomInfo. **Формат:** страницы и справка Zoho, по функции на страницу; что в какой редакции и при каких условиях работает — разнесено по справке.
+- «zoho crm zia features by edition…» — справка Zoho «Zia capabilities now available in the Professional edition», страницы редакций Professional и Enterprise, PDF сравнения редакций, Ready Reckoner, обзор ZoomInfo (по сниппету расходится со страницей Zoho о том, в какой редакции агенты, — не берём).
+- Соседи для подсчёта: «ai crm» — блог HubSpot ×2, IBM, Shopify ×2, monday ×2, Salesforce ×2, Slack, Freshworks, Capterra ×2, Zapier ×2, Nutshell ×2, Vtiger, FitSmallBusiness, TechnologyAdvice, G2, Motion, Bitrix24, Insightly, US Chamber; «hubspot ai» — hubspot.com/products/artificial-intelligence ×2, Zapier ×2, TechCrunch ×2, SourceForge, Barchart, MarTech, iTWire, CMSWire, tl;dv, eesel ×2, diginomica; «salesforce einstein» — salesforce.com FAQ, блог Salesforce EU, TechTarget ×2, TechCrunch ×2, Computerworld ×2, InfoWorld, SalesforceBen, eWeek, Inc, Constellation, ITPro, TechRadar, Sikich.
+- **seo-cluster** (общие URL в видимой выдаче): «zoho zia» ↔ «ai crm» **0**; ↔ «hubspot ai» **0**; ↔ «salesforce einstein» **0**; «zoho artificial intelligence» ↔ «ai crm» **0**. Внутри темы: «zoho zia» ↔ «zoho artificial intelligence» — 1 (zoho.com/zia/skills.html) из 2 видимых у «zoho zia»; оба запроса ведут на страницы Zoho о Zia — одна статья (эта). Порог «7 из 10 = одна статья» с соседями не достигнут: строка остаётся NEW. Оговорка: у «zoho zia» видно 2 адреса из 10, вывод о 0 общих URL — по тому, что показал инструмент, и по составу: в выдаче соседей страниц Zoho о Zia нет.
+- **Пробел, который берём.** Топ — страницы самой Zoho: функция за функцией, условия — по разным статьям справки (редакции — Ready Reckoner, OpenAI — отдельная справка, дата-центры — отдельная страница). Независимого текста о том, почему у команды функция Zia «не появилась» (не та редакция, мало закрытых сделок, лицензия, дата-центр, нет ключа OpenAI), в видимой выдаче нет. Шанс — нижние позиции и цитаты в ИИ-ответах: страницы Zoho по брендовому запросу будут выше.
+
+### Гейт и каннибализация (seo, аудит 18.12)
+
+Grep `lib/intl-blog.ts` и `lib/ge-blog.ts` по «zoho», «zia» 18.12: Zoho есть только в `ai-crm` (description, excerpt, раздел 1, строка таблицы, источники 2–3, FAQ 2); в `lib/ge-blog.ts` — 0; на страницах .com — `lib/intl-guides.ts`, строка 17 (гайд страницы `/departments/sales`).
+
+- [HIGH] Location: `ai-crm`, раздел 2 «Built-in AI in four CRMs, plan by plan», строка Zoho CRM («A free edition for up to 3 users; AI agents and predictive intelligence listed in Professional; the extended capabilities from Zia in Enterprise»; «Zia can gather details from the internet and pick up information from email signatures… read our guide to GDPR and AI first»), FAQ 2 «Is AI included in free CRM plans?», источники `zoho.com/crm/zohocrm-pricing.html` и `zoho.com/crm/zia/`. Issue: тот же факт «какая редакция открывает ИИ Zoho». Fix: с 18.12 владелец подробностей о Zia — эта статья; в `ai-crm` строка Zoho остаётся кратким обзором среди четырёх CRM (как строка HubSpot со ссылкой на `hubspot-ai`). Здесь эти три формулировки и FAQ о бесплатной редакции не повторяем, обогащение данных из интернета и подписей не пишем. Сравнение CRM между собой — одна фраза по названию «our guide to AI CRM» в разделе 1. Источники 2 и 3 `ai-crm` в «Sources» не ставим (`blog-check.ts` ловит одинаковые пункты). В день выхода — пятая ссылка в `links` `ai-crm` (см. «Входящие»); текст `ai-crm` не правим, `updated` не ставим.
+- [HIGH] Location: `salesforce-einstein` (H1 «…AI by edition»; раздел 1 «…what the names mean now»; раздел 2 — таблица `Edition / AI listed as included / AI marked “Available for purchase”`; раздел 3 — список доплат; раздел 4 — расчёт «per-user add-on или Flex Credits»; раздел 5 «Staying on Starter or Pro Suite: API access decides»). Issue: строка календаря «by edition» и формат «по образцу» дают ту же схему. Fix: новый H1 (см. «Мета»); нет таблицы «редакция → функции», нет H2 о значении названий, нет списка доплат, нет расчёта «за место или за действие», нет раздела о нижних редакциях и API. Редакция — один пункт в списке условий раздела 2 и одна колонка проверки в примере. Цен редакций Zoho в статье нет.
+- [HIGH] Location: `hubspot-ai` (раздел 1 — таблица `Tool / What it does / Worth knowing`; раздел 2 — день команды списком с Priya; раздел 3 — таблица `Sales job / HubSpot tool / Why`; раздел 4 — правила HubSpot Credits и оценка; раздел 5 «Where HubSpot AI stops»; раздел 6 «How to start…» шагами). Fix: нет таблицы инструментов, нет таблицы «задача → инструмент», нет дня продавца по часам, нет H2 «Where … stops» и шагов «How to start»; агенты Zia — прозой в разделе 5. Модель оплаты ИИ у Zoho — одна фраза в разделе 3 по ответу на Ф2; кредиты HubSpot и Flex Credits Salesforce — по названию «our HubSpot AI guide» и «our guide to Salesforce Einstein», без пересказа.
+- [MEDIUM] Location: `ai-crm`, раздел 4 «Upgrade every seat or add one job: an example sum» и раздел 5 «Signs your CRM needs an AI layer of its own»; `custom-ai-vs-off-the-shelf`. Fix: решение «повысить редакцию всем или добавить одну задачу поверх CRM» не пересказываем и не считаем: одна фраза в `after` раздела 6 по названию «our guide to AI CRM». Свою формулу «разница цен × места × 12» не пишем.
+- [MEDIUM] Location: `ai-crm`, раздел 3 «What the built-in AI can see» (права доступа Copilot, пример с жалобой, которую менеджер не видит). Fix: условие «тип лицензии» в этой статье — о том, даёт ли лицензия Zoho доступ к Zia вообще (Ф8), без примера с правами на записи и без Copilot.
+- [MEDIUM] Location: `gdpr-and-ai` (проверки вендора, DPA, передача данных за пределы UK) и `chatgpt-for-business` (тарифы и настройки данных OpenAI). Fix: в разделе 3 — только то, что Zoho пишет о передаче данных в OpenAI по ключу клиента (Ф12) и о своей модели (Ф14); проверка вендора по UK GDPR — одна фраза по названию «our guide to GDPR and AI». Тарифы и настройки OpenAI не пишем. Общая оговорка об оплате токенов не нужна: при своём ключе использование оплачивается на аккаунте OpenAI клиента — это факт Zoho-интеграции (Ф12), одна фраза только если Zoho так пишет.
+- [MEDIUM] Location: `ai-for-sales-teams` (лиды, звонки и чаты в CRM, «данные вне CRM»). Fix: не пересказываем; не ссылаемся (в `links` и так 5).
+- [MEDIUM] Location: страница `/departments/sales` (`lib/intl.ts`, строка 237; `lib/intl-guides.ts`, строки 15–20). Тезисы страницы: «every lead answered and logged», «Salespeople sell instead of typing notes», сценарии Lead qualification, CRM updates, Quotes, Follow-ups, Inbound calls, Pipeline review; строка гайда «HubSpot, Pipedrive, Salesforce and Zoho CRM: contacts, deals and notes are created or updated through their APIs, in the fields your reports use.» Fix: статья раскрывает, что Zia закрывает сама и где нужна настройка поверх Zoho CRM, ссылается на страницу первой в `links`. Не копируем ни одну строку страницы. Issue на странице: FAQ «Which CRMs do you work with?» отвечает «HubSpot, Pipedrive and Salesforce, plus Microsoft Dynamics through its API» — без Zoho, а гайд той же страницы Zoho CRM называет. CTA статьи опирается только на строку гайда. Правка FAQ страницы — отдельная задача координатору (профильный агент), не часть этой статьи; title и H1 страницы не трогаем.
+- [MEDIUM] Location: будущие `slack-workflow-automation` (23.12), `power-automate-ai-builder` (24.12), опубликованная `n8n-vs-zapier-vs-make`. Fix: «zoho automation» здесь — правила и автоматизация внутри Zoho CRM; внешние сервисы автоматизации не сравниваем, n8n/Zapier/Make не называем.
+- [MEDIUM] Location: блог .ge (`crm-ai-amocrm-bitrix24`, `ai-sales-assistant`). Fix: другие CRM и рынок; Zoho в блоге .ge нет, тема закреплена за .com (риск 5 этого календаря). Грузию не упоминаем, на .ge не ссылаемся, примеры и тезисы оттуда не берём.
+- [MEDIUM] Location: `/departments/sales`, блок «Related guides» (`lib/related-articles.ts`, функция `pick`: сначала статьи со страницей на первом месте в `links`, затем новее). Issue: сейчас там `salesforce-einstein`, `ai-crm`, `hubspot-ai` (все ставят страницу первой). Эта статья, новее всех, встанет первой, `hubspot-ai` уйдёт из блока. Fix: допустимо, правки не нужно; отметить в итоге дня.
+
+**Тезисы, которые не пересказываем** (максимум одна фраза со ссылкой или названием статьи):
+- сравнение ИИ в HubSpot, Pipedrive, Zoho и Dynamics, «встроенный ИИ или своя доработка», расчёт «повысить тариф всем или одна задача» → `ai-crm` (в `links`);
+- HubSpot Credits, агенты HubSpot → `hubspot-ai` (в `links`);
+- редакции, надстройки и Flex Credits Salesforce → `salesforce-einstein` (в `links`);
+- проверка ИИ-вендора по UK GDPR, DPA, передачи данных → `gdpr-and-ai` (в `links`);
+- данные вне CRM, ответы лидам, резюме звонков → `ai-for-sales-teams` (не пишем);
+- купить, подключить или строить → `custom-ai-vs-off-the-shelf` (не пишем);
+- общие оговорки (данные на аккаунтах клиента, бесплатный аудит) и рефрен «people decide, AI drafts» не пишем. Кто решает — одной фразой в разделе 5 (агенты), своими словами.
+
+**Вопрос читателя:** «Мы на Zoho CRM. Менеджер прочитал про Zia и ждал прогнозов по сделкам, черновиков писем и расшифровки звонков, а у нас половины этого нет или поля пустые. От чего это зависит: от редакции, от данных, от лицензий, от того, где хранится аккаунт? Работает ли Zia через ChatGPT и что с этим в UK?» MOFU, брендовый. Читатель — руководитель продаж, операционный директор или администратор Zoho CRM британской компании на 10–150 человек.
+
+**Коммерческая страница:** `/departments/sales` (title «AI for sales: every lead answered and logged»). Статья раскрывает строку гайда страницы о Zoho CRM: где Zia хватает и когда задача команды делается настройкой поверх Zoho CRM через API. **Цены Praxen в статье нет нигде**: читатель пришёл за условиями Zia, не за ценой (`.claude/skills/praxen-blog/SKILL.md`, «Price once… only where it is on topic»). Цен редакций Zoho тоже нет (см. [HIGH] о `salesforce-einstein`). CTA ведёт на страницу отдела.
+
+### Мета
+
+- `slug`: `zoho-zia`; `cat`: `CRM`; `date`: `2026-12-18`, `dateLabel`: `18 December 2026`; `minutes` 7; первой в `posts`. **Slug — в начало `blogSlugs`** (`lib/intl.ts`, строка 376) тем же коммитом.
+- `title` (= H1, 52; с « | Praxen AI» — 64, лимит `blog-check.ts` 65): **Zoho Zia: AI in Zoho CRM and what each feature needs**. Запасной вариант (если главред сочтёт формулировку длинной): «Zoho Zia in Zoho CRM: the conditions behind each feature» — 55, длиннее лимита 53, тогда «Zoho Zia: the conditions behind each AI feature» (46). Строку календаря «…by edition and its limits» (50) не берём (см. [HIGH] о `salesforce-einstein`).
+- `description` (154): **Zoho Zia in Zoho CRM: the edition, record history, user licence and data centre each AI feature needs, Zia LLM or your own OpenAI key, and where to check.** Не начинается с «X explained» и не с «…on the UK price list».
+- `excerpt` (153): «A heat pump and solar installer puts four Zia features through five checks: edition, closed deals, user licence, data centre and the model behind drafts.»
+- «zoho zia» — начало title, description, `answer` и раздела 1; «zoho artificial intelligence» — абзац 2 раздела 1; «zoho workflow», «zoho automation» — первое предложение раздела 5.
+
+**Short answer (`answer`)**, 2–3 предложения, ~70 слов, **без цены**. Каркас (каждый факт — только после ответа на вопрос из «Фактов для проверки»; если ответа нет, часть фразы снимается): «Zoho Zia is the AI built into Zoho CRM and other Zoho apps [Ф1]. Whether a Zia feature works for your team depends on five conditions: the edition [Ф4], enough history in the records it learns from [Ф6], a user licence that includes Zia [Ф8], the data centre your account is hosted in [Ф15–Ф16] and, for writing help, the model behind it: Zia’s own or OpenAI through your key [Ф12–Ф13].» Не повторять `answer` `ai-crm` («An AI CRM is customer relationship management software with AI built in…»), `hubspot-ai` и `salesforce-einstein` (там цены в кратком ответе — здесь цен нет).
+
+### Структура (6 разделов + «Sources», 1 000–1 150 слов)
+
+1. **Zoho Zia on a lead record** (25; проза, 2 абзаца, ~150 слов). Без «What X does/includes», без «what the names mean». Абзац 1: «Zoho Zia…» — определение одной фразой [Ф1], затем где Zia видна на одной записи лида или сделки в Zoho CRM: оценка или прогноз, лучшее время связаться, тон письма, черновик письма, сводка звонка — только те функции, которые подтвердит Ready Reckoner [Ф4]. Абзац 2: «Zoho’s artificial intelligence…» — как Zoho называет части (Zia Skills, Ask Zia, Zia Agents, Zia LLM) — только названия, подтверждённые на дату [Ф1], одной фразой; сравнение с другими CRM — по названию «our guide to AI CRM». Цифру «850,000 businesses» со страницы Zoho не берём (заявление вендора).
+2. **Five conditions behind every Zia feature** (40; `p` 1–2 фразы + список из 5 пунктов с жирной вводной + `after`), ~230 слов. Заголовок без How/Step/start/launch/«the N ». Вводные ≤ 60 знаков, без точек, не на цифру:
+   - **Edition:** функция есть не в каждой редакции; где искать список — Ready Reckoner (источник 1) [Ф3–Ф5]. Без таблицы редакций;
+   - **Record history:** прогнозы учатся на закрытых записях; порог Zoho — только если он есть в справке [Ф6]; если порога нет на странице, пишем «Zoho’s help sets the minimum for each prediction», без цифры;
+   - **User licence:** какие типы пользователей не получают Zia [Ф8]; кто включает функции в настройках [Ф8, Ф21];
+   - **Data centre and language:** аккаунт живёт в одном дата-центре; от него и от языка зависит набор функций [Ф9, Ф15–Ф17];
+   - **Model for drafts:** черновики пишет Zia LLM или OpenAI по ключу компании [Ф12–Ф14]; подробнее — раздел 3.
+   `after` (1–2 фразы): функция, которая не прошла одно условие, в интерфейсе выглядит пустым полем или не появляется вовсе [только если это подтверждено справкой; иначе фразу снять]. Лимиты использования генеративных функций — одной фразой, если Zoho их называет [Ф10].
+3. **Zia LLM or your own OpenAI key** (30; проза, 3 абзаца, ~180 слов). Абзац 1: модель Zoho (Zia LLM): доступна ли клиентам Zoho CRM на дату, в каких дата-центрах, что Zoho пишет об обучении на данных клиентов — дословно по странице [Ф1, Ф14]. Модель оплаты ИИ у Zoho — одна фраза по ответу на Ф2; для сравнения — по названию «our HubSpot AI guide» (кредиты) и «our guide to Salesforce Einstein» (надстройки). Абзац 2: интеграция с OpenAI: как подключается (ключ с платформы OpenAI, по справке), какие функции CRM её используют (Smart Prompt в письме, шаблоне, карточке записи — по справке), в каких дата-центрах она есть, что Zoho пишет об использовании данных OpenAI, кто платит за запросы [Ф12–Ф13, Ф16]. Абзац 3: что решить до подключения ключа: кто в компании владеет аккаунтом OpenAI, кто включает функцию в Zoho, какие поля уходят в запрос; проверка вендора — по названию «our guide to GDPR and AI». Без тарифов OpenAI.
+4. **Example: four Zia features at a heat pump installer** (51; `p` + таблица из 3 колонок + `after`), ~260 слов. Пометка «Example (the company and its figures are invented)» один раз здесь. `p`: установщик тепловых насосов и солнечных панелей, 22 сотрудника; 6 консультантов по продажам и руководитель продаж в Zoho CRM на одной редакции (какой — выбрать после Ф4, чтобы пример показывал и проход, и отказ); 4 сюрвейера открывают только записи выездов на лицензии другого типа [Ф8]; аккаунт заведён несколько лет назад в одном из дата-центров [Ф15]; за 18 месяцев в CRM 3,100 лидов и 520 закрытых сделок (210 выиграно, 310 проиграно); звонки о записи на выезд через телефонию — около 1,400 минут в месяц. Руководитель ждал четырёх функций. Таблица `['Zia feature the team expected','Condition that decides it','What the team found']` (первый заголовок не «When»; в заголовках нет price, cost, standard, launch, time; в ячейках нет £ $ € и «цифра + p»):
+   - прогноз выигрыша сделки для очереди выездов | история записей и редакция [Ф4, Ф6] | сравнить 210/310 с порогом Zoho; без порога на странице — «Zoho’s help gives the minimum; the admin checks the prediction status» [Ф21];
+   - черновики писем после выезда | модель и дата-центр [Ф12–Ф16] | работает ли Smart Prompt на Zia LLM в дата-центре аккаунта; нужен ли ключ OpenAI;
+   - расшифровка и сводка звонков | редакция, лимит минут, телефония [Ф7] | 1,400 минут против месячного лимита, если Zoho его называет;
+   - обнаружение аномалий в недельных цифрах | редакция [Ф4] | в какой редакции функция, по Ready Reckoner.
+   Третью колонку копирайтер заполняет **только по ответам на вопросы**; где ответа нет, ячейка: «Not stated on Zoho’s pages on 18 December; checked in Setup». `after` (проза, 2 абзаца): итог по примеру — сколько из четырёх функций прошли все условия; что команда делает с остальными: ждёт истории, меняет лицензию сюрвейерам или решает о редакции (решение — по названию «our guide to AI CRM», без расчёта). **Своя метрика:** функции, прошедшие все пять условий, из ожидаемых; закрытых сделок на каждый исход против порога; минуты расшифровки против лимита. Без часов, ставок и фунтов, без «на сколько быстрее». Проверить: 210 + 310 = 520.
+5. **Zoho workflow rules, Zia suggestions and Zia Agents** (51; проза, 2–3 абзаца, ~170 слов). Абзац 1, первое предложение: «Zoho workflow rules…» и «automation in Zoho CRM» по смыслу (запросы «zoho workflow», «zoho automation»): правила по условию работают без ИИ; лимиты правил по редакциям — только если подтверждены [Ф19]; что Zia предлагает или создаёт по тексту запроса — по справке [Ф19]. Абзац 2: Zia Agents — в какой редакции и в каком статусе (ранний доступ или общий) на дату, Agent Studio, MCP — только подтверждённое [Ф11]. Абзац 3: что проверить до того, как агент меняет записи: какие поля он может менять, кто одобряет действие, где его испытать (sandbox и его редакция [Ф20]); кто решает — одна фраза своими словами. Без таблицы «задача → инструмент» (`hubspot-ai`), без внешних сервисов автоматизации.
+6. **Where to check Zia in your own Zoho account** (43; `p` 1 фраза + список из 4–5 пунктов с жирной вводной + `after` с CTA), ~140 слов; последний содержательный раздел. Заголовок без How/start. Пункты (вводные ≤ 60 знаков, без точек; пути меню — только подтверждённые [Ф21]):
+   - **Edition and user licences:** где в настройках видно редакцию и тип лицензии каждого пользователя;
+   - **Data centre:** по какому адресу входа или настройке видно дата-центр аккаунта [Ф15];
+   - **Zia settings:** где администратор включает функции Zia и смотрит статус прогнозов [Ф21];
+   - **Model for drafts:** где выбран Zia LLM или подключён ключ OpenAI [Ф12–Ф13];
+   - (по желанию) **Call transcription usage:** где виден остаток минут [Ф7].
+   `after` (2 фразы): если задачу команды Zia не закрывает ни на одной редакции, решение «повысить редакцию или добавить задачу поверх CRM» — по названию «our guide to AI CRM». CTA — см. ниже. Цены нет.
+7. **Sources** — `{h:'Sources',list:[…]}`, последний блок.
+
+Формы по разделам: проза → `p` + список + `after` → проза → `p` + таблица + `after` → проза → `p` + список + `after` (CTA). Последний раздел — список, у 17.12 (`gdpr-and-ai`) — шкала «When»: форма не повторяется. Шкалы «When» и карточек цен нет. Ни один H2 не попадает под `stepHeading` (`components/article-blocks.tsx`, строка 9).
+
+### FAQ (4), без цен
+
+1. «Is Zia included in Zoho CRM at no extra cost?» — по ответам на Ф2, Ф4–Ф5: что Zoho пишет об оплате ИИ и в каких редакциях функции есть; бесплатную редакцию — только если Ready Reckoner о ней говорит, другими словами, чем FAQ 2 `ai-crm`.
+2. «Does Zoho Zia use ChatGPT?» — Zia LLM и интеграция с OpenAI по ключу компании [Ф12–Ф14]; одна фраза о том, что Zoho пишет об использовании данных.
+3. «Is Zoho Zia available in the UK?» — дата-центр в UK и какие функции в нём доступны [Ф15–Ф17]; без новостей о расширении Zoho в UK.
+4. «Why are Zia predictions blank in our account?» — условия раздела 2: редакция, история записей, статус обучения [Ф4, Ф6, Ф21]. Ответ своими словами, не повтор `after` раздела 2.
+⚠ Без «not … but», «rather than», «instead of» (`blog-check.ts`).
+
+### Факты о Zoho Zia для проверки (копирайтер открывает официальные страницы Zoho 18.12; в статью — только подтверждённое, с формулировкой со страницы; что не подтвердилось — снять)
+
+Страницы help.zoho.com отдают HTML без текста (рендер в браузере; curl 18.12 — 200, ~34 КБ оболочки): открывать в браузере (Playwright из `scripts/qa/`), не по curl. Цены и названия у Zoho бывают разными по регионам — смотреть английскую версию и регион UK, где он есть.
+
+**Названия и модель оплаты**
+- Ф1. Как Zoho на дату называет ИИ в Zoho CRM и его части: Zia, Zia Skills, Ask Zia, Zia Agents, Zia LLM, Agent Studio (`zoho.com/zia/`, `zoho.com/zia/skills.html`)? Доступен ли Zia LLM клиентам Zoho CRM сейчас (в 2025 Zoho объявляла его «в ближайшие месяцы», новости itbrief.co.uk и silicon.co.uk — не источник)?
+- Ф2. Есть ли на странице Zoho утверждение, что ИИ входит в подписку без отдельной платы за ИИ или за использование? Точная формулировка, относится ли она к Zoho CRM. Какие функции Zia оплачиваются отдельно (минуты расшифровки, надстройки, кредиты)?
+
+**Редакции**
+- Ф3. Какие редакции Zoho CRM есть на дату (Free, Standard, Professional, Enterprise, Ultimate)? Что значит «Starter» на странице `zohocrm-pricing.html` (в тексте страницы 18.12 есть блок «Starter… AI across the platform») — редакция CRM или пакет?
+- Ф4. По Ready Reckoner: в каких редакциях есть каждая функция, которую берём в статью: прогнозы (лиды, сделки, отток), Prediction Builder, лучшее время связаться, анализ тона писем, обнаружение аномалий, Ask Zia (вопросы о записях), Smart Prompt и помощь в письмах, расшифровка и сводки звонков, предложение ответственного по записи, предложения workflow, Zia Agents, Zia Vision.
+- Ф5. Что перешло в Professional по объявлению «Zia capabilities now available in the Professional edition» и с какой даты? Есть ли Zia в Free и Standard и что именно?
+
+**Лимиты**
+- Ф6. Минимум данных для прогнозов и Prediction Builder: сколько записей, закрытых выигранных и проигранных сделок, за какой срок; как часто модель переобучается; где виден статус обучения.
+- Ф7. Расшифровка звонков: месячный лимит минут по редакции или пользователю, максимальная длина звонка (страница `ai-features-in-zoho-crm.html` 18.12 упоминает дашборд с «minute limit for a particular month» и «maximum duration of a single call» — проверить цифры по справке), какие телефонии, какие языки.
+- Ф8. Типы пользователей: на странице цен 18.12 у «team users» в списке «cannot do» есть «Access AI/Zia features» — подтвердить, что это за тип лицензии; включаются ли функции Zia по профилям или ролям и кто их включает.
+- Ф9. Языки: какие функции Zia работают на английском (UK), какие — только на части языков (колонка языков в Ready Reckoner).
+- Ф10. Лимиты генеративных функций: число запросов на пользователя в день или месяц, ограничения Zia LLM.
+- Ф11. Zia Agents: редакция, статус (ранний доступ или общий), лимиты на число агентов или действий, Agent Studio, сервер MCP; могут ли агенты менять записи без подтверждения человека и как это настраивается.
+
+**OpenAI и другие модели**
+- Ф12. Справка «An overview of Zia’s Integration with OpenAI»: модель «свой ключ» (BYOK) всё ещё действует? Какие функции Zoho CRM её используют (Smart Prompt в письме, шаблоне, карточке записи)? В каких дата-центрах доступна (в сниппете 18.12 — US, затем EU, IN, AU; UK — проверить)? Кто платит за запросы? Точная формулировка Zoho о том, как OpenAI использует переданные данные. Какие модели OpenAI можно выбрать?
+- Ф13. Smart Prompt: страница `ai-features-in-zoho-crm.html` 18.12 говорит о выборе «Zia LLM or third-party LLMs like ChatGPT» — какие сторонние модели перечислены, может ли администратор отключить сторонние модели.
+- Ф14. Что Zoho пишет об обучении Zia LLM на данных клиентов и о передаче данных внешним моделям (точная формулировка, адрес страницы).
+
+**Доступность в UK**
+- Ф15. Дата-центр в UK: на `zoho.com/know-your-datacenter.html` 18.12 указаны London (primary) и Manchester (secondary) — подтвердить, с какой даты работает, какой домен у аккаунтов, могут ли аккаунты из дата-центра EU перейти, как узнать дата-центр своего аккаунта.
+- Ф16. Какие функции Zia (включая Zia LLM и интеграцию с OpenAI) доступны в дата-центре UK по сравнению с EU и US — по Ready Reckoner или справке.
+- Ф17. Ограничения по региону для Zia в UK и EU (на форуме ManageEngine есть фраза о Zoho Credits «not currently supported in the UK and EU regions» — форум не источник; брать только если подтверждает официальная страница Zoho CRM).
+
+**Workflow и проверка**
+- Ф19. Workflow rules в Zoho CRM: лимиты числа правил по редакциям; предложения workflow от Zia и создание правила по тексту запроса — в какой редакции.
+- Ф20. Sandbox: в каких редакциях (во фрагменте страницы цен 18.12 — среди функций Enterprise), можно ли там испытывать Zia и агентов.
+- Ф21. Пути в настройках: где администратор включает Zia, смотрит статус прогнозов, подключает ключ OpenAI, видит редакцию, лицензии и остаток минут.
+
+(Ф18 — цены редакций в GBP — **не проверяем**: цен Zoho в статье нет.)
+
+### Первоисточники (кандидаты; статус 200 по curl 18.12.2026, содержание — проверка копирайтера)
+
+Вводные короче 60 знаков, без точек, не кончаются цифрой. Ни одного адреса нет в «Sources» статей .com и .ge (grep «help.zoho.com», «know-your-datacenter», «ai-features-in-zoho-crm», «zoho.com/zia/» по `lib/intl-blog.ts` и `lib/ge-blog.ts`, 18.12: 0). Источники `ai-crm` (`zohocrm-pricing.html`, `zoho.com/crm/zia/`) не берём. Дата в строке — день, когда страницу реально открыли.
+
+1. `Zoho CRM help on Zia features by edition: https://help.zoho.com/portal/en/kb/crm/zia-artificial-intelligence/zia/articles/zia-ready-reckoner (checked 18 December 2026)` (вводная 40). «Zia Features Availability» (Ready Reckoner): редакции и языки по функциям — Ф3–Ф6, Ф9, Ф16.
+2. `Zoho help on Zia’s integration with OpenAI: https://help.zoho.com/portal/en/kb/zia/generative-ai/articles/an-overview-of-zia-s-integration-with-openai (checked 18 December 2026)` (42). Свой ключ, функции CRM, дата-центры, использование данных — Ф12, Ф16.
+3. `Zoho guide to AI features in Zoho CRM: https://www.zoho.com/crm/ai-features-in-zoho-crm.html (checked 18 December 2026)` (37). Smart Prompt и выбор модели, расшифровка звонков и лимит минут — Ф7, Ф13.
+
+**Четвёртый, если в статье остаётся факт о дата-центре UK:** `Zoho data centre locations: https://www.zoho.com/know-your-datacenter.html (checked 18 December 2026)` (26) — Ф15.
+
+**Резерв для фактчека, в «Sources» не ставим:** `zoho.com/zia/` и `zoho.com/zia/skills.html` (названия, заявление об оплате ИИ — Ф1, Ф2, Ф14); справка «Zia capabilities now available in the Professional edition» (`help.zoho.com/portal/en/kb/crm-v2-1/getting-started/introduction-to-zoho-crm/articles/zia-capabilities-now-available-in-the-professional-edition-announcement-kb`, Ф5); `zoho.com/crm/zia-chatgpt-integration.html` (Ф12–Ф13); `zoho.com/crm/prediction-builder.html` (Ф6). Каталоги (Capterra, GetApp, Software Advice), ZoomInfo, новости (itbrief, datacentrenews, silicon, itpro, eweek) и форумы Zoho и ManageEngine источниками не считаются; их цифры («850,000 businesses» и т. п.) не берём.
+
+### `links` (5)
+
+1. `['departments/sales','AI for sales teams working in Zoho CRM']` (38) — коммерческая страница и CTA, первой. Отличается от четырёх анкоров на страницу в блоге (Salesforce; HubSpot, Pipedrive and Dynamics; HubSpot and Pipedrive; «AI for sales departments»).
+2. `['blog/ai-crm','AI CRM: Zoho beside Pipedrive, Dynamics and HubSpot']` (51) — владелец сравнения CRM и решения «тариф или своя задача». Отличается от «…built-in AI in Pipedrive, Zoho and Dynamics» и «…how other CRMs package their built-in AI».
+3. `['blog/hubspot-ai','HubSpot AI: agents that spend monthly credits']` (45) — сравнение модели оплаты (раздел 3). Отличается от «HubSpot AI: agents, Breeze Assistant and credits» (×2).
+4. `['blog/salesforce-einstein','Salesforce Einstein: AI sold by edition and add-on']` (50) — сравнение модели оплаты (раздел 3). Отличается от двух существующих анкоров.
+5. `['blog/gdpr-and-ai','GDPR and AI: vendor terms behind a CRM’s AI model']` (49) — проверка вендора при ключе OpenAI (раздел 3). Отличается от шести существующих анкоров.
+
+Совпадений анкоров с блогом нет (grep 18.12: 0). «Read also» добавит две статьи сам. Ссылок на `ai-for-sales-teams`, `custom-ai-vs-off-the-shelf`, `chatgpt-for-business` и будущие статьи не ставим.
+
+**CTA** (`after` раздела 6, последняя фраза статьи): предметный шаг — выписать функции Zia, которых ждёт команда, проверить каждую по пяти условиям в своём аккаунте и с функциями, не прошедшими проверку, посмотреть страницу AI for sales: Zoho CRM там среди CRM, к которым настройка подключается через API. Ссылка `/departments/sales`. Не обещать пилот, сроки и цену; без «audit», «contact us», «book a call»; без CTA соседей («First check two things in your Salesforce account…» — `salesforce-einstein`; «If one of them fits your team…» — `ai-crm`; «What HubSpot leaves open…» — `hubspot-ai`).
+
+**Входящие ссылки:**
+- **В день выхода, `ai-crm`:** техническая правка только `links`, без правки текста и без `updated` (прецеденты 06.12, 08.12, 11.12, 15.12, 16.12): пятой `['blog/zoho-zia','Zoho Zia: the conditions behind each AI feature']` (47). Станет 5 ссылок. Анкор не совпадает с title и с анкорами блога (grep 18.12).
+- **В день выхода, `/departments/sales`:** блок «Related guides» подхватит статью сам (см. [MEDIUM] о `lib/related-articles.ts`).
+- **PROMO пн 28.12** (строка «вс 27.12»): `salesforce-einstein` (3 ссылки, место есть) — `['blog/zoho-zia','Zoho Zia: editions, data and licences in Zoho CRM']`; `hubspot-ai` (4 ссылки) — пятой, свой анкор.
+- **Январь:** UPDATE `ai-for-sales-teams` (очередь «Резерва»): если раздел о CRM назовёт Zoho, ссылка на эту статью. Будущая `automated-reporting` (28.12) ссылается на `ai-crm`; на эту — только если в тексте будет Zoho.
+
+### Каркасы, которых избегаем (18.12)
+
+- нет H2 «What X includes/does», «what the names mean», «Where … stops», «How to start…» и шагов «pilot / shadow mode / parallel run»;
+- нет таблицы «редакция → функции» и списка доплат (`salesforce-einstein`), таблиц «инструмент» и «задача → инструмент», правил кредитов (`hubspot-ai`), таблицы четырёх CRM и расчёта «тариф всем или одна задача» (`ai-crm`);
+- нет цены Praxen, цен редакций Zoho, карточек цен, расчёта «часы × ставка £»; метрика — функции, прошедшие условия, закрытые сделки против порога, минуты против лимита;
+- примеры: тепловые насосы и солнечные панели в блогах .com и .ge — 0 (grep «heat pump», «solar» 18.12); нет B2B-команды из шести продавцов с Priya (`hubspot-ai`), 12 продавцов на Core (`salesforce-einstein`), 9 продавцов на Pipedrive Growth и менеджера без доступа к жалобе (`ai-crm`);
+- последний раздел — список с `after` (17.12 — шкала «When»).
+
+### Риски
+
+1. **Факты Zoho не подтверждены.** Бриф не утверждает ни одной функции, редакции, лимита и дата-центра: всё — вопросы Ф1–Ф21. Если Ready Reckoner и справка не дают ответа на Ф4 и Ф6, разделы 2 и 4 теряют опору — тогда пример строится на подтверждённых функциях (можно меньше четырёх; заголовок раздела 4 — по числу) и ячейках «Not stated on Zoho’s pages…». Названия (Zia LLM, Zia Agents, Agent Studio) — только если есть на zoho.com на дату (заметка строки календаря ⚖).
+2. Справка help.zoho.com рендерится скриптом: открывать в браузере. Страницы Zoho меняются без даты; если формулировка ушла — фразу убрать, по памяти и по новостям не пересказывать.
+3. Выдача — WebSearch (США, неполный топ: по «zoho zia» видно 2 адреса). Вывод о 0 общих URL с `ai-crm`, `hubspot-ai`, `salesforce-einstein` — по видимым результатам; точный топ UK — DataForSEO SERP, только с согласия владельца. Брендовый запрос держат страницы Zoho: ожидать нижних позиций.
+4. `blog-check.ts` без FIX: повторы с `ai-crm` (строка Zoho, FAQ о бесплатной редакции, «Zia can gather details…»), с `hubspot-ai` и `salesforce-einstein` (фразы о кредитах и надстройках), длина title (52 + « | Praxen AI» = 64 ≤ 65), антитезы в FAQ.
+5. Ловушки рендера: в таблице раздела 4 нет £ $ € и «цифра + p», в заголовках нет price, cost, standard, launch, time; жирные вводные списков разделов 2 и 6 ≤ 60 знаков, без точек и не на цифру; первые ячейки и пункты списков не повторяются (ключи `key={r[0]}`, `key={t}`); длинные адреса источников 1 и 2 (~110 знаков) проверить на 390 px.
+6. Страница `/departments/sales`: FAQ о CRM без Zoho (см. [MEDIUM]). До правки страницы CTA говорит только то, что есть в гайде страницы.
+7. Порядок дальше: сб 19.12 — `client-onboarding-automation` (строка «пт 18.12», сдвиг 01.12 сохраняется). IndexNow в день выхода: `/blog/zoho-zia`, `/blog/ai-crm`.
+
+### Итог 18.12 (SEO-редактор, 18.12.2026)
+
+- **Вышла** NEW `/blog/zoho-zia` по этому брифу («Zoho Zia: AI in Zoho CRM and what each feature needs», commit 166bc27). Строка календаря «чт 17.12» вышла со сдвигом на день. H1 изменён против строки календаря по брифу 18.12. Входящая ссылка из `ai-crm` добавлена в `links`.
+- **Источники** (checked 18 December 2026): Zia - Ready Reckoner; Zia AI Model Configuration; Zia Field Prediction. Часть фактов опирается на другие официальные страницы Zoho (Call Transcription, Using AI Credits, страница цен, справка Zia Agents, Know Your Datacenter, справка Churn): правило — не больше трёх источников.
+- **Противоречия на страницах Zoho, пересмотреть при обновлении статьи:**
+  1. Редакция Zia Agents: в Ready Reckoner — со Standard, в таблице редакций — с Professional.
+  2. Дата-центры для своего ключа: все, кроме China, против списка в старом FAQ.
+  3. В Ready Reckoner нет колонки UK.
+  4. Churn: на странице цен — в Professional, по справке — Enterprise+ и 20 лицензий.
+  5. Бесплатная расшифровка — только на движке Zoho и «as of today».
+- **Расхождение с опубликованной `ai-crm`** (churn в Professional): точечный UPDATE `ai-crm` — в работе 18.12.
+- **Владельцу отдельно:** на `/departments/sales` в FAQ «Which CRMs do you work with?» нет Zoho, а в гайде той же страницы есть. Это коммерческая страница, правка — отдельной задачей.
+- **Дальше:** строка «пт 18.12» `client-onboarding-automation` выходит сб 19.12; брифа пока нет — бриф нужен 19.12.
