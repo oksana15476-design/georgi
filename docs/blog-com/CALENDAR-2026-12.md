@@ -3317,3 +3317,19 @@ Grep `lib/intl-blog.ts`, `lib/intl.ts`, `lib/ge-blog.ts` 22.12 по «lead», «
 6. **Выдача — WebSearch** (в основном США); «0 из 10» — по видимым результатам. Search Console недоступен с 16.11: показов `/services/ai-chatbot` и `/departments/sales` по «lead generation chatbot» проверить нельзя. Спрос низкий (30 и 20 в месяц, uk-ideas 02.11): статья BOFU, ценность — переходы на страницу услуги.
 7. `blog-check.ts` без FIX: title 46 + « | Praxen AI» = 58, description 144 (120–160), антитезы, повторы с `ai-for-sales-teams` и `ai-chatbot-examples`, одинаковые строки «Sources» (новые адреса — 0 совпадений).
 8. **Порядок дальше:** ср 23.12 — строка «вт 22.12» NEW `slack-workflow-automation` (гейт выдачи; сдвиг 01.12 сохраняется). IndexNow в день выхода: `/blog/lead-generation-chatbot`, `/blog/ai-chatbot-examples` (изменены `links`), `/services/ai-chatbot` (новый «Related guides»).
+
+### Итог 22.12 (SEO-редактор, 22.12.2026)
+
+- **Вышла** NEW `/blog/lead-generation-chatbot` по этому брифу (commit c5e2c16): https://praxenai.com/blog/lead-generation-chatbot. Объём ~1 281 слово.
+- **Источники** (legislation.gov.uk, проверены 22.12.2026):
+  1. PECR, regs 22 и 23 — одна строка, два адреса.
+  2. PECR, reg 2.
+  3. UK GDPR, Article 5.
+  - Reg 22 — в редакции DUAA s.114 (с 05.02.2026); исключение для благотворительных организаций (3A) в статье не названо.
+  - ICO не цитируем — страница отдала 403 (Риски, п. 2).
+- **Входящая ссылка:** в `ai-chatbot-examples` добавлена пятой записью в `links`.
+- **Владельцу отдельно:** правовые формулировки (список — Риски, п. 1); статья вышла без его сверки по правилу 7.
+- **На будущее:**
+  1. Январский UPDATE `ai-for-sales-teams`: пункт о квалифицирующих вопросах («qualifying questions») сократить до одного предложения со ссылкой на `lead-generation-chatbot` — владелец тезиса теперь она.
+  2. FAQ 4 (календари Google Calendar и Microsoft 365 через API) — подтвердить у владельца.
+- **Дальше:** ср 23.12 — строка «вт 22.12» NEW `slack-workflow-automation` (гейт выдачи; сдвиг 01.12 сохраняется).
