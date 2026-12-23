@@ -3490,3 +3490,22 @@ Grep `lib/intl-blog.ts`, `lib/intl.ts`, `lib/ge-blog.ts` 23.12 по «Slack», �
 6. **Нет доступа к Search Console** (с 16.11): показы `/departments/hr` по «slack» проверить нельзя.
 7. `blog-check.ts` без FIX: title 47 + « | Praxen AI» = 59, description 153 (120–160), антитезы (в разделах 3 и 5 легко написать «not Slack but…» — переписать прямым утверждением), повторы с `purchase-order-automation`, `hr-workflow-automation`, `n8n-templates`, одинаковые строки «Sources» (новые адреса — 0 совпадений).
 8. **Порядок дальше:** чт 24.12 — строка «ср 23.12» NEW `power-automate-ai-builder` (гейт: жив ли AI Builder на learn.microsoft.com; Slack и Workflow Builder там не упоминать). IndexNow в день выхода: `/blog/slack-workflow-automation`, `/blog/hr-workflow-automation` (изменены `links`), `/services/ai-automation` (новый «Related guides»).
+
+### Итог 23.12 (SEO-редактор, 23.12.2026)
+
+- **Вышла** NEW `/blog/slack-workflow-automation` по этому брифу (commit d1aecef): https://praxenai.com/blog/slack-workflow-automation. Title и H1 — «Slack automation: approvals in Workflow Builder». Объём ~956 слов.
+- **Источники** (проверены 23.12.2026):
+  1. Slack, тарифы для UK.
+  2. Справка Slack: руководство по Workflow Builder, ветки, вебхуки — одна строка, три адреса.
+  3. Справка Slack: ИИ в воркфлоу и изменения функций по тарифам — одна строка, два адреса.
+- **Правки по фактчеку:**
+  1. Для ИИ-шагов названо исключение — старое дополнение Slack AI (legacy add-on).
+  2. Ограничение вебхуков описано как ограничение на то, кто может их создавать.
+  3. Фраза из FAQ о тарифах снята.
+  4. Пример с ветками пересобран: один вопрос формы на ветку (лимит вложенности); непроверенные детали оформления убраны.
+- **Входящая ссылка:** в `hr-workflow-automation` добавлена пятой записью в `links`.
+- **Проверка живого сайта:** ge 204 / com 84 адреса, все проверки пройдены; IndexNow — OK.
+- **На будущее:**
+  1. UPDATE `chatgpt-for-customer-service` (`lib/intl-blog.ts`, ~330: «Sources», строка 330; FAQ, строка 332): статья всё ещё пишет о собственных GPT (custom GPTs) как о будущем выводе, а OpenAI вывела их 11.12.2026 (справка OpenAI, статья 20001519). Поставить в ближайший свободный слот UPDATE или в январский календарь как исправление факта.
+  2. Бриф 24.12 `power-automate-ai-builder`: Slack и Workflow Builder не упоминать (владелец тезиса — эта статья).
+- **Дальше:** чт 24.12 — строка «ср 23.12» NEW `power-automate-ai-builder` (гейт: жив ли AI Builder на learn.microsoft.com).
