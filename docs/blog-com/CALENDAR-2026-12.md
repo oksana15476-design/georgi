@@ -4331,3 +4331,127 @@ PRIN 2A.5.3R (Ф9) — по номеру в тексте, без строки (�
   1. **UPDATE в июне 2027 по COBS 9C** — записано в шапку «Риски», п. 9. Статья цитирует COBS 9 и COBS 9A, которые со 2 июня 2027 перестают действовать.
   2. Если статья получит показы по «ai suitability report» или «ai meeting notes for financial advisers» — FAQ или H2, без новой статьи (риск 5 брифа).
 - **Дальше:** пн 28.12 — PROMO «вс 27.12» (кластеры «финансы и закупки» и «документы», входящие на `ai-for-financial-advisers`, правки `whatsapp-business-api` и `ai-for-accounting-firms`, входящие анкоры из брифа 26.12).
+
+## Бриф 28.12 PROMO кластеры финансы и документы (SEO-редактор, 28.12.2026)
+
+Строка «вс 27.12 PROMO» (строка 50 таблицы), после сдвига 01.12 выход **пн 28.12.2026**; следующая — NEW `automated-reporting` (строка «пн 28.12», выход вт 29.12). Новый адрес не создаём, новый запрос не берём, спрос не замеряли (DataForSEO не вызывали: PROMO не меняет ни title, ни H1, ни description). Задача строки: перелинковка внутри кластеров «финансы и закупки» (AR ↔ AP ↔ PO ↔ contract management) и «документы» (document automation ↔ contract review ↔ onboarding ↔ law firms ↔ advisers), входящие на `ai-for-financial-advisers`, ссылка из пункта об онбординге в `ai-for-accounting-firms`, проверка статей без входящих. Плюс правки, которые брифы 15.12, 18.12, 25.12 и 26.12 поставили именно на этот PROMO (часть Б).
+
+**Правило `updated`** (прецеденты: PROMO .com 14.12, «Итог 14.12»; входящие .com 23.12–24.12 и бриф 27.12, «Входящие»; PROMO .ge 26.12): меняются только `links` → `updated` не ставим; меняется текст (фраза в разделе, факт) → `updated:'2026-12-28'`, `date` и `dateLabel` не трогаем. В этом PROMO текст меняют три статьи: `ai-for-accounting-firms`, `document-automation`, `whatsapp-business-api`.
+
+**Лимит ссылок.** `scripts/qa/blog-check.ts` число `links` не проверяет (строки 25 и 33: только что адрес существует и статья не ссылается на себя). Потолок 6 — решение PROMO 14.12 ([HIGH], строка 1806 этого файла). После правок максимум в блоге остаётся 6; седьмой ссылки нет ни у одной статьи. Новую запись ставим **в конец** массива, старые не переставляем: позиция коммерческой страницы влияет на «Related guides».
+
+### Подсчёт входящих (`lib/intl-blog.ts`, 28.12; tsx-скрипт по `links` всех 52 статей)
+
+- Считались только `links` других статей: текст не кликается (`components/article-blocks.tsx`), «Read also» (`components/intl/route.tsx`, строки 33–35) уходит со следующим выпуском.
+- **Без входящих — одна статья: `ai-for-financial-advisers`** (вышла 27.12, 0 входящих). После части А — 3. Больше статей с нулём нет ни до, ни после правок.
+- С одной входящей сейчас: `ai-contract-management` (из `ai-contract-review`), `zoho-zia` (из `ai-crm`), `ai-for-insurance-brokers` (из `intelligent-document-processing`), `slack-workflow-automation` (из `hr-workflow-automation`), `lead-generation-chatbot` (из `ai-chatbot-examples`), `ai-voice-agents` (из `ai-phone-answering-service`). После частей А и Б у `ai-contract-management` и `zoho-zia` — по 3; оставшиеся четыре — в PROMO пт 01.01.2027 (раздел «Одна входящая» ниже).
+- **Симуляция всех правок частей А и Б** (тот же скрипт, `intlRelated` из `lib/related-articles.ts` и логика «Read also» из `route.tsx`): «Related guides» на 21 коммерческой странице — 0 изменений; «Read also» у доноров — 0 изменений; ни один новый анкор не повторяет другой анкор блога и не равен title цели.
+
+### Кластеры: один запрос — одна статья (seo-cluster не нужен: новых запросов нет)
+
+| Статья | Главный запрос, спрос/мес и источник | Интент | Коммерческая страница |
+|---|---|---|---|
+| `accounts-receivable-automation` | automatic invoicing 110 · accounts receivables software 90 (uk-ideas 02.11) | MOFU, счета клиентам и напоминания | `/departments/finance` |
+| `invoice-automation-ai` (AP) | ap automation 390 · accounts payable automation 390, одна группа (uk-ideas 02.11) | MOFU, счета поставщиков | `/departments/finance` |
+| `purchase-order-automation` | automated approval 50 · automatic purchase order 40 (uk-ideas 02.11) | MOFU, заявка → утверждённый PO | `/departments/procurement` |
+| `ai-contract-management` | artificial intelligence in contract management 40 (uk-ideas 02.11) | MOFU, договор после подписи | `/departments/procurement` |
+| `document-automation` | automated contracts 210 · document automation 90 (uk-ideas 02.11) | MOFU, сборка из шаблона | `/services/ai-automation` |
+| `ai-contract-review` | legal ai tools 320 · ai contract review 110 (uk-ideas 02.11) | MOFU, проверка до подписи | `/industries/law-firms` |
+| `client-onboarding-automation` | automated forms 40 · automate client onboarding 20 (uk-ideas 02.11) | MOFU, от «да» клиента до первой работы | `/services/ai-automation` |
+| `ai-for-law-firms` | ai for law firms 480 (UK 07.10 и uk-ideas 02.11) | TOFU отраслевой | `/industries/law-firms` |
+| `ai-for-financial-advisers` | ai for financial advisers 30 (uk-ideas 02.11) | TOFU→MOFU отраслевой | `/services/ai-automation` |
+
+У каждой статьи свой запрос и своя стадия документа или платежа; объединять нечего. Пересечения тезисов разведены брифами 05.12–27.12, PROMO их не трогает: ссылки и одна фраза-указатель вместо пересказа.
+
+### Аудит (seo)
+
+- [HIGH] Location: `ai-for-financial-advisers` (`lib/intl-blog.ts`, строка 49). Issue: 0 входящих из `links`; статья держится только на «Related guides» `/services/ai-automation` и временном «Read also». Fix: три входящие из брифа 27.12, «Входящие» (А1–А3), только `links`.
+- [HIGH] Location: `ai-for-accounting-firms` (строка 655), раздел 1 «The 7 workflows, in the order we would start», пункт «Onboarding new clients. The engagement letter, the client checks and the first request for records can run as one sequence.» Issue: с 19.12 владелец темы онбординга — `client-onboarding-automation`, а пункт не ведёт к нему ни ссылкой, ни названием (брифы 09.12, строка 954, и 19.12, строки 2640, 2774). Fix: А4 — одна фраза в этом пункте и шестая запись в `links`; `updated:'2026-12-28'`.
+- [HIGH] Location: `document-automation` (строка 210), раздел 6 «Signing the contract and filing the signed copy», абзац 3, фраза «Tracking notice dates and renewals after signature is not covered here.» Issue: тупик для читателя: с 16.12 эту тему держит `ai-contract-management` (у неё одна входящая). Бриф 11.12 (строка 1380) планировал здесь фразу и ссылку. Fix: А5 — заменить фразу на указатель и добавить ссылку; `updated:'2026-12-28'`.
+- [MEDIUM] Location: `purchase-order-automation` (строка 178), `links`. Issue: `ai-contract-management` ссылается на PO («contract prices on each order»), обратной ссылки нет (брифы 15.12, строка 1984, и 16.12, строка 2164). Fix: А6, только `links`. Текст PO не меняем: цена по договору уже названа в разделе 2 («a contract price, with the date it took effect»).
+- [MEDIUM] Location: `ai-contract-review` (строка 415), `links`, запись на `ai-for-law-firms`. Issue: анкор «AI for law firms: intake, documents and research» равен title цели (бриф 21.12, строки 3051 и 3168). Fix: А7, замена анкора.
+- [MEDIUM] Location: пары цепочки, которые не связываем. Fix — не ставить, причины:
+  1. `ai-contract-review` ↔ `client-onboarding-automation`: общего тезиса нет (проверка чужого договора и приём клиента); читатель попадает из одной в другую через `document-automation` и `ai-for-law-firms`, на которые ссылаются обе.
+  2. `ai-for-law-firms` ↔ `ai-for-financial-advisers`: разные регуляторы (SRA и FCA) и разные читатели; бриф 27.12 в `links` консультантов юристов не ставил, входящие на консультантов строка 50 называет только из трёх статей.
+  3. AR ↔ PO: бриф 05.12 (строка 373) — PO в AR не упоминаем; цепочку держит AP, связанный с обеими в обе стороны.
+  4. AP (`invoice-automation-ai`) → `ai-contract-management`: у AP 6 ссылок, потолок. Договор с поставщиком в тексте AP не разбирается.
+  5. Хаб `ai-use-cases-by-department` → PO (бриф 15.12, строка 1984): у хаба 6 ссылок. Замена `ai-workflow-automation-examples` (7 входящих) не годится: хаб называет эту статью в тексте дважды (раздел 4, абзац 5, и FAQ 3). PO — в список ближайшего UPDATE хаба (раздел 5 `after`, одна фраза с PO по названию, плюс ссылка вместо одной из шести; к трём пунктам «Итога 14.12», строки 1871–1874).
+- [MEDIUM] Location: блог целиком. Issue: анкор равен title цели у 16 записей `links` (скрипт 28.12), после А7 и Б4–Б6 — у 12. В кластерах из них один: `ai-accounting-software` → `ai-for-accounting-firms` («AI for accounting firms: what to automate first»); у `ai-for-accounting-firms` → `ai-implementation-cost` («How much does AI implementation cost?») анкор оставлен решением брифа 26.12. Fix: не сегодня; менять при UPDATE каждого донора, без отдельной правки.
+
+### Часть А: кластеры (6 статей)
+
+Позиция — номер записи в `links` после правки. Анкоры до 60 знаков, британский английский; ни один не равен title цели и не повторяет другой анкор блога (скрипт 28.12).
+
+| # | Донор (строка в `lib/intl-blog.ts`) | Цель | Запись в `links` (знаков) | Позиция, было → стало | Текст | `updated` |
+|---|---|---|---|---|---|---|
+| А1 | `document-automation` (210) | `ai-for-financial-advisers` | `['blog/ai-for-financial-advisers','AI for financial advisers: suitability report drafts']` (52) | 5, 4 → 5 | см. А5 | `'2026-12-28'` (из-за А5) |
+| А2 | `ai-for-insurance-brokers` (113) | `ai-for-financial-advisers` | `['blog/ai-for-financial-advisers','AI for financial advisers: fact-finds and annual reviews']` (56) | 4, 3 → 4 | нет | не ставим |
+| А3 | `client-onboarding-automation` (130) | `ai-for-financial-advisers` | `['blog/ai-for-financial-advisers','AI for financial advisers: the fact-find after onboarding']` (57) | 6, 5 → 6 | нет | не ставим |
+| А4 | `ai-for-accounting-firms` (655) | `client-onboarding-automation` | `['blog/client-onboarding-automation','Client onboarding automation: due diligence and sign-offs']` (57) | 6, 5 → 6 | фраза в разделе 1, пункт 6 | `'2026-12-28'` (было `'2026-12-09'`) |
+| А5 | `document-automation` (210) | `ai-contract-management` | `['blog/ai-contract-management','AI contract management: the register after signature']` (52) | 6, 5 → 6 | замена фразы в разделе 6 | `'2026-12-28'` (поля нет — добавить после `date`) |
+| А6 | `purchase-order-automation` (178) | `ai-contract-management` | `['blog/ai-contract-management','AI contract management: annual price reviews and caps']` (52) | 4, 3 → 4 | нет | не ставим |
+| А7 | `ai-contract-review` (415) | `ai-for-law-firms` | анкор записи 2: «AI for law firms: intake, documents and research» → «AI for law firms: research checked against sources» (50) | 2, без изменения числа (5) | нет | не ставим |
+
+Анкоры А1–А3 — из брифа 27.12, «Входящие», без изменений. Почему остальные такие:
+- А4: раздел 3 цели — customer due diligence по Money Laundering Regulations, в том числе для external accountants (regulation 11); подпись владельца на каждом шаге — тезис `answer` цели. Отличается от «…new commercial clients», «…form to first job», «…before the first meeting», «…checks before work starts». Вариант из брифа 19.12 («…checks before first job») слишком близок к двум последним.
+- А5: раздел 2 цели — реестр из подписанных копий. Отличается от «AI contract management: notice dates after signing» (`ai-contract-review`).
+- А6: раздел 6 цели, пункт «Price reviews» (индекс или процент и cap), и ссылка оттуда на PO.
+- А7: раздел 4 цели «Research support, used carefully».
+
+**Тексты для А4 и А5** (копирайтер вставляет дословно или своими словами с тем же смыслом; главред проверяет):
+- А4, `ai-for-accounting-firms`, раздел 1, пункт 6 (`li6`). Было: «Onboarding new clients. The engagement letter, the client checks and the first request for records can run as one sequence.» Стало: «Onboarding new clients. The engagement letter, the client checks and the first request for records can run as one sequence. Each of those steps, and who signs it off, is laid out in our client onboarding automation article.» Вводная «Onboarding new clients» остаётся жирной. Рамку «our guide to…» не берём: в статье она уже четыре раза (пункты 1 и 2, раздел 5, FAQ 4). Проверок MLR, письма-договора и примеров практики не пересказываем.
+- А5, `document-automation`, раздел 6, абзац 3. Было: «Tracking notice dates and renewals after signature is not covered here.» Стало: «Notice deadlines and renewals after signature are the subject of our AI contract management guide.» Остальной абзац (цена, CTA последней фразой) не трогаем.
+
+### Часть Б: правки, поставленные на этот PROMO прошлыми брифами (8 статей)
+
+| # | Статья (строка) | Правка | Источник решения | `updated` |
+|---|---|---|---|---|
+| Б1 | `whatsapp-business-api` (608) | Текст: раздел 4 «How pricing works», `after`, абзац 2 (см. ниже). `links`: анкор записи на `ai-chatbot-cost` «How much an AI chatbot costs» → «AI chatbot cost: what a conversation costs in tokens» (52) | шапка «Риски», п. 7 (строка 96); бриф 25.12, строка 3791 | `'2026-12-28'` (было `'2026-11-26'`) |
+| Б2 | `ai-chatbot-examples` (431) | анкор на `ai-chatbot-cost` → «AI chatbot cost: setup, AI usage and fees» (41) | бриф 25.12, строка 3791 | не ставим |
+| Б3 | `whatsapp-chatbot-for-business` (578) | анкор на `ai-chatbot-cost` → «AI chatbot cost: packages and AI usage per chat» (47) | бриф 25.12, строка 3791 | не ставим |
+| Б4 | `ai-workflow-automation-examples` (703) | анкор на `ai-implementation-cost` → «AI implementation cost: what drives the build price» (51) | бриф 26.12, строка 3998 | не ставим |
+| Б5 | `ai-training-for-teams` (751) | анкор на `ai-implementation-cost` → «What AI implementation costs beyond training» (44) | бриф 26.12, строка 3998 | не ставим |
+| Б6 | `how-to-implement-ai` (864) | анкор на `ai-implementation-cost` → «AI implementation cost: fees outside the quote» (45) | бриф 26.12, строка 3998 | не ставим |
+| Б7 | `salesforce-einstein` (289) | `links` 4-й (3 → 4): `['blog/zoho-zia','Zoho Zia: editions, data and licences in Zoho CRM']` (49) | «Итог 18.12», строка 2578 | не ставим |
+| Б8 | `hubspot-ai` (463) | `links` 5-й (4 → 5): `['blog/zoho-zia','Zoho Zia: AI credits, Zia LLM or your own API key']` (48) — раздел 3 цели (Zoho Key Service тратит AI credits, свой ключ OpenAI, Google, Anthropic или Cohere); тема кредитов — общая с `hubspot-ai` | «Итог 18.12», строка 2578 (анкор свой) | не ставим |
+
+`ai-for-accounting-firms` и `ai-roi` анкоры на `ai-implementation-cost` сохраняют (бриф 26.12, строка 3998).
+
+**Б1, текст** (⚖ факт Meta; копирайтер открывает https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing в день правки). Было: «Chats that start from a click-to-WhatsApp ad on Facebook or Instagram are the exception. Your reply within the service window opens a free entry point window of up to 7 days, and in that chat Meta charges nothing for marketing, utility, authentication or service messages. Meta Business Agent messages are still charged.» Стало: «Chats that start from a click-to-WhatsApp ad are the exception, as long as the customer writes from the WhatsApp app on Android or iOS; chats opened from WhatsApp on desktop or the web get no free window. Your reply within the service window then opens a free entry point window of up to 7 days, and in that chat Meta charges nothing for marketing, utility, authentication or service messages. Meta Business Agent messages are still charged.» Ставки, таблица, фраза о квартальном изменении цен и FAQ 1 («…after a chat starts from a click-to-WhatsApp ad») не меняются. Строка «Sources» 1: «(checked 25 November 2026)» → «(checked 28 December 2026)», только если страница открыта и условие подтвердилось. Если на странице 28.12 написано иначе, чем записано 15.12, Б1 не выпускаем, а пишем расхождение в итог дня.
+
+### Не ставим сегодня
+
+- `document-automation` → `ai-for-law-firms` (бриф 21.12, строка 3123: юридических писем там нет) и `document-automation` → фраза об онбординге в разделе 1 (бриф 11.12, строка 1380): `client-onboarding-automation` уже в `links`, а мест после А1 и А5 нет (6).
+- Фраз-указателей в `purchase-order-automation`, `ai-for-insurance-brokers`, `client-onboarding-automation`, `ai-contract-review`: правка содержания, а `links` закрывают задачу (бриф 27.12: у брокеров текст о консультантах не пишем).
+- Хаб → PO: в UPDATE хаба (см. аудит, п. 5).
+
+### Одна входящая: PROMO пт 01.01.2027 (предложение, не сегодня)
+
+После этого PROMO по одной входящей останется у четырёх статей. Доноры — ближайшие по теме, в каждом место есть:
+- `ai-voice-agents` ← `ai-receptionist-cost-uk` (4 → 5): `['blog/ai-voice-agents','AI voice agents: voicemail and auto attendants']` (46), раздел 2 цели.
+- `slack-workflow-automation` ← `ai-workflow-automation-examples` (5 → 6): `['blog/slack-workflow-automation','Slack automation: a travel request with branches']` (48), разделы 2–3 цели. `power-automate-ai-builder` как донор не берём: у него «Read also» и так показывает Slack (следующая статья в `posts`), ссылка сдвинула бы этот блок.
+- `lead-generation-chatbot` ← `facebook-messenger-chatbot` (3 → 4): `['blog/lead-generation-chatbot','Lead generation chatbot: three outcomes for each chat']` (52), раздел 3 цели; бриф 22.12 ведёт оттуда в Messenger, это обратная.
+- `ai-for-insurance-brokers` ← `ai-knowledge-base-for-support` (4 → 5): `['blog/ai-for-insurance-brokers','AI for insurance brokers: answers from policy wording']` (53), раздел 5 цели (чат брокера отвечает по базе знаний).
+Симуляция 28.12: «Related guides» и «Read also» эти четыре не меняют; перед 01.01 прогнать заново, если `posts` изменится.
+
+### Кто что делает и проверки
+
+1. Копирайтер (`praxen-copywriter`): части А и Б по таблицам; текст — только А4, А5, Б1. `updated:'2026-12-28'` — у `ai-for-accounting-firms`, `document-automation`, `whatsapp-business-api`, больше ни у кого.
+2. Главред (`praxen-editor-in-chief`): три новые фразы по `humanizer` и `brand-voice` (без антитез, без «not covered here»); правдивость анкоров против разделов целей (указаны выше); Б1 — против страницы Meta.
+3. Проверки: `npx tsx scripts/qa/blog-check.ts` (без FIX; новые фразы длиннее 40 знаков не должны совпасть с другими статьями), `npx tsc --noEmit -p .`, `npx eslint components lib app`. Скриншоты 1440 и 390: блок «Related pages» у `document-automation` и `ai-for-accounting-firms` (6 + 2 автоматические), пункт 6 раздела 1 у `ai-for-accounting-firms` (жирная вводная), раздел 4 `after` у `whatsapp-business-api`.
+4. После выкладки: `node scripts/qa/live-check.mjs`; IndexNow — `NEXT_PUBLIC_SITE_URL=https://praxenai.com node scripts/seo/indexnow.mjs` (вся карта .com). Изменённые адреса (14): `/blog/document-automation`, `/blog/ai-for-insurance-brokers`, `/blog/client-onboarding-automation`, `/blog/ai-for-accounting-firms`, `/blog/purchase-order-automation`, `/blog/ai-contract-review`, `/blog/whatsapp-business-api`, `/blog/ai-chatbot-examples`, `/blog/whatsapp-chatbot-for-business`, `/blog/ai-workflow-automation-examples`, `/blog/ai-training-for-teams`, `/blog/how-to-implement-ai`, `/blog/salesforce-einstein`, `/blog/hubspot-ai`.
+5. Посты в соцсети вне плана не делаем (CLAUDE.md, правило 7). Блог .ge не трогаем; Грузию в текстах .com не упоминаем.
+
+### Итог 28.12 (SEO-редактор, 28.12.2026)
+
+- **Вышел** PROMO «вс 27.12» по этому брифу (commit 3e3e7d8), 28.12.2026. Изменены 14 статей из списка «Кто что делает», п. 4: части А (А1–А7) и Б (Б1–Б8) по таблицам. Новых адресов нет; title, H1, description, slug и `date` не менялись.
+- **Текст менялся в трёх статьях** (`updated:'2026-12-28'`), у остальных одиннадцати — только `links`:
+  1. `document-automation`, раздел 6, абзац 3 (А5). Указатель после главреда: «The contract's notice deadline and renewal date belong in a register, the starting point of our AI contract management guide.» Рамку «is the subject of our…» из брифа не взяли.
+  2. `ai-for-accounting-firms`, раздел 1, пункт 6 (А4): фраза-указатель на `client-onboarding-automation` в пункте об онбординге, вводная «Onboarding new clients» осталась жирной.
+  3. `whatsapp-business-api`, раздел 4 «How pricing works» (Б1). Страница цен Meta открыта 28.12. Бесплатное окно (free entry point window) — только для чатов из рекламы click-to-WhatsApp, начатых в приложении WhatsApp на Android или iOS; окно — до 7 дней с вашего ответа; сообщения Meta Business Agent по-прежнему платные; у чатов из WhatsApp на компьютере и в вебе бесплатного окна нет. **FAQ 1 тоже исправлен:** окно открывается с вашего ответа, а не с начала чата (бриф FAQ 1 не трогал, правка по фактчеку). Дата в строке «Sources» осталась 25.11: остальные цифры статьи (ставки, таблица) 28.12 не перепроверяли. **При следующем UPDATE `whatsapp-business-api` перепроверить все цифры по странице Meta** (ставки с 01.01.2027 — «Риски» январского календаря, п. 3) и только после этого менять дату в «Sources».
+- **[HIGH] о click-to-WhatsApp** (шапка «Риски», п. 7) закрыт этим PROMO; запасная правка в UPDATE 03.01 (строка «пт 01.01» январского календаря) не нужна — пометка дописана в ту строку.
+- **Осталось (не в этом PROMO):**
+  1. Рамка «is the subject of our…» — в `purchase-order-automation`, `salesforce-einstein` и дважды в `ai-use-cases-by-department`. Править при следующем UPDATE каждой статьи, без отдельной правки.
+  2. Анкоры, равные title цели: два на `hubspot-ai` (доноры `ai-crm`, `ai-for-sales-teams`) и один на `ai-workflow-automation-examples` (донор `n8n-vs-zapier-vs-make`); всего таких записей в блоге 12 (скрипт 28.12 после выкладки). Менять при UPDATE доноров.
+  3. Четыре статьи с одной входящей: `ai-voice-agents`, `slack-workflow-automation`, `lead-generation-chatbot`, `ai-for-insurance-brokers` — в PROMO пт 01.01.2027 по разделу «Одна входящая» этого брифа (доноры и анкоры там). В строку «пт 01.01» `docs/blog-com/CALENDAR-2027-01.md` пункт дописан 28.12 (его там не было).
+- **Дальше:** вт 29.12 — NEW `automated-reporting` (строка «пн 28.12»).
